@@ -117,6 +117,9 @@ function solicitarPreAutorizacao($post) {
         $mysql->execute("INSERT INTO simulacao ( cas_int_codigo, alu_int_codigo, est_cha_sigla, sim_dti_criacao, sim_dat_venda, sim_dat_prescricao, med_int_codigo, pac_int_codigo ) VALUES (?,?,?,NOW(),?,?,?,?);", $param, false);
         $sim_int_codigo = $mysql->insertId();
 
+        // <editor-fold desc="Passo 1: valida cada item (exceto quantidade por princípio) e soma as quantidades candidatas por princípio">
+        $itens = array();
+        $qtdCandidataPorPrincipio = array();
         foreach ($arrMedicamentosSessao as $arr) {
             $medicamento = new Medicamento();
             $medicamento->setMed_var_ean($arr["med_var_ean"]);
@@ -170,9 +173,71 @@ function solicitarPreAutorizacao($post) {
                 $arrValidacao = validarRestricoesPreAutorizacao($arrMedicamentosSessao, $arr["med_var_ean"], $principio->getPri_int_codigo());
             }
 
-            $param = array("iiiisssssssss", $medicamento->getMed_int_codigo(), $sim_int_codigo, $arr["mc_int_quantidade"], $arr["mc_var_posologia"], $total_referencia, $arr["mc_dec_preco"], $principio->getPri_dec_taxa(), $ms_dec_valor_maximo, $arrValidacao["ms_cha_status"], $ms_dec_valor_ms, $ms_dec_valor_cliente, $arrValidacao["ms_var_autorizacao"], $arrValidacao["ret_cha_codigo"]);
+            $pri_cod = $principio->getPri_int_codigo();
+            $qtd_item = ($arr["mc_int_quantidade"] * $medicamento->getMed_int_quantidade_apresentacao());
+
+            // só itens que passaram nas demais regras contam para a soma do princípio
+            if ($arrValidacao["ms_cha_status"] == 'P') {
+                if (!isset($qtdCandidataPorPrincipio[$pri_cod])) {
+                    $qtdCandidataPorPrincipio[$pri_cod] = 0;
+                }
+                $qtdCandidataPorPrincipio[$pri_cod] += $qtd_item;
+            }
+
+            $itens[] = array(
+                "arr" => $arr,
+                "medicamento" => $medicamento,
+                "principio" => $principio,
+                "pri_cod" => $pri_cod,
+                "qtd_item" => $qtd_item,
+                "total_referencia" => $total_referencia,
+                "ms_dec_valor_maximo" => $ms_dec_valor_maximo,
+                "ms_dec_valor_ms" => $ms_dec_valor_ms,
+                "ms_dec_valor_cliente" => $ms_dec_valor_cliente,
+                "validacao" => $arrValidacao
+            );
+        }
+        // </editor-fold>
+
+        // <editor-fold desc="Passo 2: quantidade MÍNIMA por princípio (soma das apresentações)">
+        // se a soma das apresentações do princípio não atingir o mínimo, reprova todas
+        foreach ($itens as $i => $item) {
+            if ($item["validacao"]["ms_cha_status"] == 'P') {
+                $qtd_minima = $item["principio"]->getPri_int_quantidade_minima();
+                if ($qtdCandidataPorPrincipio[$item["pri_cod"]] < $qtd_minima) {
+                    $itens[$i]["validacao"]["ms_cha_status"] = 'N';
+                    $itens[$i]["validacao"]["ms_var_autorizacao"] = null;
+                    $itens[$i]["validacao"]["ret_cha_codigo"] = "02SM";
+                }
+            }
+        }
+        // </editor-fold>
+
+        // <editor-fold desc="Passo 3: quantidade MÁXIMA por princípio (aprova na ordem até o limite, reprova o excedente)">
+        $acumuladoPorPrincipio = array();
+        foreach ($itens as $i => $item) {
+            if ($item["validacao"]["ms_cha_status"] == 'P') {
+                $pri_cod = $item["pri_cod"];
+                $qtd_maxima = $item["principio"]->getPri_int_quantidade_maxima();
+                $qtd_acumulada = isset($acumuladoPorPrincipio[$pri_cod]) ? $acumuladoPorPrincipio[$pri_cod] : 0;
+                if (($qtd_acumulada + $item["qtd_item"]) > $qtd_maxima) {
+                    $itens[$i]["validacao"]["ms_cha_status"] = 'N';
+                    $itens[$i]["validacao"]["ms_var_autorizacao"] = null;
+                    $itens[$i]["validacao"]["ret_cha_codigo"] = "02SM";
+                } else {
+                    $acumuladoPorPrincipio[$pri_cod] = $qtd_acumulada + $item["qtd_item"];
+                }
+            }
+        }
+        // </editor-fold>
+
+        // <editor-fold desc="Passo 4: grava os itens da simulação">
+        foreach ($itens as $item) {
+            $arrValidacao = $item["validacao"];
+            $param = array("iiiisssssssss", $item["medicamento"]->getMed_int_codigo(), $sim_int_codigo, $item["arr"]["mc_int_quantidade"], $item["arr"]["mc_var_posologia"], $item["total_referencia"], $item["arr"]["mc_dec_preco"], $item["principio"]->getPri_dec_taxa(), $item["ms_dec_valor_maximo"], $arrValidacao["ms_cha_status"], $item["ms_dec_valor_ms"], $item["ms_dec_valor_cliente"], $arrValidacao["ms_var_autorizacao"], $arrValidacao["ret_cha_codigo"]);
             $mysql->execute("INSERT INTO medicamento_simulacao ( med_int_codigo, sim_int_codigo, ms_int_quantidade, ms_int_posologia, ms_dec_valor_referencia, ms_dec_valor_venda, ms_dec_taxa, ms_dec_valor_maximo, ms_cha_status, ms_dec_valor_ms, ms_dec_valor_cliente, ms_var_autorizacao, ret_cha_codigo) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?);", $param, false);
         }
+        // </editor-fold>
 
         $mysql->commit();
         $return["status"] = true;
@@ -270,13 +335,9 @@ function validarPreAutorizacao($arrValidar) {
         return $arrValidacao;
     }
 
-    // restrição por quantidade de PA
-    $qtd_total = ($arrValidar["qtd"] * $arrValidar["qtd_apresentacao"]);
-    if ($qtd_total < $arrValidar["qtd_minima"] || $qtd_total > $arrValidar["qtd_maxima"]) {
-        $arrValidacao["ms_cha_status"] = 'N';
-        $arrValidacao["ret_cha_codigo"] = "02SM";
-        return $arrValidacao;
-    }
+    // Obs.: as quantidades MÍNIMA e MÁXIMA por princípio ativo são validadas
+    // em solicitarPreAutorizacao, somando as quantidades de todas as
+    // apresentações do mesmo princípio incluídas na simulação.
 
     return $arrValidacao;
 }

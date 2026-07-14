@@ -63,7 +63,9 @@ GF::import(array("simulacao", "retorno", "medicamento", "medicamentoSimulacao"))
                             foreach ($arrMedicamentosSimulacao as $medicamentoSimulacao) {
                                 /* @var $medicamento Medicamento */
                                 $medicamento = $medicamentoSimulacao->getMedicamento();
-                                $totalVenda += $medicamentoSimulacao->getMs_dec_valor_venda();
+                                // ms_dec_valor_venda é o preço unitário (por caixa); o total
+                                // da venda precisa multiplicar pela quantidade autorizada
+                                $totalVenda += ($medicamentoSimulacao->getMs_dec_valor_venda() * $medicamentoSimulacao->getMs_int_quantidade());
                                 $totalMS += $medicamentoSimulacao->getMs_dec_valor_maximo();
                                 $totalCliente += $medicamentoSimulacao->getMs_dec_valor_cliente();
                                 $totalHiperDiab += 0;
