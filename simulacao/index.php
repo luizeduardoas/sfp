@@ -61,26 +61,24 @@ $htmlCaso .= '<div class="ultimoItem"></div>';
         <div class="corpo">
             <!-- buscar -->
             <div class="row campos">
-                <div class="col-xl-4 col-lg-4 col-md-4 area">
-                    Código de barras
-                    <input type="text" class="form-control" placeholder="Código de barras" id="txt_buscar_ean" name="txt_buscar_ean">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 area">
+                    <label for="txt_buscar_ean">Código de barras</label>
+                    <input type="text" class="form-control" placeholder="Ex.: 7891234567890" id="txt_buscar_ean" name="txt_buscar_ean">
                 </div>
-                <div class="col-xl-4 col-lg-4 col-md-4 area">
-                    Princípio ativo
-                    <input type="text" class="form-control" placeholder="Princípio ativo" id="txt_buscar_pa" name="txt_buscar_pa">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 area">
+                    <label for="txt_buscar_pa">Princípio ativo</label>
+                    <input type="text" class="form-control" placeholder="Ex.: Losartana" id="txt_buscar_pa" name="txt_buscar_pa">
                 </div>
-                <div class="col-xl-4 col-lg-4 col-md-4 area">
-                    Nome comercial
-                    <input type="text" class="form-control" placeholder="Nome comercial" id="txt_buscar_nome" name="txt_buscar_nome">
+                <div class="col-xl-4 col-lg-4 col-md-8 col-sm-8 area">
+                    <label for="txt_buscar_nome">Nome comercial</label>
+                    <input type="text" class="form-control" placeholder="Ex.: Amaryl" id="txt_buscar_nome" name="txt_buscar_nome">
                 </div>
-            </div>
-            <div class="row campos">
-                <div class="col-xl-12 text-right">
-                    <button class="btn btn-primary verde" type="button" id="btn_buscar_medicamento" name="btn_buscar_medicamento">
-                        <i class="uil uil-search"></i>&nbsp;Buscar
+                <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 area areaBotoes">
+                    <button class="btn azul" type="button" id="btn_buscar_medicamento" name="btn_buscar_medicamento" data-toggle="tooltip" data-placement="top" title="Buscar">
+                        <i class="uil uil-search"></i>
                     </button>
-                    <button class="btn btn-secondary vermelho" type="button" id="btn_limpar_medicamento" name="btn_limpar_medicamento">
-                        <i class="uil uil-trash"></i>&nbsp;Limpar
+                    <button class="btn vermelho" type="button" id="btn_limpar_medicamento" name="btn_limpar_medicamento" data-toggle="tooltip" data-placement="top" title="Limpar">
+                        <i class="uil uil-trash"></i>
                     </button>
                 </div>
             </div>
@@ -231,7 +229,7 @@ $htmlCaso .= '<div class="ultimoItem"></div>';
                                 <div class="col-xl-6 col-lg-8 col-md-10">
                                     <div class="form-group">
                                         <label for="pac_var_cpf" class="form-label">CPF</label>
-                                        <input type="text" class="form-control" name="pac_var_cpf" id="pac_var_cpf" maxlength="15" placeholder="" validate="required;cpf">
+                                        <input type="text" class="form-control" name="pac_var_cpf" id="pac_var_cpf" maxlength="15" placeholder="000.000.000-00" validate="required;cpf">
                                     </div>
                                 </div>
 
@@ -279,7 +277,7 @@ $htmlCaso .= '<div class="ultimoItem"></div>';
                                 <div class="col-xl-6 col-lg-6 col-md-6">
                                     <div class="form-group">
                                         <label for="med_var_crm" class="form-label">CRM</label>
-                                        <input type="text" class="form-control" name="med_var_crm" id="med_var_crm" placeholder="" maxlength="7" validate="required">
+                                        <input type="text" class="form-control" name="med_var_crm" id="med_var_crm" placeholder="Ex.: 123456" maxlength="7" validate="required">
                                     </div>
                                 </div>
 

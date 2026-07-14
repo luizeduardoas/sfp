@@ -34,7 +34,7 @@ if ($caso->getCas_cha_status() == 'A') {
                         <div class="item">Nome: <?php echo $caso->getPaciente()->getPac_var_nome(); ?></div>
                         <div class="item">Sexo: <?php echo $caso->getPaciente()->getPac_cha_sexo_format(); ?></div>
                         <div class="item">Idade: <?php echo $caso->getPaciente()->getPac_int_idade(); ?></div>
-                        <div class="item cor copiar" data-clipboard-text="<?php echo $caso->getPaciente()->getPac_var_cpf(); ?>" data-clipboard-action="copy"><span data-toggle="tooltip" data-placement="top" title="Copiar">CPF: <?php echo $caso->getPaciente()->getPac_var_cpf(); ?></span></div>
+                        <div class="item cor">CPF: <?php echo $caso->getPaciente()->getPac_var_cpf(); ?><button type="button" class="btnCopiar copiar" data-clipboard-text="<?php echo $caso->getPaciente()->getPac_var_cpf(); ?>" data-toggle="tooltip" data-placement="top" title="Copiar CPF"><i class="uil uil-copy"></i></button></div>
                         <div class="linhaCor"></div>
                     </div>
                 </div>
@@ -43,12 +43,12 @@ if ($caso->getCas_cha_status() == 'A') {
                 <div class="col-xl-2 col-lg-2 col-md-4">
                     <div class="itemCor laranja margemRodape">
                         <div class="item">Nome: <?php echo $caso->getMedico()->getMed_var_nome(); ?></div>
-                        <div class="item cor">CRM: <span class="copiar" data-toggle="tooltip" data-placement="top" title="Copiar" data-clipboard-text="<?php echo $arrCrm[0]; ?>" data-clipboard-action="copy"><?php echo $arrCrm[0]; ?></span> - <span class="copiar"><?php echo $arrCrm[1]; ?></span></div>
+                        <div class="item cor">CRM: <?php echo $arrCrm[0]; ?> - <?php echo $arrCrm[1]; ?><button type="button" class="btnCopiar copiar" data-clipboard-text="<?php echo $arrCrm[0]; ?>" data-toggle="tooltip" data-placement="top" title="Copiar CRM"><i class="uil uil-copy"></i></button></div>
                         <div class="linhaCor"></div>
                     </div>
 
                     <div class="itemCor verde">
-                        <div class="item cor">Data de prescrição: <span class="copiar" data-clipboard-text="<?php echo $caso->getCas_dat_prescricao_format(); ?>" data-clipboard-action="copy" data-toggle="tooltip" data-placement="top" title="Copiar"><?php echo $caso->getCas_dat_prescricao_format(); ?></span></div>
+                        <div class="item cor">Data de prescrição: <?php echo $caso->getCas_dat_prescricao_format(); ?><button type="button" class="btnCopiar copiar" data-clipboard-text="<?php echo $caso->getCas_dat_prescricao_format(); ?>" data-toggle="tooltip" data-placement="top" title="Copiar data"><i class="uil uil-copy"></i></button></div>
                         <div class="linhaCor"></div>
                     </div>
                 </div>
@@ -60,7 +60,7 @@ if ($caso->getCas_cha_status() == 'A') {
                     <!-- medicamento -->
                     <div class="col-xl-5 col-lg-5 col-md-12">
                         <div class="itemCor azul">
-                            <div class="item cor">EAN: <span class="copiar" data-clipboard-text="<?php echo $medicamentoCaso->getMedicamento()->getMed_var_ean(); ?>" data-clipboard-action="copy" data-toggle="tooltip" data-placement="top" title="Copiar"><?php echo $medicamentoCaso->getMedicamento()->getMed_var_ean(); ?></span></div>
+                            <div class="item cor">EAN: <?php echo $medicamentoCaso->getMedicamento()->getMed_var_ean(); ?><button type="button" class="btnCopiar copiar" data-clipboard-text="<?php echo $medicamentoCaso->getMedicamento()->getMed_var_ean(); ?>" data-toggle="tooltip" data-placement="top" title="Copiar EAN"><i class="uil uil-copy"></i></button></div>
                             <div class="item">Medicamento: <?php echo $medicamentoCaso->getMedicamento()->getMed_var_nome() . ' (' . $medicamentoCaso->getMedicamento()->getMed_var_apresentacao() . ')'; ?></div>
                             <div class="item">Princípio Ativo: <?php echo $principio->getPri_var_descricao(); ?></div>
                             <div class="item">Quantidade: <?php echo $medicamentoCaso->getMc_int_quantidade(); ?></div>

@@ -18,27 +18,27 @@ if (count($arrMedicamentos) > 0) {
     ?>
     <!-- tabela -->
     <div class="table-responsive">
-        <table class="table table-bordered">
+        <table class="table">
             <thead>
                 <tr>
-                    <td>Código de barras</td>
+                    <td class="center">Cód. barras</td>
                     <td>Princípio ativo</td>
-                    <td>Nome comercial</td>                        
+                    <td>Nome comercial</td>
                     <td>Apresentação</td>
-                    <td>Contém</td>
-                    <td></td>
+                    <td class="center">Contém</td>
+                    <td class="center"></td>
                 </tr>
-            </thead>     
+            </thead>
             <tbody>
                 <?php
                 foreach ($arrMedicamentos as $medicamento) {
                     echo '<tr>';
-                    echo '<td>' . $medicamento->getMed_var_ean() . '</td>';
+                    echo '<td class="center">' . $medicamento->getMed_var_ean() . '</td>';
                     echo '<td>' . $medicamento->getPrincipio()->getPri_var_descricao() . '</td>';
                     echo '<td>' . $medicamento->getMed_var_nome() . '</td>';
                     echo '<td>' . $medicamento->getMed_var_apresentacao() . '</td>';
-                    echo '<td>' . $medicamento->getMed_int_quantidade_apresentacao() . '</td>';
-                    echo '<td><a href="#" class="botaoSelecionarMedicamento" onclick="selecionarMedicamento(' . $medicamento->getMed_int_codigo() . ');"><i class="uil uil-check-circle"></i></a></td>';
+                    echo '<td class="center">' . $medicamento->getMed_int_quantidade_apresentacao() . '</td>';
+                    echo '<td class="center"><a href="#" class="botaoSelecionarMedicamento" onclick="selecionarMedicamento(' . $medicamento->getMed_int_codigo() . ');"><i class="uil uil-check-circle"></i></a></td>';
                     echo '</tr>';
                 }
                 ?>

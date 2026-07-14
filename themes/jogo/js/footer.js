@@ -3,24 +3,16 @@ $(document).ready(function () {
     // copiar
     var clipboard = new ClipboardJS('.copiar');
 
-    // toast
-    $('.copiar').click(function () {
-        var valor = $(this).attr('data-clipboard-text');
-
-        // mensagem
-        $.toast({
-            heading: "Copiado",
-            text: valor,
-            icon: false,
-            showHideTransition: 'fade',
-            allowToastClose: true,
-            hideAfter: 3000,
-            stack: 5,
-            position: 'bottom-left',
-            textAlign: 'left',
-            loader: true,
-            loaderBg: '#1BBC9B'
-        });
+    // feedback visual: o ícone do botão vira um "check" verde por ~1,5s
+    clipboard.on('success', function (e) {
+        var $btn = $(e.trigger);
+        $btn.addClass('copiado');
+        $btn.find('i').attr('class', 'uil uil-check');
+        setTimeout(function () {
+            $btn.removeClass('copiado');
+            $btn.find('i').attr('class', 'uil uil-copy');
+        }, 1500);
+        e.clearSelection();
     });
 
 

@@ -959,7 +959,29 @@ html body {
     width: 100%;
 }
 #areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor .cor {
+    cursor: default;
+}
+#areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor .cor .btnCopiar {
+    background: transparent;
+    border: 0px;
+    color: inherit;
     cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    margin-left: 6px;
+    opacity: 0.65;
+    padding: 0px;
+    vertical-align: middle;
+}
+#areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor .cor .btnCopiar:hover {
+    opacity: 1;
+}
+#areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor .cor .btnCopiar.copiado {
+    color: #1BBC9B;
+    opacity: 1;
+}
+#areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor .cor .btnCopiar:focus {
+    outline: 0px;
 }
 #areaCasos .container-fluid.local .row.colunas .caso .conjunto .row.partes .itemCor.margemRodape {
     margin-bottom: 15px;
@@ -1212,6 +1234,30 @@ html body {
 }
 #corpo .row.areas .areaCaixa .caixa .areaDados .form-control[readonly] {
     background-color: rgba(231, 231, 231, 0.5);
+}
+/* placeholders claros e em itálico em todas as telas do simulador */
+.form-control::-webkit-input-placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+}
+.form-control:-moz-placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+    opacity: 1;
+}
+.form-control::-moz-placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+    opacity: 1;
+}
+.form-control:-ms-input-placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+}
+.form-control::placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+    opacity: 1;
 }
 #corpo .row.areas .areaCaixa .caixa .areaDados .btn-group.bloco {
     display: flex;
@@ -1702,8 +1748,8 @@ html body {
     flex-direction: column;
     height: 100%;
     margin-top: -200px;
-    max-height: 500px;
-    max-width: 800px;
+    max-height: 560px;
+    max-width: 880px;
     min-height: 200px;
     width: 100%;
     -webkit-border-radius: 5px;
@@ -1775,23 +1821,76 @@ html body {
     padding-top: 15px;
 }
 .popup .caixa .corpo .row.campos {
-    align-items: center;
     font-size: 16px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
-.popup .caixa .corpo .row.campos .btn.btn-outline-secondary {
+.popup .caixa .corpo .row.campos .area {
+    margin-bottom: 10px;
+}
+.popup .caixa .corpo .row.campos .area label {
+    color: #565656;
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.popup .caixa .corpo .row.campos .area .form-control {
+    height: 42px;
+}
+.popup .caixa .corpo .row.campos .areaBotoes {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+.popup .caixa .corpo .row.campos .areaBotoes .btn {
+    flex: 1;
+    height: 42px;
+    margin-right: 8px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.popup .caixa .corpo .row.campos .areaBotoes .btn:last-child {
+    margin-right: 0px;
+}
+.popup .caixa .corpo .row.campos .areaBotoes .btn i.uil {
+    font-size: 18px;
+    line-height: 18px;
+}
+.popup .caixa .corpo .row.campos .btn.azul {
     background-color: #0186D6;
     border-color: #0186D6;
     color: #ffffff;
 }
-.popup .caixa .corpo .row.campos .btn.btn-outline-secondary:hover {
-    background-color: #0ca3fe;
+.popup .caixa .corpo .row.campos .btn.azul:hover {
+    background-color: #0190e5;
 }
-.popup .caixa .corpo .row.campos .btn.btn-outline-secondary:focus {
-    box-shadow: 0 0 0 0.2rem rgba(1, 134, 214, 0.5);
+.popup .caixa .corpo .row.campos .btn.azul:focus {
+    outline: 0px;
+    box-shadow: 0px 0px 0px 4px rgba(1, 134, 214, 0.3);
+}
+.popup .caixa .corpo .row.campos .btn.vermelho {
+    background-color: #ED3237;
+    border-color: #ED3237;
+    color: #ffffff;
+}
+.popup .caixa .corpo .row.campos .btn.vermelho:hover {
+    background-color: #ef494e;
+}
+.popup .caixa .corpo .row.campos .btn.vermelho:focus {
+    outline: 0px;
+    box-shadow: 0px 0px 0px 4px rgba(237, 50, 55, 0.3);
 }
 .popup .caixa .corpo .row.selecionarItens {
     min-height: 300px;
+}
+.popup .caixa .corpo .row.selecionarItens .areaInferior:empty::before {
+    color: #9a9a9a;
+    content: "Preencha um ou mais filtros acima e clique em Buscar.";
+    display: block;
+    font-size: 14px;
+    padding: 50px 10px;
+    text-align: center;
+    width: 100%;
 }
 .popup .caixa .corpo .row.selecionarItens .areaSuperior {
     font-size: 18px;
@@ -1799,16 +1898,33 @@ html body {
 }
 .popup .caixa .corpo .row.selecionarItens .areaInferior .table thead tr td,
 .popup .caixa .corpo .row.selecionarItens .areaInferior .table thead tr th {
-    border-bottom-width: 1px !important;
-    font-size: 10pt;
+    background-color: #eef2f6;
+    border-top: 0px !important;
+    border-bottom: 1px solid #d7dee5 !important;
+    color: #5a6b7b;
+    font-size: 8.5pt;
     font-weight: 600;
-    text-align: center;
+    letter-spacing: 0.03em;
+    padding: 7px 8px;
+    text-align: left;
+    text-transform: uppercase;
 }
 .popup .caixa .corpo .row.selecionarItens .areaInferior .table tbody tr td {
+    border-top: 1px solid #f0f0f0;
     font-size: 9pt;
-    padding: 5px;
+    padding: 6px 8px;
     vertical-align: middle;
-    line-height: 10pt;
+    line-height: 11pt;
+}
+.popup .caixa .corpo .row.selecionarItens .areaInferior .table tbody tr:nth-child(even) {
+    background-color: #f7f9fb;
+}
+.popup .caixa .corpo .row.selecionarItens .areaInferior .table tbody tr:hover {
+    background-color: #eef6fc;
+}
+.popup .caixa .corpo .row.selecionarItens .areaInferior .table td.center,
+.popup .caixa .corpo .row.selecionarItens .areaInferior .table th.center {
+    text-align: center;
 }
 .popup .caixa .corpo .row.selecionarItens .areaInferior .table tbody tr td .botaoSelecionarMedicamento {
     font-size: 20pt;
