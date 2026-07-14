@@ -1,0 +1,58 @@
+
+
+02/10/2022 23:06:04 ------ INÍCIO IMPORTAÇÃO -----
+02/10/2022 23:06:04 - Linha[0]: CRM;UF;Nome
+02/10/2022 23:06:04 - Linha[1]: 2700035;AL;Abelardo Perez
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[2]: 2700151;AL;Adalberto Armas
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[3]: 2900172;BA;Adis Gomez
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[4]: 2900013;BA;Adismary Ceballos
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[5]: 2300098;CE;Addamelis Weeden
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[6]: 2300075;CE;Adianet Rojas
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[7]: 5300034;DF;Juan Jose
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[8]: 5300025;DF;Aida Ana Villalon
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[9]: 5300134;DF;Cabrera Ramirez
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[10]: 2100184;MA;Adniel Marron
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[11]: 2100065;MA;Juan Cox
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[12]: 31065;MG;Acelia Oliveros
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[13]: 3100013;MG;Aimara Larduet
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[14]: 3101365;MG;João da Silva
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[15]: 3300021;RJ;Adelaide Grau
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[16]: 3300341;RJ;Alberto Reyes
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[17]: 3300134;RJ;Paz Olivera
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[18]: 1100096;RO;Aida Parra
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[19]: 1100432;RO;Jose Perez
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[20]: 4300198;RS;Antônio de Souza
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[21]: 4300100;RS;Adis Oyarzabal
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[22]: 4300076;RS;Infante Dominguez
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[23]: 23870;SP;Abel Jesus
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[24]: 3500543;SP;Ada Alicia
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[25]: 3500053;SP;Alaide Sosa
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04 - Linha[26]: 3500142;SP;Abel Miguel
+02/10/2022 23:06:04 - SUCESSO - Médico importado com sucesso
+02/10/2022 23:06:04Importação realizada com sucesso.<br/>Médicos inseridos: 26.
+02/10/2022 23:06:04 ------ TÉRMINO IMPORTAÇÃO -----

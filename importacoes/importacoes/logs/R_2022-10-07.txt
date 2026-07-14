@@ -1,0 +1,1624 @@
+
+
+07/10/2022 23:23:33 ------ INÍCIO IMPORTAÇÃO -----
+07/10/2022 23:23:33 - Linha[0]: Código;Descrição
+07/10/2022 23:23:33 - Linha[1]: 00S;Solicitação pré-autorizada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[2]: 01S;Solicitação parcialmente pré-autorizada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[3]: 02S;Solicitação não autorizada. Nenhum medicamento autorizado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[4]: 10S;Solicitação não autorizada. Login não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[5]: 11S;Solicitação não autorizada. Senha não informada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[6]: 12S;Solicitação não autorizada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[7]: 13S;Solicitação não autorizada. Farmácia está ligada a um concentrador.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[8]: 14S;Solicitação não autorizada. CNPJ do estabelecimento não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[9]: 15S;Solicitação não autorizada. Estabelecimento não credenciado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[10]: 16S;Solicitação não autorizada. CPF do paciente não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[11]: 17S;Solicitação não autorizada. CPF do paciente é inválido.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[12]: 18S;Solicitação não autorizada. CPF não cadastrado na Receita Federal.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[13]: 19S;Solicitação não autorizada. CRM do médico que emitiu a receita não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[14]: 20S;Solicitação não autorizada. Sigla UF CRM do médico que emitiu a receita não informada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[15]: 21S;Solicitação não autorizada. Sigla UF CRM do médico que emitiu a receita inválida.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[16]: 22S;Solicitação não autorizada. Data de emissão da Receita não informada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[17]: 23S;Solicitação não autorizada. Data de emissão inválida.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[18]: 24S;Solicitação não autorizada. Prescrição médica não tem mais validade.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[19]: 25S;Solicitação não autorizada. Código de Solicitação da Farmácia não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[20]: 26S;Solicitação não autorizada. Lista de medicamento não informada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[21]: 27S;Solicitação não autorizada. Combinação restritiva de medicamentos
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[22]: 28S;Solicitação não autorizada. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[23]: 29S;Solicitação não autorizada. CNPJ do estabelecimento informado é inválido.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[24]: 30S;Solicitação não autorizada. CRM do médico que emitiu a receita é inválido.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[25]: 31S;Solicitação não autorizada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[26]: 32S;Solicitação não autorizada. Problemas com o cadastro do login e senha.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[27]: 33S;Solicitação não autorizada. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[28]: 34S;Solicitação não autorizada. Erro no cadastro do concentrador.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[29]: 35S;Solicitação não autorizada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[30]: 36S;Solicitação não autorizada. Erro no cadastro da farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[31]: 37S;Solicitação não autorizada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[32]: 38S;Solicitação não autorizada. Estabelecimento inativo.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[33]: 39S;Solicitação não autorizada. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[34]: 40S;Solicitação não autorizada. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[35]: 42S;Solicitação não autorizada. Caractere inválido no campo CRM. Este campo só pode conter caracteres númericos.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[36]: 43S;Solicitação não autorizada. Limite de carecteres para o campo código de Solicitação ultrapassado. A quantidade máxima de caracteres para este campo é 15 caracteres.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[37]: 44S;Solicitação não autorizada. Caractere inválido no campo código da Solicitação. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[38]: 45S;Solicitação não autorizada. Não há subsídio definido para o princípio ativo/concentração corrente.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[39]: 46S;Solicitação não autorizada. Não há referêcia definida para o princípio ativo/concentração corrente.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[40]: 47S;Solicitação não autorizada. Não é permitida a autorização de anticoncepcionais para pacientes do sexo masculino.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[41]: 48S;Solicitação não autorizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[42]: 49S;Solicitação não autorizada. DNA da estação não informado.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[43]: 50S;Solicitação não autorizada. Computador não autorizado a realizar transações por esta farmácia. Necessário acessar o portal da farmácia para cadastrar este computador.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[44]: 51S;Solicitação não autorizada. DNA da transação gerado pelo GBAS é inválido.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[45]: 52S;Solicitação não autorizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[46]: 53S;Solicitação não autorizada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[47]: 54S;Solicitação não autorizada. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[48]: 55S;Solicitação não autorizada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[49]: 56S;Solicitação não autorizada. A senha do vendedor não foi informada.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[50]: 70S;Solicitação não autorizada. Erro ao recuperar a farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[51]: 71S;Solicitação não autorizada. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[52]: 72S;Solicitação não autorizada. Erro ao recuperar os dados do usuário farmácia.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[53]: 73S;Solicitação não autorizada. Erro ao recuperar o cpf da pessoa.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[54]: 74S;Solicitação não autorizada. Erro ao obter combinação restritiva.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[55]: 75S;Solicitação não autorizada. Erro ao obter princípios ativos por código de barra.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:33 - Linha[56]: 76S;Solicitação não autorizada. Erro ao obter princípios ativos.
+07/10/2022 23:23:33 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[57]: 77S;Solicitação não autorizada. Erro ao realizar combinação restritiva por período.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[58]: 78S;Solicitação não autorizada. Erro ao obter princípios ativos por código de barra.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[59]: 79S;Solicitação não autorizada. Erro ao obter principio combinação restritiva.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[60]: 80S;Solicitação não autorizada. Erro ao obter recuperar pessoa principio limite restritivo.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[61]: 81S;Solicitação não autorizada. Erro ao obter recuperar os dados do medicamento por código de barra.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[62]: 82S;Solicitação não autorizada. Erro ao criar hash de senha.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[63]: 83S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[64]: 84S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[65]: 85S;Solicitação não autorizada. Erro no cálculo da quantidade autorizada.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[66]: 86S;Solicitação não autorizada. Erro gerando o número da autorização.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[67]: 87S;Solicitação não autorizada. Erro ao calcular o valor subsidiado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[68]: 88S;Solicitação não autorizada. Erro ao recuperar o medicamento pelo código de barras.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[69]: 89S;Solicitação não autorizada. Erro ao iniciar transação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[70]: 90S;Solicitação não autorizada. Erro ao inserir Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[71]: 91S;Solicitação não autorizada. Erro ao inserir Solicitação medicamento.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[72]: 92S;Solicitação não autorizada. Erro ao obter limite do princípio ativo.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[73]: 93S;Solicitação não autorizada. Erro ao obter concentração do medicamento.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[74]: 94S;Solicitação não autorizada. Erro ao obter subsídio do medicamento.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[75]: 95S;Solicitação não autorizada. Erro ao obter referência da concentração.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[76]: 96S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[77]: 97S;Solicitação não autorizada. Não foi possível enviar o email da Solicitação de pré-autorização.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[78]: 98S;Solicitação não autorizada. Credenciais do concentrador sendo utilizada na Solicitação. Favor utilizar a credencial da farmácia.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[79]: 99S;Solicitação não autorizada. Não foi possível verificar o CNPJ do concentrador enviado na Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[80]: 100S;Solicitação não autorizada. O CPF informado está cancelado por encerramento de espólio na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[81]: 101S;Solicitação não autorizada. O CPF informado está suspenso na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[82]: 102S;Solicitação não autorizada. O CPF informado está cancelado por óbito sem espólio na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[83]: 103S;Solicitação não autorizada. O CPF informado está pendente de regularização na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[84]: 104S;Solicitação não autorizada. O CPF informado está cancelado por multiplicidade na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[85]: 105S;Solicitação não autorizada. O CPF informado está nulo na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[86]: 106S;Solicitação não autorizada. O CPF informado está cancelado de ofício na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[87]: 107S;Solicitação não autorizada. O CPF informado não está habilitado para testes no ambiente de homologação. Favor utilize a massa de dados disponivel no portal da farmácia.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[88]: 108S;Solicitação não autorizada. O CPF informado está cadastrado somente para testes em homologação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[89]: 109S;Solicitação não autorizada. O endereço físico do computador não foi informado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[90]: 110S;Solicitação não autorizada. Não é permitida a autorização de produto geriátrico para pacientes com idade menor que 60 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[91]: 111S;Solicitação não autorizada. Erro ao calcular idade do paciente.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[92]: 112S;Solicitação não autorizada. A patologia do medicamento solicitado não faz parte do programa.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[93]: 113S;Solicitação não autorizada. Erro ao obter idEstacao no banco de dados.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[94]: 114S;Solicitação não autorizada. O CPF informado está registrado no SISOBI (Sistema de Obitos) do Ministério da Previêcia.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[95]: 119S;Solicitação não autorizada. O CNPJ informado está nulo na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[96]: 120S;Solicitação não autorizada. O CNPJ informado está suspenso na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[97]: 121S;Solicitação não autorizada. O CNPJ informado está inapto na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[98]: 122S;Solicitação não autorizada. O CNPJ informado está baixado na Receita Federal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[99]: 00SM;Medicamento pré-autorizado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[100]: 02SM;Medicamento não autorizado. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[101]: 10SM;Medicamento não autorizado. Código de barras do medicamento não informado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[102]: 11SM;Medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[103]: 12SM;Medicamento não autorizado. Quantidade diária prescrita não informada.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[104]: 13SM;Medicamento não autorizado. Quantidade diária prescrita inválida. A quantidade diária prescrita só pode conter números inteiros.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[105]: 14SM;Medicamento não autorizado. Quantidade diária prescrita é maior que a permitida.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[106]: 15SM;Medicamento não autorizado. Quantidade solicitada não informada.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[107]: 16SM;Medicamento não autorizado. Quantidade solicitada inválida. A quantidade solicitada só pode conter números inteiros.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[108]: 17SM;Medicamento não autorizado. Quantidade solicitada é menor do que a quantidade de apresentação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[109]: 18SM;Medicamento não autorizado. Preço de venda unitário de 1 unidade de apresentação do medicamento não informado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[110]: 19SM;Medicamento não autorizado. Preço de venda do medicamento inválido. O preço de venda do medicamento só pode conter números monetários.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[111]: 20SM;Medicamento não autorizado. Combinação restritiva.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[112]: 21SM;Medicamento não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[113]: 22SM;Medicamento não autorizado. Quantidade autorizada disponível é menor do que a quantidade de apresentação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[114]: 23SM;Medicamento não autorizado. Quantidade prescrita é menor do que uma unidade (1) farmacotécnica.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[115]: 24SM;Medicamento não autorizado. Dados inválidos na Solicitação.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[116]: 25SM;Medicamento não autorizado. Erro no cadastro da quantidade máxima do princípio ativo.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[117]: 26SM;Medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[118]: 27SM;Medicamento não autorizado. Combinação restritiva por período.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[119]: 28SM;Medicamento não autorizado. A quantidade solicitada ultrapassa a prescrita mensal.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[120]: 29SM;Medicamento não autorizado. Medicamento não habilitado.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[121]: 30SM;Medicamento não autorizado. Valor de venda da apresentação é menor do que R$ 1,00.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[122]: 31SM;Medicamento não autorizado. Não é permitida a autorização de anticoncepcionais para pacientes do sexo masculino.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[123]: 32SM;Medicamento não autorizado. Não é permitida a autorização de produto geriátrico para pacientes com idade menor que 60 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[124]: 33SM;Medicamento não autorizado. Valor unitário de venda da farmácia maior que o valor de referêcia do Ministério da Saúde. Para os medicamentos deste princípio ativo, o valor unitário de venda particado pela farmácia não pode ser maior que o valor de referêcia do Ministério da Saúde.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[125]: 34SM;Medicamento não autorizado. O medicamento não pode ser autorizado por Farmácias participantes do Programa Farmácia Popular (Unidades Próprias).
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[126]: 35SM;Medicamento não autorizado. O medicamento não pode ser autorizado por Farmácias participantes do Programa Aqui Tem Farmácia Popular (Redes privadas).
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[127]: 36SM;Medicamento não autorizado. Não é permitida a autorização da patologia anticoncepção para pacientes com idade menor que 10 anos ou maior que 60 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[128]: 37SM;Medicamento não autorizado. Não é permitida a autorização da patologia dislipidemia para paciente com idade menor ou igual que 35 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[129]: 38SM;Medicamento não autorizado. Não é permitida a autorização da patologia Parkinson para pacientes com idade menor ou igual que 50 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[130]: 39SM;Medicamento não autorizado. Não é permitida a autorização da patologia hipertensão para pacientes com idade menor ou igual que 20 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[131]: 40SM;Medicamento não autorizado. Não é permitida a autorização da patologia osteoporose para pacientes com idade menor ou igual que 40 anos.
+07/10/2022 23:23:34 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:34 - Linha[132]: 00A;Pré-autorização confirmada com sucesso. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[133]: 01A;Pré-autorização parcialmente confirmada. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[134]: 02A;Pré-autorização não confirmada. Nenhum medicamento autorizado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[135]: 10A;Pré-autorização não confirmada. Login não informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[136]: 11A;Pré-autorização não confirmada. Senha não informada.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[137]: 12A;Pré-autorização não confirmada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[138]: 13A;Pré-autorização não confirmada. A farmácia logada não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[139]: 14A;Pré-autorização não confirmada. Código de Solicitação da Farmácia não informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[140]: 15A;Pré-autorização não confirmada. Código da Solicitação da Farmácia é inválido ou inexistente.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[141]: 16A;Pré-autorização não confirmada. Número da Autorização não informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[142]: 17A;Pré-autorização não confirmada. Número da Autorização informado inválido ou inexistente.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[143]: 18A;Pré-autorização não confirmada. Número do cupom fiscal não informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[144]: 19A;Pré-autorização não confirmada. Solicitação realizada a mais de 24h.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[145]: 20A;Pré-autorização não confirmada. Código da Solicitação da Farmácia é inválido ou inexistente.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[146]: 21A;Pré-autorização não confirmada. Solicitação realizada a mais de 24h.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[147]: 22A;Pré-autorização não confirmada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[148]: 23A;Pré-autorização não confirmada. Problemas com o cadastro do login e senha. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[149]: 24A;Pré-autorização não confirmada. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[150]: 25A;Pré-autorização não confirmada. Erro no cadastro do concentrador. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[151]: 26A;Pré-autorização não confirmada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[152]: 27A;Pré-autorização não confirmada. Erro no cadastro da farmácia. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[153]: 28A;Pré-autorização não confirmada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[154]: 29A;Pré-autorização não confirmada. Estabelecimento inativo. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[155]: 30A;Pré-autorização não confirmada. Limite de carecteres para o campo NÚMERO DO CUPOM FISCAL ultrapassado. A quantidade máxima de caracteres para este campo é 30 caracteres.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[156]: 31A;Pré-autorização não confirmada. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[157]: 32A;Pré-autorização não confirmada. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[158]: 33A;Pré-autorização não confirmada. Caractere inválido no campo código da Solicitação. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[159]: 34A;Pré-autorização não confirmada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[160]: 35A;Pré-autorização não confirmada. Problemas com o cadastro do login e senha.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[161]: 36A;Pré-autorização não confirmada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[162]: 37A;Pré-autorização não confirmada. Estabelecimento inativo.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[163]: 38A;Pré-autorização não confirmada. Erro no cadastro do concentrador.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[164]: 39A;Pré-autorização não confirmada. Erro no cadastro do concentrador.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[165]: 40A;Pré-autorização não confirmada. Estabelecimento inativo.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[166]: 41A;Pré-autorização não confirmada. O usuário concentrador logado não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[167]: 42A;Pré-autorização já foi confirmada na 2. fase com sucesso anteriormente. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[168]: 43A;Pré-autorização já foi confirmada na 3. fase com sucesso anteriormente. Venda já efetivada.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[169]: 44A;Pré-autorização não confirmada. Caractere inválido no campo cupom fiscal. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[170]: 45A;Pré-autorização não confirmada. Cupom Fiscal inválido.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[171]: 46A;Pré-autorização não confirmada. Não existem medicamentos pré-autorizados na 1.FASE.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[172]: 47A;Pré-autorização não confirmada. Combinação restritiva de medicamentos.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[173]: 48A;Pré-autorização não confirmada. Transação concorrente. Esta pré-autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[174]: 49A;Pré-autorização não confirmada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[175]: 50A;Pré-autorização não confirmada. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[176]: 51A;Pré-autorização não confirmada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[177]: 52A;Pré-autorização não confirmada. A senha do vendedor não foi informada.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[178]: 70A;Pré-autorização não confirmada. Erro ao criar hash de senha.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[179]: 71A;Pré-autorização não confirmada. Erro ao obter Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[180]: 72A;Pré-autorização não confirmada. Erro ao obter usuário farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[181]: 73A;Pré-autorização não confirmada. Erro no cadastro da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[182]: 74A;Pré-autorização não confirmada. Erro no cadastro da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[183]: 75A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[184]: 76A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[185]: 77A;Pré-autorização não confirmada. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[186]: 78A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[187]: 79A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[188]: 80A;Pré-autorização não confirmada. Erro ao obter Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[189]: 81A;Pré-autorização não confirmada. Erro ao obter lista de medicamentos da Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[190]: 82A;Pré-autorização não confirmada. Erro ao iniciar transação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[191]: 83A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[192]: 84A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[193]: 85A;Pré-autorização não confirmada. Erro ao obter dados em um dos medicamentos.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[194]: 86A;Pré-autorização não confirmada. Erro ao obter concentração medicamento.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[195]: 87A;Pré-autorização não confirmada. Erro ao obter pessoa limite.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[196]: 88A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[197]: 89A;Pré-autorização não confirmada. Erro ao obter os dados Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[198]: 90A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[199]: 91A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[200]: 92A;Pré-autorização não confirmada. Não foi possível enviar o email de confirmação da pré-autorização.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[201]: 93A;Pré-autorização não confirmada. Não foi possível obter os dados do paciente.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[202]: 94A;Pré-autorização não confirmada. Não foi possível obter os princípios ativos do EAN.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[203]: 95A;Pré-autorização não confirmada. Não foi possível obter os EANs da Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[204]: 96A;Pré-autorização não confirmada. Não foi possível obter o princípio ativo de um dos EANs.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[205]: 97A;Pré-autorização não confirmada. Não foi possível validar a combinação por período.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[206]: 98A;Pré-autorização não confirmada. O endereço físico do computador não está cadastrado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[207]: 99A;Pré-autorização não confirmada. Erro ao validar o endereço físico do computador.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[208]: 100A;Pré-autorização não confirmada. O endereço físico do computador não foi informado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[209]: 00AM;Pré-autorização do medicamento confirmada com sucesso.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[210]: 10AM;Pré-autorização do medicamento não confirmada. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[211]: 11AM;Pré-autorização do medicamento não confirmada. O medicamento não foi pré-autorizado na Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[212]: 12AM;Pré-autorização do medicamento não confirmada. Dados inválidos na Solicitação.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[213]: 13AM;Pré-autorização do medicamento não confirmada. Combinação restritiva por período.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[214]: 00R;Recebimento confirmado com sucesso.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[215]: 01R;Recebimento parcialmente confirmado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[216]: 02R;Recebimento não confirmado. Nenhum medicamento confirmado.
+07/10/2022 23:23:35 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:35 - Linha[217]: 10R;Recebimento não confirmado. Login não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[218]: 11R;Recebimento não confirmado. Senha não informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[219]: 12R;Recebimento não confirmado. Número da autorização não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[220]: 13R;Recebimento não confirmado. Número do cupom fiscal não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[221]: 14R;Recebimento não confirmado. Lista de medicamentos não informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[222]: 15R;Recebimento não confirmado. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[223]: 16R;Recebimento não confirmado. Número de pré-autorização não existe no banco de dados do Ministério da Saúde.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[224]: 17R;Recebimento não confirmado. Pré-autorização não confirmada junto ao Ministério da Saúde. A pré-autorização só é confirmada quando o campo statusConfirmacao retorna o valor '4N74 - DATASUS aguarda retorno de recebimento da confirmação da pré-autorização' no retorno do Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[225]: 18R;Recebimento não confirmado. Número de cupom fiscal não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[226]: 19R;Recebimento não confirmado. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[227]: 20R;Recebimento não confirmado. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[228]: 21R;Recebimento não confirmado. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[229]: 22R;Recebimento não confirmado. Problemas com o cadastro do login e senha.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[230]: 23R;Recebimento já foi confirmado com sucesso anteriormente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[231]: 24R;Recebimento não confirmado. O Processo de Confirmação da pré-Autorização 2. fase foi realizado a mais de 6 horas.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[232]: 25R;Recebimento não confirmado. Erro no cadastro do concentrador.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[233]: 26R;Recebimento não confirmado. Erro no cadastro do concentrador.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[234]: 27R;Recebimento não confirmado. Estabelecimento inativo.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[235]: 28R;Recebimento não confirmado. O usuário concentrador logado não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[236]: 29R;Recebimento não confirmado. Estabelecimento inativo.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[237]: 30R;Recebimento não confirmado. A farmácia logada não tem permissão para confirmar o recebimento da autorização informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[238]: 31R;Recebimento não confirmado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[239]: 32R;Recebimento não confirmado. Lista de medicamentos não informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[240]: 33R;Recebimento não confirmado. Transação concorrente. A autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[241]: 34R;Recebimento não confirmado. O login do vendedor não informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[242]: 35R;Recebimento não confirmado. A senha vendedor não foi informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[243]: 36R;Recebimento não confirmado. O login ou senha do vendedor inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[244]: 37R;Recebimento não confirmado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[245]: 38R;Recebimento não confirmado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[246]: 39R;Recebimento não confirmado. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[247]: 40R;Recebimento não confirmado. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[248]: 70R;Recebimento não confirmado. Erro ao criar hash de senha.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[249]: 71R;Recebimento não confirmado. Erro ao obter dados da transação.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[250]: 72R;Recebimento não confirmado. Erro ao obter usuário farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[251]: 73R;Recebimento não confirmado. Erro no cadastro da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[252]: 74R;Recebimento não confirmado. Erro no cadastro da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[253]: 75R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[254]: 76R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[255]: 77R;Recebimento não confirmado. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[256]: 78R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[257]: 79R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[258]: 80R;Recebimento não confirmado. Erro ao processar o recebimento da confirmacao.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[259]: 81R;Recebimento não confirmado. Erro ao recuperar os dados do medicamento por código de barra.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[260]: 82R;Recebimento não confirmado. Erro ao inserir o limite para controle do principio limite por cpf.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[261]: 83R;Recebimento não confirmado. Erro ao alterar o limite para controle do principio limite por cpf.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[262]: 84R;Recebimento não confirmado. Não foi possível enviar o e-mail do recebimento da confirmação.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[263]: 85R;Recebimento não confirmado. A confirmação do recebimento desta pré-autorização já está em execução. Por gentileza, aguarde a finalização.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[264]: 86R;Recebimento não confirmado. O endereço físico do computador não está cadastrado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[265]: 87R;Recebimento não confirmado. Erro ao validar o endereço físico do computador.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[266]: 88R;Recebimento não confirmado. O endereço físico do computador não foi informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[267]: 89R;Recebimento não confirmado. Não há referência definida para a concentração corrente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[268]: 90R;Recebimento não confirmado. Não existe referência definida para o princípio ativo corrente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[269]: 91R;Recebimento não confirmado. Erro ao obter saldo do paciente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[270]: 92R;Recebimento não confirmado. Erro ao obter cartão master do paciente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[271]: 93R;Recebimento não confirmado. Erro ao manter o batimento do cartão master do paciente.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[272]: 00RM;Recebimento do medicamento confirmado com sucesso.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[273]: 02RM;Recebimento do medicamento não confirmado. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[274]: 10RM;Recebimento do medicamento não confirmado. Código de barras não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[275]: 11RM;Recebimento do medicamento não confirmado. Quantidade autorizada não informada.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[276]: 12RM;Recebimento do medicamento não confirmado. Valor da parcela do Ministério da Saúde não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[277]: 13RM;Recebimento do medicamento não confirmado. Valor da parcela do paciente não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[278]: 14RM;Recebimento do medicamento não confirmado. Código de barras não consta na lista de medicamentos confirmados.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[279]: 15RM;Recebimento do medicamento não confirmado. Quantidade autorizada não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[280]: 16RM;Recebimento do medicamento não confirmado. Valor da parcela do Ministério da Saúde não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[281]: 17RM;Recebimento do medicamento não confirmado. Valor da parcela do paciente não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[282]: 18RM;Recebimento do medicamento não confirmado. O Limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[283]: 19RM;Recebimento do medicamento não confirmado. Dados em um ou mais medicamentos da lista não conferem com os enviados no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[284]: 20RM;Recebimento do medicamento não confirmado. Medicamento não faz parte do programa.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[285]: 21RM;Recebimento do medicamento não confirmado. Dados inválidos na Solicitação.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[286]: 22RM;Recebimento do medicamento não confirmado. Medicamento não consta na lista de medicamentos da autorização.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[287]: 23RM;Recebimento do medicamento não confirmado. Medicamento não foi autorizado no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[288]: 24RM;Recebimento do medicamento não confirmado. Valor de venda da farmácia não confere com os dados enviados no processo de confirmação da pré-autorização 2. fase para este medicamento.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[289]: 00E;Estorno autorizado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[290]: 01E;Estorno parcialmente autorizado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[291]: 02E;Estorno não efetuado. Nenhum medicamento estornado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:36 - Linha[292]: 10E;Estorno não autorizado. Login não informado.
+07/10/2022 23:23:36 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[293]: 11E;Estorno não autorizado. Senha não informada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[294]: 12E;Estorno não autorizado. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[295]: 13E;Estorno não autorizado. Farmácia está ligada a um concentrador.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[296]: 14E;Estorno não autorizado. CNPJ estabelecimento não informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[297]: 15E;Estorno não autorizado. Estabelecimento não credenciado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[298]: 16E;Estorno não autorizado. Número da Autorização não informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[299]: 17E;Estorno não autorizado. Número da Autorização não pertence ao estabelecimento informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[300]: 18E;Estorno não autorizado. Lista de medicamento não informada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[301]: 19E;Estorno não autorizado. CNPJ do estabelecimento informado é inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[302]: 20E;Estorno não autorizado. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[303]: 21E;Estorno não autorizado. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[304]: 22E;Estorno não autorizado. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[305]: 23E;Estorno não autorizado. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[306]: 24E;Estorno não autorizado. Erro no cadastro do concentrador.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[307]: 25E;Estorno não autorizado. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[308]: 26E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[309]: 27E;Estorno não autorizado. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[310]: 28E;Estorno não autorizado. Estabelecimento inativo.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[311]: 29E;Estorno não autorizado. Número da Autorização inválido, inexistente ou não confirmada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[312]: 30E;Estorno não autorizado. O Estorno não pode ser realizado nesta farmácia pois a Solicitação foi realizada em uma farmácia que pertence a outra rede de farmácias.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[313]: 31E;Estorno não autorizado. Erro na verificação da Solicitação para estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[314]: 32E;Estorno não autorizado. Não há subsídio definido para o princípio ativo/concentração corrente.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[315]: 33E;Estorno não autorizado. Problemas com o cadastro do login e senha.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[316]: 34E;Estorno não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[317]: 35E;Estorno não autorizado. O endereço físico do computador não está cadastrado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[318]: 36E;Estorno não autorizado. Erro ao validar o endereço físico do computador.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[319]: 37E;Estorno não autorizado. O endereço físico do computador não foi informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[320]: 38E;Estorno não autorizado. Transação concorrente. A autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[321]: 39E;Estorno não autorizado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[322]: 40E;Estorno não autorizado. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[323]: 41E;Estorno não autorizado. O vendedor não está autorizado a realizar estorno para esta farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[324]: 42E;Estorno não autorizado. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[325]: 43E;Estorno não autorizado. A senha do vendedor não foi informada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[326]: 70E;Estorno não autorizado. Erro ao recuperar a farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[327]: 71E;Estorno não autorizado. Erro ao obter Solicitação.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[328]: 72E;Estorno não autorizado. Erro ao obter usuário farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[329]: 73E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[330]: 74E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[331]: 75E;Estorno não autorizado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[332]: 76E;Estorno não autorizado. Erro ao obter dados da farmácia.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[333]: 77E;Estorno não autorizado. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[334]: 78E;Estorno não autorizado. Erro ao criar hash de senha.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[335]: 79E;Estorno não autorizado. Erro ao recuperar os dados do medicamento por código de barra.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[336]: 80E;Estorno não autorizado. Erro ao solicitar estorno através do número da autorização.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[337]: 81E;Estorno não autorizado. Erro ao obter dados dos medicamentos.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[338]: 82E;Estorno não autorizado. Erro ao iniciar transação.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[339]: 83E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[340]: 84E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[341]: 85E;Estorno não autorizado. Erro ao obter concentração do medicamento.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[342]: 86E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[343]: 87E;Estorno não autorizado. Erro ao executar estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[344]: 88E;Estorno não autorizado. Erro ao gerar número do estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[345]: 89E;Estorno não autorizado. Erro ao executar estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[346]: 90E;Estorno não autorizado. Não foi possível enviar o email de confirmação do estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[347]: 91E;Estorno não autorizado. O estorno desta autorização já está em execução. Por gentileza, aguarde a finalização do estorno.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[348]: 00EM;Estorno do medicamento autorizado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[349]: 01EM;Estorno do medicamento parcialmente autorizado. Quantidade devolvida é menor do que a quantidade autorizada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[350]: 02EM;Estorno do medicamento não autorizado. Quantidade autorizada deste medicamento é igual 0. Medicamento já foi estornado ou não foi autorizado ou confirmado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[351]: 10EM;Estorno do medicamento não autorizado. Código de barras do medicamento não informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[352]: 11EM;Estorno do medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[353]: 12EM;Estorno do medicamento não autorizado. Medicamento não foi solicitado nesta autorização.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[354]: 13EM;Estorno do medicamento não autorizado. Quantidade devolvida não informada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[355]: 14EM;Estorno do medicamento não autorizado. Quantidade devolvida é maior do que a quantidade autorizada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[356]: 15EM;Estorno do medicamento não autorizado. Quantidade devolvida é menor do que 1 unidade de apresentação.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[357]: 16EM;Estorno do medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[358]: 17EM;Estorno do medicamento não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[359]: 18EM;Estorno do medicamento não autorizado. Dados inválidos na Solicitação.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[360]: 19EM;Estorno do medicamento não autorizado. Medicamento não autorizado na Solicitação corrente.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[361]: 00P;Pesquisa realizada com sucesso.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[362]: 01P;Pesquisa realizada com sucesso. Não existem transações para o período informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[363]: 10P;Pesquisa não realizada. Login não informado.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[364]: 11P;Pesquisa não realizada. Senha não informada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[365]: 12P;Pesquisa não realizada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[366]: 13P;Pesquisa não realizada. Cnpj não preenchido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[367]: 14P;Pesquisa não realizada. Cnpj inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[368]: 15P;Pesquisa não realizada. Cnpj Matriz inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[369]: 16P;Pesquisa não realizada. Data início não preenchida.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[370]: 17P;Pesquisa não realizada. Número da página deve ser maior ou igual a 0.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[371]: 18P;Pesquisa não realizada.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:37 - Linha[372]: 19P;Pesquisa não realizada. Período informado é inválido.
+07/10/2022 23:23:37 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[373]: 20P;Pesquisa não realizada. Não foi possível realizar a pesquisa.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[374]: 21P;Pesquisa não realizada. Farmácia está ligada a um concentrador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[375]: 22P;Pesquisa não realizada. Estabelecimento não credenciado.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[376]: 23P;Pesquisa não realizada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[377]: 24P;Pesquisa não realizada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[378]: 25P;Pesquisa não realizada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[379]: 26P;Pesquisa não realizada. Estabelecimento inativo.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[380]: 27P;Pesquisa não realizada. Problemas com o cadastro do login e senha.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[381]: 28P;Pesquisa não realizada. Problemas com o cadastro do concentrador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[382]: 29P;Pesquisa não realizada. Problemas com o cadastro do concentrador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[383]: 30P;Pesquisa não realizada. Problemas com o cadastro da farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[384]: 31P;Pesquisa não realizada. Problemas com o cadastro da farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[385]: 32P;Pesquisa não realizada. Pagina informada não existe.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[386]: 33P;Pesquisa não realizada. Status da transação não informado.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[387]: 34P;Pesquisa não realizada. Status da transação só pode ser preenchido '2F'.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[388]: 35P;Pesquisa não realizada. O endereço físico do computador não está cadastrado.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[389]: 36P;Pesquisa não realizada. Erro ao validar o endereço físico do computador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[390]: 37P;Pesquisa não realizada. O endereço físico do computador não foi informado.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[391]: 38P;Pesquisa não realizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[392]: 39P;Pesquisa não realizada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[393]: 40P;Pesquisa não realizada. O vendedor não está autorizado a realizar estorno para esta farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[394]: 41P;Pesquisa não realizada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[395]: 42P;Pesquisa não realizada. A senha do vendedor não foi informada.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[396]: 70P;Pesquisa não realizada. Erro no processo de validacação no ambiente DATASUS.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[397]: 71P;Pesquisa não realizada. Erro ao criar hash da senha.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[398]: 72P;Pesquisa não realizada. Erro ao recuperar usuário.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[399]: 73P;Pesquisa não realizada. Erro ao obter farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[400]: 74P;Pesquisa não realizada. Erro ao obter os dados do concentrador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[401]: 75P;Pesquisa não realizada. Erro no cadastro do concentrador.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[402]: 76P;Pesquisa não realizada. Erro ao obter cadastro da farmácia.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38 - Linha[403]: 77P;Pesquisa não realizada. Erro ao realizar pesquisa.
+07/10/2022 23:23:38 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:23:38Importação realizada com sucesso.<br/>Retornos inseridos: 403.
+07/10/2022 23:23:38 ------ TÉRMINO IMPORTAÇÃO -----
+
+
+07/10/2022 23:24:50 ------ INÍCIO IMPORTAÇÃO -----
+07/10/2022 23:24:50 - Linha[0]: Código;Descrição
+07/10/2022 23:24:50 - Linha[1]: 00S;Solicitação pré-autorizada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[2]: 01S;Solicitação parcialmente pré-autorizada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[3]: 02S;Solicitação não autorizada. Nenhum medicamento autorizado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[4]: 10S;Solicitação não autorizada. Login não informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[5]: 11S;Solicitação não autorizada. Senha não informada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[6]: 12S;Solicitação não autorizada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[7]: 13S;Solicitação não autorizada. Farmácia está ligada a um concentrador.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[8]: 14S;Solicitação não autorizada. CNPJ do estabelecimento não informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[9]: 15S;Solicitação não autorizada. Estabelecimento não credenciado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[10]: 16S;Solicitação não autorizada. CPF do paciente não informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[11]: 17S;Solicitação não autorizada. CPF do paciente é inválido.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[12]: 18S;Solicitação não autorizada. CPF não cadastrado na Receita Federal.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[13]: 19S;Solicitação não autorizada. CRM do médico que emitiu a receita não informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[14]: 20S;Solicitação não autorizada. Sigla UF CRM do médico que emitiu a receita não informada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[15]: 21S;Solicitação não autorizada. Sigla UF CRM do médico que emitiu a receita inválida.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[16]: 22S;Solicitação não autorizada. Data de emissão da Receita não informada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[17]: 23S;Solicitação não autorizada. Data de emissão inválida.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[18]: 24S;Solicitação não autorizada. Prescrição médica não tem mais validade.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[19]: 25S;Solicitação não autorizada. Código de Solicitação da Farmácia não informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[20]: 26S;Solicitação não autorizada. Lista de medicamento não informada.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[21]: 27S;Solicitação não autorizada. Combinação restritiva de medicamentos
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[22]: 28S;Solicitação não autorizada. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[23]: 29S;Solicitação não autorizada. CNPJ do estabelecimento informado é inválido.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[24]: 30S;Solicitação não autorizada. CRM do médico que emitiu a receita é inválido.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[25]: 31S;Solicitação não autorizada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[26]: 32S;Solicitação não autorizada. Problemas com o cadastro do login e senha.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[27]: 33S;Solicitação não autorizada. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[28]: 34S;Solicitação não autorizada. Erro no cadastro do concentrador.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[29]: 35S;Solicitação não autorizada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[30]: 36S;Solicitação não autorizada. Erro no cadastro da farmácia.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[31]: 37S;Solicitação não autorizada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[32]: 38S;Solicitação não autorizada. Estabelecimento inativo.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[33]: 39S;Solicitação não autorizada. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[34]: 40S;Solicitação não autorizada. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[35]: 42S;Solicitação não autorizada. Caractere inválido no campo CRM. Este campo só pode conter caracteres númericos.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[36]: 43S;Solicitação não autorizada. Limite de carecteres para o campo código de Solicitação ultrapassado. A quantidade máxima de caracteres para este campo é 15 caracteres.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[37]: 44S;Solicitação não autorizada. Caractere inválido no campo código da Solicitação. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[38]: 45S;Solicitação não autorizada. Não há subsídio definido para o princípio ativo/concentração corrente.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[39]: 46S;Solicitação não autorizada. Não há referêcia definida para o princípio ativo/concentração corrente.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[40]: 47S;Solicitação não autorizada. Não é permitida a autorização de anticoncepcionais para pacientes do sexo masculino.
+07/10/2022 23:24:50 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:50 - Linha[41]: 48S;Solicitação não autorizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[42]: 49S;Solicitação não autorizada. DNA da estação não informado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[43]: 50S;Solicitação não autorizada. Computador não autorizado a realizar transações por esta farmácia. Necessário acessar o portal da farmácia para cadastrar este computador.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[44]: 51S;Solicitação não autorizada. DNA da transação gerado pelo GBAS é inválido.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[45]: 52S;Solicitação não autorizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[46]: 53S;Solicitação não autorizada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[47]: 54S;Solicitação não autorizada. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[48]: 55S;Solicitação não autorizada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[49]: 56S;Solicitação não autorizada. A senha do vendedor não foi informada.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[50]: 70S;Solicitação não autorizada. Erro ao recuperar a farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[51]: 71S;Solicitação não autorizada. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[52]: 72S;Solicitação não autorizada. Erro ao recuperar os dados do usuário farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[53]: 73S;Solicitação não autorizada. Erro ao recuperar o cpf da pessoa.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[54]: 74S;Solicitação não autorizada. Erro ao obter combinação restritiva.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[55]: 75S;Solicitação não autorizada. Erro ao obter princípios ativos por código de barra.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[56]: 76S;Solicitação não autorizada. Erro ao obter princípios ativos.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[57]: 77S;Solicitação não autorizada. Erro ao realizar combinação restritiva por período.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[58]: 78S;Solicitação não autorizada. Erro ao obter princípios ativos por código de barra.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[59]: 79S;Solicitação não autorizada. Erro ao obter principio combinação restritiva.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[60]: 80S;Solicitação não autorizada. Erro ao obter recuperar pessoa principio limite restritivo.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[61]: 81S;Solicitação não autorizada. Erro ao obter recuperar os dados do medicamento por código de barra.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[62]: 82S;Solicitação não autorizada. Erro ao criar hash de senha.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[63]: 83S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[64]: 84S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[65]: 85S;Solicitação não autorizada. Erro no cálculo da quantidade autorizada.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[66]: 86S;Solicitação não autorizada. Erro gerando o número da autorização.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[67]: 87S;Solicitação não autorizada. Erro ao calcular o valor subsidiado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[68]: 88S;Solicitação não autorizada. Erro ao recuperar o medicamento pelo código de barras.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[69]: 89S;Solicitação não autorizada. Erro ao iniciar transação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[70]: 90S;Solicitação não autorizada. Erro ao inserir Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[71]: 91S;Solicitação não autorizada. Erro ao inserir Solicitação medicamento.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[72]: 92S;Solicitação não autorizada. Erro ao obter limite do princípio ativo.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[73]: 93S;Solicitação não autorizada. Erro ao obter concentração do medicamento.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[74]: 94S;Solicitação não autorizada. Erro ao obter subsídio do medicamento.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[75]: 95S;Solicitação não autorizada. Erro ao obter referência da concentração.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[76]: 96S;Solicitação não autorizada. Erro ao realizar Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[77]: 97S;Solicitação não autorizada. Não foi possível enviar o email da Solicitação de pré-autorização.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[78]: 98S;Solicitação não autorizada. Credenciais do concentrador sendo utilizada na Solicitação. Favor utilizar a credencial da farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[79]: 99S;Solicitação não autorizada. Não foi possível verificar o CNPJ do concentrador enviado na Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[80]: 100S;Solicitação não autorizada. O CPF informado está cancelado por encerramento de espólio na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[81]: 101S;Solicitação não autorizada. O CPF informado está suspenso na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[82]: 102S;Solicitação não autorizada. O CPF informado está cancelado por óbito sem espólio na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[83]: 103S;Solicitação não autorizada. O CPF informado está pendente de regularização na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[84]: 104S;Solicitação não autorizada. O CPF informado está cancelado por multiplicidade na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[85]: 105S;Solicitação não autorizada. O CPF informado está nulo na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[86]: 106S;Solicitação não autorizada. O CPF informado está cancelado de ofício na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[87]: 107S;Solicitação não autorizada. O CPF informado não está habilitado para testes no ambiente de homologação. Favor utilize a massa de dados disponivel no portal da farmácia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[88]: 108S;Solicitação não autorizada. O CPF informado está cadastrado somente para testes em homologação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[89]: 109S;Solicitação não autorizada. O endereço físico do computador não foi informado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[90]: 110S;Solicitação não autorizada. Não é permitida a autorização de produto geriátrico para pacientes com idade menor que 60 anos.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[91]: 111S;Solicitação não autorizada. Erro ao calcular idade do paciente.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[92]: 112S;Solicitação não autorizada. A patologia do medicamento solicitado não faz parte do programa.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[93]: 113S;Solicitação não autorizada. Erro ao obter idEstacao no banco de dados.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[94]: 114S;Solicitação não autorizada. O CPF informado está registrado no SISOBI (Sistema de Obitos) do Ministério da Previêcia.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[95]: 119S;Solicitação não autorizada. O CNPJ informado está nulo na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[96]: 120S;Solicitação não autorizada. O CNPJ informado está suspenso na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[97]: 121S;Solicitação não autorizada. O CNPJ informado está inapto na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[98]: 122S;Solicitação não autorizada. O CNPJ informado está baixado na Receita Federal.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[99]: 00SM;Medicamento pré-autorizado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[100]: 02SM;Medicamento não autorizado. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[101]: 10SM;Medicamento não autorizado. Código de barras do medicamento não informado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[102]: 11SM;Medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[103]: 12SM;Medicamento não autorizado. Quantidade diária prescrita não informada.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[104]: 13SM;Medicamento não autorizado. Quantidade diária prescrita inválida. A quantidade diária prescrita só pode conter números inteiros.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[105]: 14SM;Medicamento não autorizado. Quantidade diária prescrita é maior que a permitida.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[106]: 15SM;Medicamento não autorizado. Quantidade solicitada não informada.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[107]: 16SM;Medicamento não autorizado. Quantidade solicitada inválida. A quantidade solicitada só pode conter números inteiros.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[108]: 17SM;Medicamento não autorizado. Quantidade solicitada é menor do que a quantidade de apresentação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[109]: 18SM;Medicamento não autorizado. Preço de venda unitário de 1 unidade de apresentação do medicamento não informado.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[110]: 19SM;Medicamento não autorizado. Preço de venda do medicamento inválido. O preço de venda do medicamento só pode conter números monetários.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[111]: 20SM;Medicamento não autorizado. Combinação restritiva.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[112]: 21SM;Medicamento não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[113]: 22SM;Medicamento não autorizado. Quantidade autorizada disponível é menor do que a quantidade de apresentação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[114]: 23SM;Medicamento não autorizado. Quantidade prescrita é menor do que uma unidade (1) farmacotécnica.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[115]: 24SM;Medicamento não autorizado. Dados inválidos na Solicitação.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[116]: 25SM;Medicamento não autorizado. Erro no cadastro da quantidade máxima do princípio ativo.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[117]: 26SM;Medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:51 - Linha[118]: 27SM;Medicamento não autorizado. Combinação restritiva por período.
+07/10/2022 23:24:51 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[119]: 28SM;Medicamento não autorizado. A quantidade solicitada ultrapassa a prescrita mensal.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[120]: 29SM;Medicamento não autorizado. Medicamento não habilitado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[121]: 30SM;Medicamento não autorizado. Valor de venda da apresentação é menor do que R$ 1,00.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[122]: 31SM;Medicamento não autorizado. Não é permitida a autorização de anticoncepcionais para pacientes do sexo masculino.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[123]: 32SM;Medicamento não autorizado. Não é permitida a autorização de produto geriátrico para pacientes com idade menor que 60 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[124]: 33SM;Medicamento não autorizado. Valor unitário de venda da farmácia maior que o valor de referêcia do Ministério da Saúde. Para os medicamentos deste princípio ativo, o valor unitário de venda particado pela farmácia não pode ser maior que o valor de referêcia do Ministério da Saúde.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[125]: 34SM;Medicamento não autorizado. O medicamento não pode ser autorizado por Farmácias participantes do Programa Farmácia Popular (Unidades Próprias).
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[126]: 35SM;Medicamento não autorizado. O medicamento não pode ser autorizado por Farmácias participantes do Programa Aqui Tem Farmácia Popular (Redes privadas).
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[127]: 36SM;Medicamento não autorizado. Não é permitida a autorização da patologia anticoncepção para pacientes com idade menor que 10 anos ou maior que 60 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[128]: 37SM;Medicamento não autorizado. Não é permitida a autorização da patologia dislipidemia para paciente com idade menor ou igual que 35 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[129]: 38SM;Medicamento não autorizado. Não é permitida a autorização da patologia Parkinson para pacientes com idade menor ou igual que 50 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[130]: 39SM;Medicamento não autorizado. Não é permitida a autorização da patologia hipertensão para pacientes com idade menor ou igual que 20 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[131]: 40SM;Medicamento não autorizado. Não é permitida a autorização da patologia osteoporose para pacientes com idade menor ou igual que 40 anos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[132]: 00A;Pré-autorização confirmada com sucesso. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[133]: 01A;Pré-autorização parcialmente confirmada. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[134]: 02A;Pré-autorização não confirmada. Nenhum medicamento autorizado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[135]: 10A;Pré-autorização não confirmada. Login não informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[136]: 11A;Pré-autorização não confirmada. Senha não informada.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[137]: 12A;Pré-autorização não confirmada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[138]: 13A;Pré-autorização não confirmada. A farmácia logada não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[139]: 14A;Pré-autorização não confirmada. Código de Solicitação da Farmácia não informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[140]: 15A;Pré-autorização não confirmada. Código da Solicitação da Farmácia é inválido ou inexistente.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[141]: 16A;Pré-autorização não confirmada. Número da Autorização não informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[142]: 17A;Pré-autorização não confirmada. Número da Autorização informado inválido ou inexistente.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[143]: 18A;Pré-autorização não confirmada. Número do cupom fiscal não informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[144]: 19A;Pré-autorização não confirmada. Solicitação realizada a mais de 24h.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[145]: 20A;Pré-autorização não confirmada. Código da Solicitação da Farmácia é inválido ou inexistente.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[146]: 21A;Pré-autorização não confirmada. Solicitação realizada a mais de 24h.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[147]: 22A;Pré-autorização não confirmada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[148]: 23A;Pré-autorização não confirmada. Problemas com o cadastro do login e senha. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[149]: 24A;Pré-autorização não confirmada. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[150]: 25A;Pré-autorização não confirmada. Erro no cadastro do concentrador. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[151]: 26A;Pré-autorização não confirmada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[152]: 27A;Pré-autorização não confirmada. Erro no cadastro da farmácia. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[153]: 28A;Pré-autorização não confirmada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[154]: 29A;Pré-autorização não confirmada. Estabelecimento inativo. Favor, entrar em contato com Ministério da Saúde para regularizar o cadastro.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[155]: 30A;Pré-autorização não confirmada. Limite de carecteres para o campo NÚMERO DO CUPOM FISCAL ultrapassado. A quantidade máxima de caracteres para este campo é 30 caracteres.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[156]: 31A;Pré-autorização não confirmada. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[157]: 32A;Pré-autorização não confirmada. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[158]: 33A;Pré-autorização não confirmada. Caractere inválido no campo código da Solicitação. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[159]: 34A;Pré-autorização não confirmada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[160]: 35A;Pré-autorização não confirmada. Problemas com o cadastro do login e senha.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[161]: 36A;Pré-autorização não confirmada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[162]: 37A;Pré-autorização não confirmada. Estabelecimento inativo.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[163]: 38A;Pré-autorização não confirmada. Erro no cadastro do concentrador.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[164]: 39A;Pré-autorização não confirmada. Erro no cadastro do concentrador.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[165]: 40A;Pré-autorização não confirmada. Estabelecimento inativo.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[166]: 41A;Pré-autorização não confirmada. O usuário concentrador logado não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[167]: 42A;Pré-autorização já foi confirmada na 2. fase com sucesso anteriormente. Aguardando confirmação do recebimento na 3. fase para efetivar a venda.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[168]: 43A;Pré-autorização já foi confirmada na 3. fase com sucesso anteriormente. Venda já efetivada.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[169]: 44A;Pré-autorização não confirmada. Caractere inválido no campo cupom fiscal. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[170]: 45A;Pré-autorização não confirmada. Cupom Fiscal inválido.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[171]: 46A;Pré-autorização não confirmada. Não existem medicamentos pré-autorizados na 1.FASE.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[172]: 47A;Pré-autorização não confirmada. Combinação restritiva de medicamentos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[173]: 48A;Pré-autorização não confirmada. Transação concorrente. Esta pré-autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[174]: 49A;Pré-autorização não confirmada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[175]: 50A;Pré-autorização não confirmada. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[176]: 51A;Pré-autorização não confirmada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[177]: 52A;Pré-autorização não confirmada. A senha do vendedor não foi informada.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[178]: 70A;Pré-autorização não confirmada. Erro ao criar hash de senha.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[179]: 71A;Pré-autorização não confirmada. Erro ao obter Solicitação.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[180]: 72A;Pré-autorização não confirmada. Erro ao obter usuário farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[181]: 73A;Pré-autorização não confirmada. Erro no cadastro da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[182]: 74A;Pré-autorização não confirmada. Erro no cadastro da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[183]: 75A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[184]: 76A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[185]: 77A;Pré-autorização não confirmada. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[186]: 78A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[187]: 79A;Pré-autorização não confirmada. Erro ao obter dados da farmácia.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[188]: 80A;Pré-autorização não confirmada. Erro ao obter Solicitação.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[189]: 81A;Pré-autorização não confirmada. Erro ao obter lista de medicamentos da Solicitação.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[190]: 82A;Pré-autorização não confirmada. Erro ao iniciar transação.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[191]: 83A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[192]: 84A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[193]: 85A;Pré-autorização não confirmada. Erro ao obter dados em um dos medicamentos.
+07/10/2022 23:24:52 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:52 - Linha[194]: 86A;Pré-autorização não confirmada. Erro ao obter concentração medicamento.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[195]: 87A;Pré-autorização não confirmada. Erro ao obter pessoa limite.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[196]: 88A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[197]: 89A;Pré-autorização não confirmada. Erro ao obter os dados Solicitação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[198]: 90A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[199]: 91A;Pré-autorização não confirmada. Erro ao realizar confirmacao da autorização.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[200]: 92A;Pré-autorização não confirmada. Não foi possível enviar o email de confirmação da pré-autorização.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[201]: 93A;Pré-autorização não confirmada. Não foi possível obter os dados do paciente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[202]: 94A;Pré-autorização não confirmada. Não foi possível obter os princípios ativos do EAN.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[203]: 95A;Pré-autorização não confirmada. Não foi possível obter os EANs da Solicitação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[204]: 96A;Pré-autorização não confirmada. Não foi possível obter o princípio ativo de um dos EANs.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[205]: 97A;Pré-autorização não confirmada. Não foi possível validar a combinação por período.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[206]: 98A;Pré-autorização não confirmada. O endereço físico do computador não está cadastrado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[207]: 99A;Pré-autorização não confirmada. Erro ao validar o endereço físico do computador.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[208]: 100A;Pré-autorização não confirmada. O endereço físico do computador não foi informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[209]: 00AM;Pré-autorização do medicamento confirmada com sucesso.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[210]: 10AM;Pré-autorização do medicamento não confirmada. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[211]: 11AM;Pré-autorização do medicamento não confirmada. O medicamento não foi pré-autorizado na Solicitação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[212]: 12AM;Pré-autorização do medicamento não confirmada. Dados inválidos na Solicitação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[213]: 13AM;Pré-autorização do medicamento não confirmada. Combinação restritiva por período.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[214]: 00R;Recebimento confirmado com sucesso.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[215]: 01R;Recebimento parcialmente confirmado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[216]: 02R;Recebimento não confirmado. Nenhum medicamento confirmado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[217]: 10R;Recebimento não confirmado. Login não informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[218]: 11R;Recebimento não confirmado. Senha não informada.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[219]: 12R;Recebimento não confirmado. Número da autorização não informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[220]: 13R;Recebimento não confirmado. Número do cupom fiscal não informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[221]: 14R;Recebimento não confirmado. Lista de medicamentos não informada.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[222]: 15R;Recebimento não confirmado. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[223]: 16R;Recebimento não confirmado. Número de pré-autorização não existe no banco de dados do Ministério da Saúde.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[224]: 17R;Recebimento não confirmado. Pré-autorização não confirmada junto ao Ministério da Saúde. A pré-autorização só é confirmada quando o campo statusConfirmacao retorna o valor '4N74 - DATASUS aguarda retorno de recebimento da confirmação da pré-autorização' no retorno do Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[225]: 18R;Recebimento não confirmado. Número de cupom fiscal não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[226]: 19R;Recebimento não confirmado. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[227]: 20R;Recebimento não confirmado. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[228]: 21R;Recebimento não confirmado. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[229]: 22R;Recebimento não confirmado. Problemas com o cadastro do login e senha.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[230]: 23R;Recebimento já foi confirmado com sucesso anteriormente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[231]: 24R;Recebimento não confirmado. O Processo de Confirmação da pré-Autorização 2. fase foi realizado a mais de 6 horas.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[232]: 25R;Recebimento não confirmado. Erro no cadastro do concentrador.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[233]: 26R;Recebimento não confirmado. Erro no cadastro do concentrador.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[234]: 27R;Recebimento não confirmado. Estabelecimento inativo.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[235]: 28R;Recebimento não confirmado. O usuário concentrador logado não tem permissão para confirmar o número de autorização informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[236]: 29R;Recebimento não confirmado. Estabelecimento inativo.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[237]: 30R;Recebimento não confirmado. A farmácia logada não tem permissão para confirmar o recebimento da autorização informada.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[238]: 31R;Recebimento não confirmado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[239]: 32R;Recebimento não confirmado. Lista de medicamentos não informada.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[240]: 33R;Recebimento não confirmado. Transação concorrente. A autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[241]: 34R;Recebimento não confirmado. O login do vendedor não informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[242]: 35R;Recebimento não confirmado. A senha vendedor não foi informada.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[243]: 36R;Recebimento não confirmado. O login ou senha do vendedor inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[244]: 37R;Recebimento não confirmado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[245]: 38R;Recebimento não confirmado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[246]: 39R;Recebimento não confirmado. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[247]: 40R;Recebimento não confirmado. O vendedor não está autorizado a realizar vendas para esta farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[248]: 70R;Recebimento não confirmado. Erro ao criar hash de senha.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[249]: 71R;Recebimento não confirmado. Erro ao obter dados da transação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[250]: 72R;Recebimento não confirmado. Erro ao obter usuário farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[251]: 73R;Recebimento não confirmado. Erro no cadastro da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[252]: 74R;Recebimento não confirmado. Erro no cadastro da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[253]: 75R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[254]: 76R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[255]: 77R;Recebimento não confirmado. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[256]: 78R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[257]: 79R;Recebimento não confirmado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[258]: 80R;Recebimento não confirmado. Erro ao processar o recebimento da confirmacao.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[259]: 81R;Recebimento não confirmado. Erro ao recuperar os dados do medicamento por código de barra.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[260]: 82R;Recebimento não confirmado. Erro ao inserir o limite para controle do principio limite por cpf.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[261]: 83R;Recebimento não confirmado. Erro ao alterar o limite para controle do principio limite por cpf.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[262]: 84R;Recebimento não confirmado. Não foi possível enviar o e-mail do recebimento da confirmação.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[263]: 85R;Recebimento não confirmado. A confirmação do recebimento desta pré-autorização já está em execução. Por gentileza, aguarde a finalização.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[264]: 86R;Recebimento não confirmado. O endereço físico do computador não está cadastrado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[265]: 87R;Recebimento não confirmado. Erro ao validar o endereço físico do computador.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[266]: 88R;Recebimento não confirmado. O endereço físico do computador não foi informado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[267]: 89R;Recebimento não confirmado. Não há referência definida para a concentração corrente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[268]: 90R;Recebimento não confirmado. Não existe referência definida para o princípio ativo corrente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[269]: 91R;Recebimento não confirmado. Erro ao obter saldo do paciente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[270]: 92R;Recebimento não confirmado. Erro ao obter cartão master do paciente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[271]: 93R;Recebimento não confirmado. Erro ao manter o batimento do cartão master do paciente.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[272]: 00RM;Recebimento do medicamento confirmado com sucesso.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:53 - Linha[273]: 02RM;Recebimento do medicamento não confirmado. O limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:24:53 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[274]: 10RM;Recebimento do medicamento não confirmado. Código de barras não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[275]: 11RM;Recebimento do medicamento não confirmado. Quantidade autorizada não informada.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[276]: 12RM;Recebimento do medicamento não confirmado. Valor da parcela do Ministério da Saúde não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[277]: 13RM;Recebimento do medicamento não confirmado. Valor da parcela do paciente não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[278]: 14RM;Recebimento do medicamento não confirmado. Código de barras não consta na lista de medicamentos confirmados.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[279]: 15RM;Recebimento do medicamento não confirmado. Quantidade autorizada não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[280]: 16RM;Recebimento do medicamento não confirmado. Valor da parcela do Ministério da Saúde não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[281]: 17RM;Recebimento do medicamento não confirmado. Valor da parcela do paciente não confere com os dados enviados no Processo de Confirmação da pré-Autorização 2. fase para este medicamento.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[282]: 18RM;Recebimento do medicamento não confirmado. O Limite deste princípio ativo foi ultrapassado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[283]: 19RM;Recebimento do medicamento não confirmado. Dados em um ou mais medicamentos da lista não conferem com os enviados no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[284]: 20RM;Recebimento do medicamento não confirmado. Medicamento não faz parte do programa.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[285]: 21RM;Recebimento do medicamento não confirmado. Dados inválidos na Solicitação.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[286]: 22RM;Recebimento do medicamento não confirmado. Medicamento não consta na lista de medicamentos da autorização.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[287]: 23RM;Recebimento do medicamento não confirmado. Medicamento não foi autorizado no Processo de Confirmação da pré-Autorização 2. fase.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[288]: 24RM;Recebimento do medicamento não confirmado. Valor de venda da farmácia não confere com os dados enviados no processo de confirmação da pré-autorização 2. fase para este medicamento.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[289]: 00E;Estorno autorizado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[290]: 01E;Estorno parcialmente autorizado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[291]: 02E;Estorno não efetuado. Nenhum medicamento estornado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[292]: 10E;Estorno não autorizado. Login não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[293]: 11E;Estorno não autorizado. Senha não informada.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[294]: 12E;Estorno não autorizado. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[295]: 13E;Estorno não autorizado. Farmácia está ligada a um concentrador.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[296]: 14E;Estorno não autorizado. CNPJ estabelecimento não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[297]: 15E;Estorno não autorizado. Estabelecimento não credenciado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[298]: 16E;Estorno não autorizado. Número da Autorização não informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[299]: 17E;Estorno não autorizado. Número da Autorização não pertence ao estabelecimento informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[300]: 18E;Estorno não autorizado. Lista de medicamento não informada.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[301]: 19E;Estorno não autorizado. CNPJ do estabelecimento informado é inválido.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[302]: 20E;Estorno não autorizado. Caractere inválido no campo login. Este campo só pode conter caracteres numéricos.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[303]: 21E;Estorno não autorizado. Caractere inválido no campo senha. Este campo só pode conter letras e números.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[304]: 22E;Estorno não autorizado. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[305]: 23E;Estorno não autorizado. CNPJ do estabelecimento informado é inexistente.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[306]: 24E;Estorno não autorizado. Erro no cadastro do concentrador.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[307]: 25E;Estorno não autorizado. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[308]: 26E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[309]: 27E;Estorno não autorizado. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada na Solicitação.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[310]: 28E;Estorno não autorizado. Estabelecimento inativo.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[311]: 29E;Estorno não autorizado. Número da Autorização inválido, inexistente ou não confirmada.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[312]: 30E;Estorno não autorizado. O Estorno não pode ser realizado nesta farmácia pois a Solicitação foi realizada em uma farmácia que pertence a outra rede de farmácias.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[313]: 31E;Estorno não autorizado. Erro na verificação da Solicitação para estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[314]: 32E;Estorno não autorizado. Não há subsídio definido para o princípio ativo/concentração corrente.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[315]: 33E;Estorno não autorizado. Problemas com o cadastro do login e senha.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[316]: 34E;Estorno não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[317]: 35E;Estorno não autorizado. O endereço físico do computador não está cadastrado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[318]: 36E;Estorno não autorizado. Erro ao validar o endereço físico do computador.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[319]: 37E;Estorno não autorizado. O endereço físico do computador não foi informado.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[320]: 38E;Estorno não autorizado. Transação concorrente. A autorização já está em processamento nos servidores do Ministério da Saúde.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[321]: 39E;Estorno não autorizado. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[322]: 40E;Estorno não autorizado. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[323]: 41E;Estorno não autorizado. O vendedor não está autorizado a realizar estorno para esta farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[324]: 42E;Estorno não autorizado. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[325]: 43E;Estorno não autorizado. A senha do vendedor não foi informada.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[326]: 70E;Estorno não autorizado. Erro ao recuperar a farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[327]: 71E;Estorno não autorizado. Erro ao obter Solicitação.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[328]: 72E;Estorno não autorizado. Erro ao obter usuário farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[329]: 73E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[330]: 74E;Estorno não autorizado. Erro no cadastro da farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[331]: 75E;Estorno não autorizado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[332]: 76E;Estorno não autorizado. Erro ao obter dados da farmácia.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[333]: 77E;Estorno não autorizado. Erro ao recuperar os dados do usuário concentrador.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[334]: 78E;Estorno não autorizado. Erro ao criar hash de senha.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[335]: 79E;Estorno não autorizado. Erro ao recuperar os dados do medicamento por código de barra.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[336]: 80E;Estorno não autorizado. Erro ao solicitar estorno através do número da autorização.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[337]: 81E;Estorno não autorizado. Erro ao obter dados dos medicamentos.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[338]: 82E;Estorno não autorizado. Erro ao iniciar transação.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[339]: 83E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[340]: 84E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[341]: 85E;Estorno não autorizado. Erro ao obter concentração do medicamento.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[342]: 86E;Estorno não autorizado. Erro ao obter pessoa principio limite.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[343]: 87E;Estorno não autorizado. Erro ao executar estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[344]: 88E;Estorno não autorizado. Erro ao gerar número do estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[345]: 89E;Estorno não autorizado. Erro ao executar estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[346]: 90E;Estorno não autorizado. Não foi possível enviar o email de confirmação do estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:54 - Linha[347]: 91E;Estorno não autorizado. O estorno desta autorização já está em execução. Por gentileza, aguarde a finalização do estorno.
+07/10/2022 23:24:54 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[348]: 00EM;Estorno do medicamento autorizado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[349]: 01EM;Estorno do medicamento parcialmente autorizado. Quantidade devolvida é menor do que a quantidade autorizada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[350]: 02EM;Estorno do medicamento não autorizado. Quantidade autorizada deste medicamento é igual 0. Medicamento já foi estornado ou não foi autorizado ou confirmado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[351]: 10EM;Estorno do medicamento não autorizado. Código de barras do medicamento não informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[352]: 11EM;Estorno do medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[353]: 12EM;Estorno do medicamento não autorizado. Medicamento não foi solicitado nesta autorização.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[354]: 13EM;Estorno do medicamento não autorizado. Quantidade devolvida não informada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[355]: 14EM;Estorno do medicamento não autorizado. Quantidade devolvida é maior do que a quantidade autorizada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[356]: 15EM;Estorno do medicamento não autorizado. Quantidade devolvida é menor do que 1 unidade de apresentação.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[357]: 16EM;Estorno do medicamento não autorizado. Medicamento não faz parte do programa.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[358]: 17EM;Estorno do medicamento não autorizado. Campo obrigatório não informado ou é inválido em um dos medicamentos.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[359]: 18EM;Estorno do medicamento não autorizado. Dados inválidos na Solicitação.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[360]: 19EM;Estorno do medicamento não autorizado. Medicamento não autorizado na Solicitação corrente.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[361]: 00P;Pesquisa realizada com sucesso.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[362]: 01P;Pesquisa realizada com sucesso. Não existem transações para o período informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[363]: 10P;Pesquisa não realizada. Login não informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[364]: 11P;Pesquisa não realizada. Senha não informada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[365]: 12P;Pesquisa não realizada. O login ou a senha da farmácia/concentrador é inválido.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[366]: 13P;Pesquisa não realizada. Cnpj não preenchido.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[367]: 14P;Pesquisa não realizada. Cnpj inválido.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[368]: 15P;Pesquisa não realizada. Cnpj Matriz inválido.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[369]: 16P;Pesquisa não realizada. Data início não preenchida.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[370]: 17P;Pesquisa não realizada. Número da página deve ser maior ou igual a 0.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[371]: 18P;Pesquisa não realizada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[372]: 19P;Pesquisa não realizada. Período informado é inválido.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[373]: 20P;Pesquisa não realizada. Não foi possível realizar a pesquisa.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[374]: 21P;Pesquisa não realizada. Farmácia está ligada a um concentrador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[375]: 22P;Pesquisa não realizada. Estabelecimento não credenciado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[376]: 23P;Pesquisa não realizada. A senha da farmácia/concentrador não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[377]: 24P;Pesquisa não realizada. O usuário concentrador logado não tem permissão para fazer acesso representando o estabelecimento informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[378]: 25P;Pesquisa não realizada. Usuário farmácia logado não tem permissão para fazer acesso ao Programa Farmácia Popular representando a farmácia informada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[379]: 26P;Pesquisa não realizada. Estabelecimento inativo.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[380]: 27P;Pesquisa não realizada. Problemas com o cadastro do login e senha.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[381]: 28P;Pesquisa não realizada. Problemas com o cadastro do concentrador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[382]: 29P;Pesquisa não realizada. Problemas com o cadastro do concentrador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[383]: 30P;Pesquisa não realizada. Problemas com o cadastro da farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[384]: 31P;Pesquisa não realizada. Problemas com o cadastro da farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[385]: 32P;Pesquisa não realizada. Pagina informada não existe.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[386]: 33P;Pesquisa não realizada. Status da transação não informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[387]: 34P;Pesquisa não realizada. Status da transação só pode ser preenchido '2F'.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[388]: 35P;Pesquisa não realizada. O endereço físico do computador não está cadastrado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[389]: 36P;Pesquisa não realizada. Erro ao validar o endereço físico do computador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[390]: 37P;Pesquisa não realizada. O endereço físico do computador não foi informado.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[391]: 38P;Pesquisa não realizada. O login ou a senha do vendedor é inválido. O login do vendedor é seu CPF, que foi previamente cadastrado no Portal da Farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[392]: 39P;Pesquisa não realizada. A senha do vendedor não foi alterada. Acesse o portal da farmácia e faça a alteração da senha inicial.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[393]: 40P;Pesquisa não realizada. O vendedor não está autorizado a realizar estorno para esta farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[394]: 41P;Pesquisa não realizada. O login do vendedor não foi informado. OBS-O login do vendedor é o seu CPF.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[395]: 42P;Pesquisa não realizada. A senha do vendedor não foi informada.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[396]: 70P;Pesquisa não realizada. Erro no processo de validacação no ambiente DATASUS.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[397]: 71P;Pesquisa não realizada. Erro ao criar hash da senha.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[398]: 72P;Pesquisa não realizada. Erro ao recuperar usuário.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[399]: 73P;Pesquisa não realizada. Erro ao obter farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[400]: 74P;Pesquisa não realizada. Erro ao obter os dados do concentrador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[401]: 75P;Pesquisa não realizada. Erro no cadastro do concentrador.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[402]: 76P;Pesquisa não realizada. Erro ao obter cadastro da farmácia.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55 - Linha[403]: 77P;Pesquisa não realizada. Erro ao realizar pesquisa.
+07/10/2022 23:24:55 - SUCESSO - Retorno importado com sucesso
+07/10/2022 23:24:55Importação realizada com sucesso.<br/>Retornos inseridos: 403.
+07/10/2022 23:24:55 ------ TÉRMINO IMPORTAÇÃO -----

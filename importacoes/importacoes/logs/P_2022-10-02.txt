@@ -1,0 +1,334 @@
+
+
+02/10/2022 20:59:58 ------ INÍCIO IMPORTAÇÃO -----
+02/10/2022 20:59:58 - Linha[0]: CPF;Nome;Sexo;Idade
+02/10/2022 20:59:58 - Linha[1]: 55555555121;Maria da Silva 1;F;45
+02/10/2022 20:59:58 - ATENÇÃO - Paciente já existe
+02/10/2022 20:59:58 - Linha[2]: 55555555202;Maria da Silva 2;F;25
+02/10/2022 20:59:58 - ATENÇÃO - Paciente já existe
+02/10/2022 20:59:58 - Linha[3]: 55555555393;Maria da Silva 3;F;70
+02/10/2022 20:59:58 - ATENÇÃO - Paciente já existe
+02/10/2022 20:59:58 - Linha[4]: 55555555474;Maria da Silva 4;F;65
+02/10/2022 20:59:58 - ATENÇÃO - Paciente já existe
+02/10/2022 20:59:58 - Linha[5]: 77777777181;Maria da Silva 5;F;42
+02/10/2022 20:59:58 - ATENÇÃO - Paciente já existe
+02/10/2022 20:59:58 - Linha[6]: 77777777262;Maria da Silva 6;F;10
+02/10/2022 20:59:58 - Linha[7]: 77777777343;Maria da Silva 7;F;61
+02/10/2022 20:59:58 - Linha[8]: 77777777424;Maria da Silva 8;F;19
+02/10/2022 20:59:58 - Linha[9]: 77777777505;Maria da Silva 9;F;23
+02/10/2022 20:59:58 - Linha[10]: 77777777696;Maria da Silva 10;F;54
+02/10/2022 20:59:58 - Linha[11]: 77777777858;Maria da Silva 11;F;76
+02/10/2022 20:59:58 - Linha[12]: 77777777939;Maria da Silva 12;F;27
+02/10/2022 20:59:58 - Linha[13]: 88888888101;Maria da Silva 13;F;35
+02/10/2022 20:59:58 - Linha[14]: 88888888292;Maria da Silva 14;F;43
+02/10/2022 20:59:58 - Linha[15]: 88888888373;Maria da Silva 15;F;42
+02/10/2022 20:59:58 - Linha[16]: 88888888454;Maria da Silva 16;F;59
+02/10/2022 20:59:58 - Linha[17]: 88888888535;Maria da Silva 17;F;61
+02/10/2022 20:59:58 - Linha[18]: 88888888616;Maria da Silva 18;F;19
+02/10/2022 20:59:58 - Linha[19]: 88888888705;Maria da Silva 19;F;23
+02/10/2022 20:59:58 - Linha[20]: 88888888969;Maria da Silva 20;F;42
+02/10/2022 20:59:58 - Linha[21]: 99999999131;Maria da Silva 21;F;43
+02/10/2022 20:59:58 - Linha[22]: 99999999212;Maria da Silva 22;F;44
+02/10/2022 20:59:58 - Linha[23]: 99999999301;Maria da Silva 23;F;45
+02/10/2022 20:59:58 - Linha[24]: 99999999484;Maria da Silva 24;F;46
+02/10/2022 20:59:58 - Linha[25]: 99999999565;Maria da Silva 25;F;35
+02/10/2022 20:59:58 - Linha[26]: 99999999646;João dos Santos 1;M;22
+02/10/2022 20:59:58 - Linha[27]: 99999999727;João dos Santos 2;M;28
+02/10/2022 20:59:58 - Linha[28]: 99999999808;João dos Santos 3;M;45
+02/10/2022 20:59:58 - Linha[29]: 99999999889;João dos Santos 4;M;61
+02/10/2022 20:59:58 - Linha[30]: 99999999970;João dos Santos 5;M;8
+02/10/2022 20:59:58 - Linha[31]: 88888889233;João dos Santos 6;M;23
+02/10/2022 20:59:58 - Linha[32]: 88888889497;João dos Santos 7;M;76
+02/10/2022 20:59:58 - Linha[33]: 88888889761;João dos Santos 8;M;54
+02/10/2022 20:59:58 - Linha[34]: 88888890025;João dos Santos 9;M;27
+02/10/2022 20:59:58 - Linha[35]: 88888890289;João dos Santos 10;M;35
+02/10/2022 20:59:58 - Linha[36]: 88888890553;João dos Santos 11;M;71
+02/10/2022 20:59:58 - Linha[37]: 88888890817;João dos Santos 12;M;80
+02/10/2022 20:59:58 - Linha[38]: 88888891081;João dos Santos 13;M;89
+02/10/2022 20:59:58 - Linha[39]: 55555555555;João dos Santos 14;M;19
+02/10/2022 20:59:58 - Linha[40]: 55555555636;João dos Santos 15;M;20
+02/10/2022 20:59:58 - Linha[41]: 55555555717;João dos Santos 16;M;21
+02/10/2022 20:59:58 - Linha[42]: 55555555798;João dos Santos 17;M;22
+02/10/2022 20:59:58 - Linha[43]: 55555555879;João dos Santos 18;M;23
+02/10/2022 20:59:58 - Linha[44]: 55555555960;João dos Santos 19;M;24
+02/10/2022 20:59:58 - Linha[45]: 55555556041;João dos Santos 20;M;19
+02/10/2022 20:59:58 - Linha[46]: 55555556122;João dos Santos 21;M;23
+02/10/2022 20:59:58 - Linha[47]: 55555556203;João dos Santos 22;M;54
+02/10/2022 20:59:58 - Linha[48]: 55555556284;João dos Santos 23;M;76
+02/10/2022 20:59:58 - Linha[49]: 55555556365;João dos Santos 24;M;29
+02/10/2022 20:59:58 - Linha[50]: 55555556446;João dos Santos 25;M;30
+02/10/2022 20:59:58Importação realizada com sucesso.<br/>Pacientes inseridos: 0.
+02/10/2022 20:59:58 ------ TÉRMINO IMPORTAÇÃO -----
+
+
+02/10/2022 21:01:38 ------ INÍCIO IMPORTAÇÃO -----
+02/10/2022 21:01:38 - Linha[0]: CPF;Nome;Sexo;Idade
+02/10/2022 21:01:38 - Linha[1]: 55555555121;Maria da Silva 1;F;45
+02/10/2022 21:01:38 - ATENÇÃO - Paciente já existe
+02/10/2022 21:01:38 - Linha[2]: 55555555202;Maria da Silva 2;F;25
+02/10/2022 21:01:38 - ATENÇÃO - Paciente já existe
+02/10/2022 21:01:38 - Linha[3]: 55555555393;Maria da Silva 3;F;70
+02/10/2022 21:01:38 - ATENÇÃO - Paciente já existe
+02/10/2022 21:01:38 - Linha[4]: 55555555474;Maria da Silva 4;F;65
+02/10/2022 21:01:38 - ATENÇÃO - Paciente já existe
+02/10/2022 21:01:38 - Linha[5]: 77777777181;Maria da Silva 5;F;42
+02/10/2022 21:01:38 - ATENÇÃO - Paciente já existe
+02/10/2022 21:01:38 - Linha[6]: 77777777262;Maria da Silva 6;F;10
+02/10/2022 21:01:38 - Linha[7]: 77777777343;Maria da Silva 7;F;61
+02/10/2022 21:01:38 - Linha[8]: 77777777424;Maria da Silva 8;F;19
+02/10/2022 21:01:38 - Linha[9]: 77777777505;Maria da Silva 9;F;23
+02/10/2022 21:01:38 - Linha[10]: 77777777696;Maria da Silva 10;F;54
+02/10/2022 21:01:38 - Linha[11]: 77777777858;Maria da Silva 11;F;76
+02/10/2022 21:01:38 - Linha[12]: 77777777939;Maria da Silva 12;F;27
+02/10/2022 21:01:38 - Linha[13]: 88888888101;Maria da Silva 13;F;35
+02/10/2022 21:01:38 - Linha[14]: 88888888292;Maria da Silva 14;F;43
+02/10/2022 21:01:38 - Linha[15]: 88888888373;Maria da Silva 15;F;42
+02/10/2022 21:01:38 - Linha[16]: 88888888454;Maria da Silva 16;F;59
+02/10/2022 21:01:38 - Linha[17]: 88888888535;Maria da Silva 17;F;61
+02/10/2022 21:01:38 - Linha[18]: 88888888616;Maria da Silva 18;F;19
+02/10/2022 21:01:38 - Linha[19]: 88888888705;Maria da Silva 19;F;23
+02/10/2022 21:01:38 - Linha[20]: 88888888969;Maria da Silva 20;F;42
+02/10/2022 21:01:38 - Linha[21]: 99999999131;Maria da Silva 21;F;43
+02/10/2022 21:01:38 - Linha[22]: 99999999212;Maria da Silva 22;F;44
+02/10/2022 21:01:38 - Linha[23]: 99999999301;Maria da Silva 23;F;45
+02/10/2022 21:01:38 - Linha[24]: 99999999484;Maria da Silva 24;F;46
+02/10/2022 21:01:38 - Linha[25]: 99999999565;Maria da Silva 25;F;35
+02/10/2022 21:01:38 - Linha[26]: 99999999646;João dos Santos 1;M;22
+02/10/2022 21:01:38 - Linha[27]: 99999999727;João dos Santos 2;M;28
+02/10/2022 21:01:38 - Linha[28]: 99999999808;João dos Santos 3;M;45
+02/10/2022 21:01:38 - Linha[29]: 99999999889;João dos Santos 4;M;61
+02/10/2022 21:01:38 - Linha[30]: 99999999970;João dos Santos 5;M;8
+02/10/2022 21:01:39 - Linha[31]: 88888889233;João dos Santos 6;M;23
+02/10/2022 21:01:39 - Linha[32]: 88888889497;João dos Santos 7;M;76
+02/10/2022 21:01:39 - Linha[33]: 88888889761;João dos Santos 8;M;54
+02/10/2022 21:01:39 - Linha[34]: 88888890025;João dos Santos 9;M;27
+02/10/2022 21:01:39 - Linha[35]: 88888890289;João dos Santos 10;M;35
+02/10/2022 21:01:39 - Linha[36]: 88888890553;João dos Santos 11;M;71
+02/10/2022 21:01:39 - Linha[37]: 88888890817;João dos Santos 12;M;80
+02/10/2022 21:01:39 - Linha[38]: 88888891081;João dos Santos 13;M;89
+02/10/2022 21:01:39 - Linha[39]: 55555555555;João dos Santos 14;M;19
+02/10/2022 21:01:39 - Linha[40]: 55555555636;João dos Santos 15;M;20
+02/10/2022 21:01:39 - Linha[41]: 55555555717;João dos Santos 16;M;21
+02/10/2022 21:01:39 - Linha[42]: 55555555798;João dos Santos 17;M;22
+02/10/2022 21:01:39 - Linha[43]: 55555555879;João dos Santos 18;M;23
+02/10/2022 21:01:39 - Linha[44]: 55555555960;João dos Santos 19;M;24
+02/10/2022 21:01:39 - Linha[45]: 55555556041;João dos Santos 20;M;19
+02/10/2022 21:01:39 - Linha[46]: 55555556122;João dos Santos 21;M;23
+02/10/2022 21:01:39 - Linha[47]: 55555556203;João dos Santos 22;M;54
+02/10/2022 21:01:39 - Linha[48]: 55555556284;João dos Santos 23;M;76
+02/10/2022 21:01:39 - Linha[49]: 55555556365;João dos Santos 24;M;29
+02/10/2022 21:01:39 - Linha[50]: 55555556446;João dos Santos 25;M;30
+02/10/2022 21:01:39Importação realizada com sucesso.<br/>Pacientes inseridos: 0.
+02/10/2022 21:01:39 ------ TÉRMINO IMPORTAÇÃO -----
+
+
+02/10/2022 21:02:32 ------ INÍCIO IMPORTAÇÃO -----
+02/10/2022 21:02:32 - Linha[0]: CPF;Nome;Sexo;Idade
+02/10/2022 21:02:32 - Linha[1]: 55555555121;Maria da Silva 1;F;45
+02/10/2022 21:02:32 - ATENÇÃO - Paciente já existe
+02/10/2022 21:02:32 - Linha[2]: 55555555202;Maria da Silva 2;F;25
+02/10/2022 21:02:32 - ATENÇÃO - Paciente já existe
+02/10/2022 21:02:32 - Linha[3]: 55555555393;Maria da Silva 3;F;70
+02/10/2022 21:02:32 - ATENÇÃO - Paciente já existe
+02/10/2022 21:02:32 - Linha[4]: 55555555474;Maria da Silva 4;F;65
+02/10/2022 21:02:32 - ATENÇÃO - Paciente já existe
+02/10/2022 21:02:32 - Linha[5]: 77777777181;Maria da Silva 5;F;42
+02/10/2022 21:02:32 - ATENÇÃO - Paciente já existe
+02/10/2022 21:02:32 - Linha[6]: 77777777262;Maria da Silva 6;F;10
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[7]: 77777777343;Maria da Silva 7;F;61
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[8]: 77777777424;Maria da Silva 8;F;19
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[9]: 77777777505;Maria da Silva 9;F;23
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[10]: 77777777696;Maria da Silva 10;F;54
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[11]: 77777777858;Maria da Silva 11;F;76
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[12]: 77777777939;Maria da Silva 12;F;27
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[13]: 88888888101;Maria da Silva 13;F;35
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[14]: 88888888292;Maria da Silva 14;F;43
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[15]: 88888888373;Maria da Silva 15;F;42
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[16]: 88888888454;Maria da Silva 16;F;59
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[17]: 88888888535;Maria da Silva 17;F;61
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[18]: 88888888616;Maria da Silva 18;F;19
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[19]: 88888888705;Maria da Silva 19;F;23
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[20]: 88888888969;Maria da Silva 20;F;42
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[21]: 99999999131;Maria da Silva 21;F;43
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[22]: 99999999212;Maria da Silva 22;F;44
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[23]: 99999999301;Maria da Silva 23;F;45
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[24]: 99999999484;Maria da Silva 24;F;46
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[25]: 99999999565;Maria da Silva 25;F;35
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[26]: 99999999646;João dos Santos 1;M;22
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[27]: 99999999727;João dos Santos 2;M;28
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[28]: 99999999808;João dos Santos 3;M;45
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[29]: 99999999889;João dos Santos 4;M;61
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[30]: 99999999970;João dos Santos 5;M;8
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[31]: 88888889233;João dos Santos 6;M;23
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[32]: 88888889497;João dos Santos 7;M;76
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[33]: 88888889761;João dos Santos 8;M;54
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[34]: 88888890025;João dos Santos 9;M;27
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[35]: 88888890289;João dos Santos 10;M;35
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[36]: 88888890553;João dos Santos 11;M;71
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[37]: 88888890817;João dos Santos 12;M;80
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[38]: 88888891081;João dos Santos 13;M;89
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[39]: 55555555555;João dos Santos 14;M;19
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[40]: 55555555636;João dos Santos 15;M;20
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[41]: 55555555717;João dos Santos 16;M;21
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[42]: 55555555798;João dos Santos 17;M;22
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[43]: 55555555879;João dos Santos 18;M;23
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[44]: 55555555960;João dos Santos 19;M;24
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[45]: 55555556041;João dos Santos 20;M;19
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[46]: 55555556122;João dos Santos 21;M;23
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[47]: 55555556203;João dos Santos 22;M;54
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[48]: 55555556284;João dos Santos 23;M;76
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[49]: 55555556365;João dos Santos 24;M;29
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32 - Linha[50]: 55555556446;João dos Santos 25;M;30
+02/10/2022 21:02:32 - SUCESSO - Paciente importado com sucesso
+02/10/2022 21:02:32Importação realizada com sucesso.<br/>Pacientes inseridos: 45.
+02/10/2022 21:02:32 ------ TÉRMINO IMPORTAÇÃO -----
+
+
+02/10/2022 23:05:37 ------ INÍCIO IMPORTAÇÃO -----
+02/10/2022 23:05:37 - Linha[0]: CPF;Nome;Sexo;Idade
+02/10/2022 23:05:37 - Linha[1]: 55555555121;Maria da Silva 1;F;45
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[2]: 55555555202;Maria da Silva 2;F;25
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[3]: 55555555393;Maria da Silva 3;F;70
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[4]: 55555555474;Maria da Silva 4;F;65
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[5]: 77777777181;Maria da Silva 5;F;42
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[6]: 77777777262;Maria da Silva 6;F;10
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[7]: 77777777343;Maria da Silva 7;F;61
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[8]: 77777777424;Maria da Silva 8;F;19
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[9]: 77777777505;Maria da Silva 9;F;23
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[10]: 77777777696;Maria da Silva 10;F;54
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[11]: 77777777858;Maria da Silva 11;F;76
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[12]: 77777777939;Maria da Silva 12;F;27
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[13]: 88888888101;Maria da Silva 13;F;35
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[14]: 88888888292;Maria da Silva 14;F;43
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[15]: 88888888373;Maria da Silva 15;F;42
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[16]: 88888888454;Maria da Silva 16;F;59
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[17]: 88888888535;Maria da Silva 17;F;61
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[18]: 88888888616;Maria da Silva 18;F;19
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[19]: 88888888705;Maria da Silva 19;F;23
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[20]: 88888888969;Maria da Silva 20;F;42
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[21]: 99999999131;Maria da Silva 21;F;43
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[22]: 99999999212;Maria da Silva 22;F;44
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[23]: 99999999301;Maria da Silva 23;F;45
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[24]: 99999999484;Maria da Silva 24;F;46
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[25]: 99999999565;Maria da Silva 25;F;35
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[26]: 99999999646;João dos Santos 1;M;22
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[27]: 99999999727;João dos Santos 2;M;28
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[28]: 99999999808;João dos Santos 3;M;45
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[29]: 99999999889;João dos Santos 4;M;61
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[30]: 99999999970;João dos Santos 5;M;8
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[31]: 88888889233;João dos Santos 6;M;23
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[32]: 88888889497;João dos Santos 7;M;76
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[33]: 88888889761;João dos Santos 8;M;54
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[34]: 88888890025;João dos Santos 9;M;27
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[35]: 88888890289;João dos Santos 10;M;35
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[36]: 88888890553;João dos Santos 11;M;71
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[37]: 88888890817;João dos Santos 12;M;80
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[38]: 88888891081;João dos Santos 13;M;89
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[39]: 55555555555;João dos Santos 14;M;19
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[40]: 55555555636;João dos Santos 15;M;20
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[41]: 55555555717;João dos Santos 16;M;21
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[42]: 55555555798;João dos Santos 17;M;22
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[43]: 55555555879;João dos Santos 18;M;23
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[44]: 55555555960;João dos Santos 19;M;24
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[45]: 55555556041;João dos Santos 20;M;19
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[46]: 55555556122;João dos Santos 21;M;23
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[47]: 55555556203;João dos Santos 22;M;54
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[48]: 55555556284;João dos Santos 23;M;76
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[49]: 55555556365;João dos Santos 24;M;29
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37 - Linha[50]: 55555556446;João dos Santos 25;M;30
+02/10/2022 23:05:37 - SUCESSO - Paciente importado com sucesso
+02/10/2022 23:05:37Importação realizada com sucesso.<br/>Pacientes inseridos: 50.
+02/10/2022 23:05:37 ------ TÉRMINO IMPORTAÇÃO -----
