@@ -86,7 +86,7 @@ function solicitarPreAutorizacao($post) {
     $med_int_codigo = $medico->getMed_int_codigo();
     // <editor-fold defaultstate="collapsed" desc="Validar Medicamentos">
     $arrMedicamentosSessao = $_SESSION["medicamentos"];
-    if (count($arrMedicamentosSessao)) {
+    if (!empty($arrMedicamentosSessao)) {
         $i = 0;
         foreach ($arrMedicamentosSessao as $arr) {
             $i++;
