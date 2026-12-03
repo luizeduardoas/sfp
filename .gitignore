@@ -17,3 +17,8 @@ desktop.ini
 *.ppk
 *.pem
 .env
+
+# Uploads: dados em tempo de execução, ficam fora do versionamento (mantém só as imagens padrão unknown.*)
+/uploads/**/*
+!/uploads/**/
+!/uploads/**/unknown.*
