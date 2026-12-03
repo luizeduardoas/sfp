@@ -1,0 +1,19 @@
+# NetBeans (configuração local de cada máquina)
+nbproject/private/
+
+# Editores / sistema operacional
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+# Credenciais / configurações locais (nunca versionar)
+*.ppk
+*.pem
+.env

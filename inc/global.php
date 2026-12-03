@@ -23,7 +23,7 @@ define('SYS_MODULO', 'sfp');
 define('SYS_NOME', 'Simulador Farmácia Popular');
 define('SYS_SLOGAN', 'Simulador Farmácia Popular');
 define('SYS_KEYWORDS', 'Simulador, Farmácia Popular');
-define('SYS_VERSAO', '1.0');
+define('SYS_VERSAO', trim((string) @file_get_contents(__DIR__ . '/../VERSION')) ?: '1.0.0');
 define('SYS_TEMA', 'ace');
 define('SYS_TEMA_JOGO', 'jogo');
 define('SYS_TEMA_GLOBAL', 'global');

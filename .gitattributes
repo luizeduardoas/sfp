@@ -1,0 +1,23 @@
+# Normaliza fim de linha: o repositório guarda LF; no Windows o checkout pode usar CRLF.
+* text=auto
+
+*.php   text
+*.js    text
+*.css   text
+*.html  text
+*.md    text
+*.sql   text eol=lf
+*.bat   text eol=crlf
+
+# Binários
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary

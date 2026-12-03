@@ -25,6 +25,7 @@ class GFooter extends GFooterParent {
             $html .= '      <div class="footer-content" ' . (($fundoEscuro) ? 'style="color: #fff;"' : '') . '>';
             $html .= '          <span class="bigger-120">';
             $html .= '              &copy; Copyright 2022 - todos os direitos reservados';
+            $html .= '              &nbsp; <small>v' . SYS_VERSAO . '</small>';
             $html .= '          </span>';
             $html .= '          &nbsp; &nbsp;';
             $html .= '          <span class="action-buttons">';
