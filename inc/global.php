@@ -6,16 +6,40 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
 
-if ((strpos($_SERVER['HTTP_HOST'], 'www') === 0) || (strpos($_SERVER['HTTP_HOST'], '52.6.164.162') === 0)) {
-    header('Location: https://simuladorfarmapop.com.br' . $_SERVER['REQUEST_URI']);
+// <editor-fold desc="Ambiente (local / homologação / produção)">
+/* O ambiente vem da variável SFP_ENV (Apache: SetEnv SFP_ENV homolog|prod). Sem ela, localhost/lueli-dell = local.
+ * As configurações (banco, SMTP, chaves, URL, pastas de dados) ficam FORA do Git, em <pasta-irmã>/sfp-config/<ambiente>.php
+ * ou na pasta indicada por SFP_CONFIG_DIR. Modelo: inc/config.exemplo.php. Ver Documentos/Publicação via Git.md. */
+$sfpHost = isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : '';
+$sfpEnv = isset($_SERVER['SFP_ENV']) ? $_SERVER['SFP_ENV'] : getenv('SFP_ENV');
+if (!$sfpEnv && (strpos($sfpHost, 'localhost') !== false || strpos($sfpHost, 'lueli-dell') !== false)) {
+    $sfpEnv = 'local';
 }
-// <editor-fold desc="Ambiente (Servidor / Banco de Dados / SMTP)">
-/* Detecta o ambiente e carrega as constantes específicas:
- * localhost/lueli-dell -> global_dev.php | demais hosts -> global_pro.php */
-if ((strpos($_SERVER['HTTP_HOST'], 'localhost') === false) && (strpos($_SERVER['HTTP_HOST'], 'lueli-dell') === false)) {
-    require_once(__DIR__ . '/global_pro.php');
-} else {
-    require_once(__DIR__ . '/global_dev.php');
+$sfpDir = isset($_SERVER['SFP_CONFIG_DIR']) ? $_SERVER['SFP_CONFIG_DIR'] : getenv('SFP_CONFIG_DIR');
+if (!$sfpDir) {
+    $sfpDir = dirname(__DIR__, 2) . '/sfp-config';
+}
+$sfpArq = rtrim(str_replace('\\', '/', $sfpDir), '/') . '/' . $sfpEnv . '.php';
+if (!preg_match('/^[a-z]+$/', (string) $sfpEnv) || !is_file($sfpArq)) {
+    error_log('SFP: configuracao do ambiente nao encontrada (ambiente "' . $sfpEnv . '", arquivo "' . $sfpArq . '")');
+    http_response_code(500);
+    exit('Configuração do ambiente indisponível.');
+}
+require_once($sfpArq);
+foreach (array('SERVIDOR', 'URL_SYS', 'ROOT_VAR', 'MYSQL_HOST', 'MYSQL_USER', 'MYSQL_PASS', 'MYSQL_BASE', 'MYSQL_CHARSET',
+'SYS_USUARIO_SMTP', 'SYS_SENHA_SMTP', 'SYS_HOST_SMTP', 'SYS_PORTA_SMTP', 'SYS_AUTENTICACAO_SMTP', 'SYS_SANDBOX_SMTP',
+'CAPTCHA_SITE', 'CAPTCHA_SECRETA', 'USERSTACK_KEY') as $sfpConst) {
+    if (!defined($sfpConst)) {
+        error_log('SFP: constante ausente na configuracao do ambiente: ' . $sfpConst . ' (' . $sfpArq . ')');
+        http_response_code(500);
+        exit('Configuração do ambiente incompleta.');
+    }
+}
+unset($sfpEnv, $sfpDir, $sfpArq, $sfpConst);
+define('ROOT_SYS', str_replace('\\', '/', dirname(__DIR__)) . '/');
+if (strpos($sfpHost, 'www.') === 0) {
+    header('Location: ' . URL_SYS . ltrim($_SERVER['REQUEST_URI'], '/'));
+    exit;
 }
 //</editor-fold>
 // <editor-fold desc="Constantes do Sistema">
@@ -53,10 +77,9 @@ define('SYS_TWITTER', '');
 define('SYS_FACEBOOK', '');
 define('SYS_INSTAGRAM', '');
 // </editor-fold>
-/* As constantes de Banco de Dados e SMTP foram movidas para
- * global_dev.php / global_pro.php (carregadas no topo deste arquivo). */
+/* Banco de Dados, SMTP e chaves (captcha, userstack) vêm da configuração do ambiente (fora do Git). */
 // <editor-fold desc="Constantes URL">
-define('URL_ENDERECO', 'simuladorfarmapop.com.br');
+define('URL_ENDERECO', parse_url(URL_SYS, PHP_URL_HOST));
 define('URL_ENDERECO_MIN', URL_SYS);
 define('URL_GENESIS', URL_SYS . 'genesis/');
 define('URL_STATIC', URL_SYS);
@@ -80,7 +103,9 @@ define('ROOT_GENESIS', ROOT_SYS . 'genesis/' . SYS_GENESIS . '/');
 define('ROOT_SYS_TEMA', ROOT_SYS . 'themes/' . SYS_TEMA . '/');
 define('ROOT_SYS_TEMA_JOGO', ROOT_SYS . 'themes/' . SYS_TEMA_JOGO . '/');
 define('ROOT_SYS_TEMA_GLOBAL', ROOT_SYS . 'themes/' . SYS_TEMA_GLOBAL . '/');
-define('ROOT_UPLOAD', ROOT_SYS . 'uploads/');
+if (!defined('ROOT_UPLOAD')) {
+    define('ROOT_UPLOAD', ROOT_SYS . 'uploads/'); // a configuração do ambiente pode apontar para uma pasta fora do repositório
+}
 // </editor-fold>
 // <editor-fold desc="configuracoes">
 define('MYSQL_WRITE', "ON");
@@ -94,11 +119,7 @@ define('MAX_HEIGHT', '2500');
 define('MIN_WIDTH_DEPOIMENTO', '60');
 define('MIN_HEIGHT_DEPOIMENTO', '60');
 
-define('CAPTCHA_SITE', '6Lfmu48hAAAAAJElRs5vkccyuXrXJ6RreaXLaMCt');
-define('CAPTCHA_SECRETA', '6Lfmu48hAAAAAPiTbJHLeeUwoPkF6EoOQi-NUoqn');
 define('USERSTACK_URL', 'http://api.userstack.com/detect');
-define('USERSTACK_KEY', '562e8d8d5465cb2a297d95a28d83a480');
-
 define('EXTENSIONS', 'jpg;jpeg;gif;png');
 define('EXTENSIONS_DOWNLOAD', 'pdf;doc;docx;txt;ppt;pps;zip;rar;xls;xlsx');
 define('EXTENSIONS_VIDEO', 'mp4;mpeg;avi');
