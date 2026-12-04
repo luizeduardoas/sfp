@@ -69,7 +69,7 @@ class Theme {
     }
 
     function getFiles($tipo = 'header') {
-        return $this->info['arquivos-' . $tipo];
+        return isset($this->info['arquivos-' . $tipo]) ? $this->info['arquivos-' . $tipo] : array();
     }
 
     static function addLib($libs) {

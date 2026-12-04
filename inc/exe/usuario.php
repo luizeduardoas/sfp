@@ -7,24 +7,24 @@ require_once("../global.php");
 GF::import(array("usuario"));
 
 $usuario = new Usuario();
-$usuario->setUsu_var_senha($_POST["usu_var_senha"]);
-$usuario->setUsu_var_senha_new($_POST["usu_var_senha_new"]);
+$usuario->setUsu_var_senha($_POST["usu_var_senha"] ?? null);
+$usuario->setUsu_var_senha_new($_POST["usu_var_senha_new"] ?? null);
 $usuarioDao = new UsuarioDao();
 
 $login = new Usuario();
-$login->setUsu_var_identificador($_POST["log_var_usuario"]);
-$login->setUsu_var_email($_POST["log_var_usuario"]);
-$login->setUsu_var_senha($_POST["log_var_senha"]);
+$login->setUsu_var_identificador($_POST["log_var_usuario"] ?? null);
+$login->setUsu_var_email($_POST["log_var_usuario"] ?? null);
+$login->setUsu_var_senha($_POST["log_var_senha"] ?? null);
 $loginDao = new UsuarioDao();
 
-switch ($_POST["acao"]) {
+switch ($_POST["acao"] ?? "") {
     case "autenticar":
         $validado = true;
         if (isset($_SESSION["tentativas"]) && $_SESSION["tentativas"] > 2) {
             require_once(ROOT_SYS_INC . "class/recaptchalib.php");
             $response = null;
             $reCaptcha = new ReCaptcha(CAPTCHA_SECRETA);
-            if ($_POST["g-recaptcha-response"]) {
+            if (!empty($_POST["g-recaptcha-response"])) {
                 $response = $reCaptcha->verifyResponse($_SERVER["REMOTE_ADDR"], $_POST["g-recaptcha-response"]);
             }
             if ($response != null && $response->success) {
@@ -39,14 +39,14 @@ switch ($_POST["acao"]) {
             if ($retorno["status"]) {
                 unset($_SESSION["tentativas"]);
             } else {
-                $_SESSION["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"])) ? 1 : $_SESSION["tentativas"] + 1;
+                $_SESSION["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"] ?? null)) ? 1 : $_SESSION["tentativas"] + 1;
             }
         } else {
             $retorno["status"] = false;
             $retorno["msg"] = "Se você não é um robô, favor sinalizar essa opção.";
-            $_SESSION["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"])) ? 1 : $_SESSION["tentativas"] + 1;
+            $_SESSION["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"] ?? null)) ? 1 : $_SESSION["tentativas"] + 1;
         }
-        $retorno["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"])) ? 0 : $_SESSION["tentativas"];
+        $retorno["tentativas"] = (seNuloOuVazio($_SESSION["tentativas"] ?? null)) ? 0 : $_SESSION["tentativas"];
         echo json_encode($retorno);
         break;
     case "verificaExisteIdentficador":
@@ -76,8 +76,8 @@ switch ($_POST["acao"]) {
         $usuario->setPerfil($perfil);
         $usuario->setUsu_var_email($_POST["usu_var_email"]);
         $usuario->setUsu_var_identificador($_POST["usu_var_identificador"]);
-        $usuario->setUsu_var_senha($_POST["usu_var_senha"]);
-        $usuario->setUsu_var_senha_new($_POST["usu_var_senha_new"]);
+        $usuario->setUsu_var_senha($_POST["usu_var_senha"] ?? null);
+        $usuario->setUsu_var_senha_new($_POST["usu_var_senha_new"] ?? null);
         $usuario->setUsu_cha_status('A');
         $usuario->setUsu_var_motivo(null);
         $usuario->setUsu_var_token(null);

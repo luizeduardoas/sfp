@@ -7,6 +7,8 @@
 class GFooterJogoParent {
 
     var $_scripts;
+    var $_css = array();
+    var $_texts = array();
 
     function __construct() {
         require_once (ROOT_SYS_TEMA_JOGO . 'theme.php');
