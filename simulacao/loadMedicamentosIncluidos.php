@@ -6,7 +6,7 @@ global $genesis;
 if (is_null($genesis))
     require_once(__DIR__ . "/../inc/global.php");
 
-$arrMedicamentos = $_SESSION["medicamentos"];
+$arrMedicamentos = $_SESSION["medicamentos"] ?? array();
 ?>
 <thead>
     <tr>

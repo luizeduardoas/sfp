@@ -9,7 +9,7 @@ if (is_null($genesis))
 
 GF::import(array("medicamento"));
 
-$arrMedicamentos = $_SESSION["medicamentos"];
+$arrMedicamentos = $_SESSION["medicamentos"] ?? array();
 
 $medicamento = new Medicamento();
 $medicamento->setMed_int_codigo($_POST["med_int_codigo"]);
