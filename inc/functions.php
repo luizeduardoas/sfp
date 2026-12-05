@@ -2134,6 +2134,7 @@ function carregarPagina500() {
  */
 function fazerUpload($file, $folder, $imagem = false, $croppic = false, $min_width = MIN_WIDTH, $min_height = MIN_HEIGHT) {
     $allowedExts = explode(";", EXTENSIONS);
+    $resize = false; // nunca foi definida (aviso PHP 8); false mantem o comportamento atual
     try {
         if ($file["size"] < MAX_SIZE) {
             $temp = explode(".", $file["name"]);
@@ -2216,7 +2217,7 @@ function fazerUpload($file, $folder, $imagem = false, $croppic = false, $min_wid
         $response["message"] = 'Algo deu errado, provavelmente o arquivo é grande para upload. Verifique upload_max_filesize, post_max_size e memory_limit em você php.ini';
     }
     if ($response["status"] == 'success') {
-        salvarEvento('S', 'Arquivo enviado para o servidor com sucesso.', $response["message"]);
+        salvarEvento('S', 'Arquivo enviado para o servidor com sucesso.', $response["message"] ?? null);
     } else {
         salvarEvento('E', 'Erro ao enviar arquivo para o servidor', $response["message"]);
     }
