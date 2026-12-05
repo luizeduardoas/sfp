@@ -15,7 +15,7 @@ $preco->setPre_int_codigo($_POST["pre_int_codigo"]);
 $preco->setPrincipio($principio);
 $preco->setEstado($estado);
 $preco->setPre_dec_valor_referencia($_POST["pre_dec_valor_referencia"]);
-$preco->setPre_dec_taxa($_POST["pre_dec_taxa"]);
+$preco->setPre_dec_taxa($_POST["pre_dec_taxa"] ?? null);
 
 $precoDao = new PrecoDao();
 

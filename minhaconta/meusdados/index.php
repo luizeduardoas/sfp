@@ -89,7 +89,7 @@ $footer->show();
                     data.append(input.name, input.value);
                 });
                 data.append('usu_var_foto', jQuery('input[name="usu_var_foto"]')[0].files[0]);
-                jQuery.gAjax.execData('<?php echo URL_SYS . 'minhaconta/meusdados/'; ?>exec.php', data, "jQuery.gDisplay.loadStart('HTML');window.location = '<?php echo $url; ?>';", "");
+                jQuery.gAjax.execData('<?php echo URL_SYS . 'minhaconta/meusdados/'; ?>exec.php', data, "jQuery.gDisplay.loadStart('HTML');window.location = '<?php echo $url ?? ''; ?>';", "");
             }
         });
 

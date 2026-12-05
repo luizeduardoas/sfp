@@ -23,7 +23,7 @@ $html .= gerarCabecalho(array(
     'titulo' => 'Listagem de Parâmetros',
     'id' => 'lista',
     'botaoNovo' => true,
-    'filtro' => $filtro,
+    'filtro' => $filtro ?? null,
     'botaoNovoPermissao' => 'PARAMETRO_INS',
     'botaoAtualizar' => true
         ));
