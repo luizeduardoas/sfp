@@ -174,7 +174,7 @@
                     }
                     break;
                 case"conferencia":
-                    if (jQuery("#" + form + " #" + idField).val() != jQuery("#" + form + " #" + idField + "_conf").val()) {
+                    if (jQuery("#" + form + " #" + idField).is(":visible") && jQuery("#" + form + " #" + idField).val() != jQuery("#" + form + " #" + idField + "_conf").val()) {
                         jQuery.gDisplay.showError("O campo <b>" + nameField + "</b> não pode ser diferente do campo Repita a senha!", 'setFocus("' + idField + '_conf","' + form + '");');
                         jQuery("#" + form + " #" + idField).addClass("error");
                         jQuery("#" + form + " #" + idField).parent().append('<span class="check-error"></span>');

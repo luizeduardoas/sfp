@@ -1566,6 +1566,7 @@ class GForm {
         $visualizador = array("btnViewSelect" => false);
         $adicionar = array("btnAddSelect" => false);
         $historico = array("btnHistSelect" => false);
+        $p_filtro = ''; // evita variavel indefinida (aviso PHP 8); mantem o comportamento atual
         if ($filtro != '') {
             $p_filtro = ',' . $filtro . ': jQuery("#' . $filtro . '").val()';
         }
