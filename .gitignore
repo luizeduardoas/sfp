@@ -22,3 +22,9 @@ desktop.ini
 /uploads/**/*
 !/uploads/**/
 !/uploads/**/unknown.*
+
+# Importacoes: arquivos enviados e logs de execucao ficam fora do Git (as pastas sao mantidas por .gitkeep)
+/importacoes/importacoes/importadas/*
+/importacoes/importacoes/logs/*
+!/importacoes/importacoes/importadas/.gitkeep
+!/importacoes/importacoes/logs/.gitkeep
