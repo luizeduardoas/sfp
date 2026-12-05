@@ -115,7 +115,7 @@ class GF {
             $dataHora = explode(" ", $string);
             $data = explode("/", $dataHora[0]);
             if (count($data) > 1) {
-                if (strlen($dataHora[1]) > 1)
+                if (isset($dataHora[1]) && strlen($dataHora[1]) > 1)
                     $retorno = $data[2] . "-" . $data[1] . "-" . $data[0] . ' ' . $dataHora[1];
                 else
                     $retorno = $data[2] . "-" . $data[1] . "-" . $data[0];
@@ -124,7 +124,7 @@ class GF {
             $dataHora = explode(" ", $string);
             $data = explode("-", $dataHora[0]);
             if (count($data) > 1) {
-                if (strlen($dataHora[1]) > 1)
+                if (isset($dataHora[1]) && strlen($dataHora[1]) > 1)
                     $retorno = $data[2] . "/" . $data[1] . "/" . $data[0] . ' ' . $dataHora[1];
                 else
                     $retorno = $data[2] . "/" . $data[1] . "/" . $data[0];
@@ -145,7 +145,7 @@ class GF {
             $dataHora = explode(" ", $string);
             $data = explode("/", $dataHora[0]);
             if (count($data) > 1) {
-                if (strlen($dataHora[1]) > 1)
+                if (isset($dataHora[1]) && strlen($dataHora[1]) > 1)
                     $retorno = $data[2] . "-" . $data[1] . "-" . $data[0];
                 else
                     $retorno = $data[2] . "-" . $data[1] . "-" . $data[0];
@@ -154,7 +154,7 @@ class GF {
             $dataHora = explode(" ", $string);
             $data = explode("-", $dataHora[0]);
             if (count($data) > 1) {
-                if (strlen($dataHora[1]) > 1)
+                if (isset($dataHora[1]) && strlen($dataHora[1]) > 1)
                     $retorno = $data[2] . "/" . $data[1] . "/" . $data[0];
                 else
                     $retorno = $data[2] . "/" . $data[1] . "/" . $data[0];

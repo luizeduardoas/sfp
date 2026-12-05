@@ -30,6 +30,8 @@ if (is_null($caso->getCas_var_titulo())) {
 } else {
     $acao = 'ins';
     $med_int_codigo = '';
+    $med_var_nome = '';
+    $med_var_ean = '';
     $cas_int_codigo = $caso->getCas_int_codigo();
     $mc_int_quantidade = '';
     $mc_var_posologia = '';
@@ -37,7 +39,7 @@ if (is_null($caso->getCas_var_titulo())) {
 
     global $__array;
     $medicamento = new Medicamento();
-    $medicamento->setMed_int_codigo($__array[5]);
+    $medicamento->setMed_int_codigo($__array[5] ?? null);
 
     $medicamentoCaso = new MedicamentoCaso();
     $medicamentoCaso->setCaso($caso);
