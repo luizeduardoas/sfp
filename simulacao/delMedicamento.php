@@ -7,7 +7,7 @@ global $genesis;
 if (is_null($genesis))
     require_once(__DIR__ . "/../inc/global.php");
 
-$arrMedicamentos = $_SESSION["medicamentos"];
+$arrMedicamentos = $_SESSION["medicamentos"] ?? array();
 if (isset($arrMedicamentos[($_POST["pos"] - 1)])) {
     unset($arrMedicamentos[($_POST["pos"] - 1)]);
 
