@@ -17,13 +17,13 @@ Class GSecurity {
 //            return true;
 //        }
         $url = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-        if ((is_null($_SESSION["usuario"])) || (is_null($_SESSION["arr_permissao"])) || (!in_array($permissao, $_SESSION["arr_permissao"]))) {
+        if ((is_null($_SESSION["usuario"] ?? null)) || (is_null($_SESSION["arr_permissao"] ?? null)) || (!in_array($permissao, $_SESSION["arr_permissao"]))) {
             if ($redirecionar) {
                 echo '<script>self.location = "' . URL_SYS . 'error/0/' . $permissao . '/' . $url . '";</script>';
             }
             return false;
         } else {
-            if ((!is_null($_SESSION["usuario"])) && is_null($_SESSION["pef_int_codigo"])) {
+            if ((!is_null($_SESSION["usuario"] ?? null)) && is_null($_SESSION["pef_int_codigo"] ?? null)) {
                 echo '<script>self.location = "' . URL_SYS . 'escolher/' . $url . '";</script>';
                 return false;
             } else {
@@ -43,7 +43,7 @@ Class GSecurity {
 //        if ($__usuario->getUsu_var_email() == 'luiz.eduardo.as@gmail.com') {
 //            return true;
 //        }
-        if ((is_null($_SESSION["usuario"])) || (is_null($_SESSION["arr_permissao"])) || (!in_array($permissao, $_SESSION["arr_permissao"]))) {
+        if ((is_null($_SESSION["usuario"] ?? null)) || (is_null($_SESSION["arr_permissao"] ?? null)) || (!in_array($permissao, $_SESSION["arr_permissao"]))) {
             echo '{"status": false, "msg": "Você não tem acesso a essa funcionalidade!<br/>Solicite ao administrador do sistema sua permissão para a funcionalidade \'' . $permissao . '\'"}';
             return false;
         } else {
@@ -56,9 +56,9 @@ Class GSecurity {
      */
     public static function verificarAutenticacao() {
         $usuario = new Usuario();
-        $usuario = unserialize($_SESSION['usuario']);
+        $usuario = unserialize($_SESSION['usuario'] ?? '');
         $url = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-        if ((!is_null($_SESSION["usuario"])) && (MYSQL_WRITE == "ON")) {
+        if ((!is_null($_SESSION["usuario"] ?? null)) && (MYSQL_WRITE == "ON")) {
             $usu_var_sessao = getSessaoByUsuario($usuario->getUsu_int_codigo());
             if (isset($usu_var_sessao)) {
                 if (hash_equals(session_id(), $usu_var_sessao) === false) {
@@ -73,7 +73,7 @@ Class GSecurity {
                 session_destroy();
             }
         }
-        if (is_null($_SESSION["usuario"])) {
+        if (is_null($_SESSION["usuario"] ?? null)) {
             echo '<script>self.location = "' . URL_SYS . 'autenticar/error/session/' . $url . '";</script>';
         } else {
             setSessao($usuario->getUsu_int_codigo());
@@ -88,8 +88,8 @@ Class GSecurity {
      */
     public static function verificarAutenticacaoAjax($json = false) {
         $usuario = new Usuario();
-        $usuario = unserialize($_SESSION['usuario']);
-        if ((!is_null($_SESSION["usuario"])) && (MYSQL_WRITE == "ON")) {
+        $usuario = unserialize($_SESSION['usuario'] ?? '');
+        if ((!is_null($_SESSION["usuario"] ?? null)) && (MYSQL_WRITE == "ON")) {
             $usu_var_sessao = getSessaoByUsuario($usuario->getUsu_int_codigo());
             if (isset($usu_var_sessao)) {
                 if (hash_equals(session_id(), $usu_var_sessao) === false) {
@@ -104,7 +104,7 @@ Class GSecurity {
                 session_destroy();
             }
         }
-        if (is_null($_SESSION["usuario"])) {
+        if (is_null($_SESSION["usuario"] ?? null)) {
             if ($json)
                 echo '{"status": false, "msg":"<script>jQuery.alerts._hide();var str = window.location.href; var url = str.replace(\"https://' . $_SERVER['HTTP_HOST'] . '\", \"\"); window.location = \"' . URL_SYS . 'autenticar/error/session/?url=\"+url;</script>"}';
             else
@@ -125,13 +125,13 @@ Class GSecurity {
     public static function verificarPerfil($perfil, $redirecionar = true) {
         $__usuario = getUsuarioSessao();
         $url = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-        if ((is_null($_SESSION["usuario"])) || (is_null($_SESSION["arr_permissao"]))) {
+        if ((is_null($_SESSION["usuario"] ?? null)) || (is_null($_SESSION["arr_permissao"] ?? null))) {
             if ($redirecionar) {
                 echo '<script>self.location = "' . URL_SYS . 'autenticar/error/session/' . $url . '";</script>';
             }
             return false;
         } else {
-            if (is_null($_SESSION["pef_int_codigo"])) {
+            if (is_null($_SESSION["pef_int_codigo"] ?? null)) {
                 echo '<script>self.location = "' . URL_SYS . 'escolher/' . $url . '";</script>';
                 return false;
             } else {
@@ -157,13 +157,13 @@ Class GSecurity {
     public static function verificarPerfis($arrPerfis, $redirecionar = true) {
         $__usuario = getUsuarioSessao();
         $url = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-        if ((is_null($_SESSION["usuario"]))) {
+        if ((is_null($_SESSION["usuario"] ?? null))) {
             if ($redirecionar) {
                 echo '<script>self.location = "' . URL_SYS . 'autenticar/' . $url . '";</script>';
             }
             return false;
         } else {
-            if (is_null($_SESSION["pef_int_codigo"])) {
+            if (is_null($_SESSION["pef_int_codigo"] ?? null)) {
                 echo '<script>self.location = "' . URL_SYS . 'escolher/' . $url . '";</script>';
                 return false;
             } else {
@@ -186,7 +186,7 @@ Class GSecurity {
     public static function redirecionarInicio($pagina) {
         $__usuario = getUsuarioSessao();
         $url = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-        if ((is_null($_SESSION["usuario"]))) {
+        if ((is_null($_SESSION["usuario"] ?? null))) {
             echo '<script>self.location = "' . URL_SYS . 'autenticar/' . $url . '";</script>';
         } else {
             switch ($__usuario->getPerfil()->getPef_int_codigo()) {
