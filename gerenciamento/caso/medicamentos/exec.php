@@ -13,9 +13,9 @@ $caso->setCas_int_codigo($_POST["cas_int_codigo"]);
 $medicamentoCaso = new MedicamentoCaso();
 $medicamentoCaso->setMedicamento($medicamento);
 $medicamentoCaso->setCaso($caso);
-$medicamentoCaso->setMc_int_quantidade($_POST["mc_int_quantidade"]);
-$medicamentoCaso->setMc_var_posologia($_POST["mc_var_posologia"]);
-$medicamentoCaso->setMc_dec_preco($_POST["mc_dec_preco"]);
+$medicamentoCaso->setMc_int_quantidade($_POST["mc_int_quantidade"] ?? null);
+$medicamentoCaso->setMc_var_posologia($_POST["mc_var_posologia"] ?? null);
+$medicamentoCaso->setMc_dec_preco($_POST["mc_dec_preco"] ?? null);
 
 $medicamentoCasoDao = new MedicamentoCasoDao();
 
