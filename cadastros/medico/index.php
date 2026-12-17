@@ -35,6 +35,7 @@ $colunas = array(
     array("titulo" => "Código", "largura" => "80px", "ordem" => true, "visivel" => true, "classe" => "center"),
     array("titulo" => "Nome", "largura" => false, "ordem" => true, "visivel" => true, "classe" => "left"),
     array("titulo" => "CRM", "largura" => "100px", "ordem" => true, "visivel" => true, "classe" => "center"),
+    array("titulo" => "UF", "largura" => "60px", "ordem" => true, "visivel" => true, "classe" => "center"),
     array("titulo" => "Status", "largura" => "80px", "ordem" => true, "visivel" => true, "classe" => "center"),
     array("titulo" => "", "largura" => "80px", "ordem" => false, "visivel" => true, "classe" => "center")
 );

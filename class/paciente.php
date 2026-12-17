@@ -8,8 +8,30 @@ class Paciente {
     private $pac_cha_sexo;
     private $pac_cha_sexo_format;
     private $pac_int_idade;
+    private $pac_dat_nascimento;
+    private $emp_int_codigo;
     private $pac_cha_status;
     private $pac_cha_status_format;
+
+    public function getPac_dat_nascimento() {
+        return $this->pac_dat_nascimento;
+    }
+
+    public function setPac_dat_nascimento($pac_dat_nascimento) {
+        $this->pac_dat_nascimento = $pac_dat_nascimento;
+    }
+
+    public function getPac_dat_nascimento_format() {
+        return (empty($this->pac_dat_nascimento)) ? '' : date('d/m/Y', strtotime($this->pac_dat_nascimento));
+    }
+
+    public function getEmp_int_codigo() {
+        return $this->emp_int_codigo;
+    }
+
+    public function setEmp_int_codigo($emp_int_codigo) {
+        $this->emp_int_codigo = $emp_int_codigo;
+    }
 
     public function getPac_int_codigo() {
         return $this->pac_int_codigo;
@@ -83,6 +105,8 @@ class Paciente {
         $array["pac_cha_sexo"] = $this->pac_cha_sexo;
         $array["pac_cha_sexo_format"] = $this->pac_cha_sexo_format;
         $array["pac_int_idade"] = $this->pac_int_idade;
+        $array["pac_dat_nascimento"] = $this->pac_dat_nascimento;
+        $array["emp_int_codigo"] = $this->emp_int_codigo;
         $array["pac_cha_status"] = $this->pac_cha_status;
         $array["pac_cha_status_format"] = $this->pac_cha_status_format;
 

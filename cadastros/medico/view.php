@@ -39,6 +39,7 @@ if (is_null($medico->getMed_var_nome())) {
     $arr['Código'] = formataDadoVazio($medico->getMed_int_codigo());
     $arr['Nome'] = formataDadoVazio($medico->getMed_var_nome());
     $arr['CRM'] = formataDadoVazio($medico->getMed_var_crm());
+    $arr['UF do CRM'] = formataDadoVazio($medico->getMed_cha_uf());
     $arr['Status'] = '<span class="label label-sm label-' . labelStatus($medico->getMed_cha_status()) . '  label-white middle">' . $medico->getMed_cha_status_format() . '</span>';
     $html .= gerarCamposVisualizacao($arr);
     $arrayBotoes = array();

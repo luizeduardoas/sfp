@@ -192,12 +192,15 @@ Class GSecurity {
             switch ($__usuario->getPerfil()->getPef_int_codigo()) {
                 case PERFIL_ADMINISTRADOR:
                 case PERFIL_ADMINISTRATIVO:
-                    if ($pagina == 'SIMULACAO')
+                    // área administrativa: quem não é do painel nunca fica no painel nem no simulador antigo
+                    if ($pagina == 'SIMULACAO' || $pagina == 'PAINEL')
                         echo '<script>self.location = "' . URL_SYS . 'home/";</script>';
                     break;
-                case PERFIL_ALUNO:
+                case PERFIL_OPERADOR:
+                case PERFIL_RESPONSAVEL:
+                    // área do painel: a home administrativa não é para eles
                     if ($pagina == 'HOME')
-                        echo '<script>self.location = "' . URL_SYS . 'simulacao/";</script>';
+                        echo '<script>self.location = "' . URL_SYS . 'painel/";</script>';
                     break;
             }
         }

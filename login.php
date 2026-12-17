@@ -11,11 +11,10 @@ $header->addScript(URL_SYS_TEMA_GLOBAL . 'js/functions.js?' . filemtime(ROOT_SYS
 $header->addScript(URL_SYS_TEMA . 'js/jquery.maskedinput.min.js?' . filemtime(ROOT_SYS_TEMA . 'js/jquery.maskedinput.min.js'));
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js'));
 $header->addScript('https://www.google.com/recaptcha/api.js?hl=pt-BR');
-$header->addCSS('https://fonts.googleapis.com/css?family=Roboto:400,500');
+$header->addCSS('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
 $header->addCSS(URL_SYS_TEMA_GLOBAL . 'css/style.min.css?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'css/style.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/login.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/login.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/cores.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/cores.min.css'));
 $header->addCSS(URL_SYS_TEMA . 'css/bootstrap.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/bootstrap.min.css'));
+$header->addCSS(URL_SYS_TEMA_SIMULADOR . 'css/acesso.css?' . filemtime(ROOT_SYS_TEMA_SIMULADOR . 'css/acesso.css'));
 $header->addCSS(URL_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css?' . filemtime(ROOT_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css'));
 $header->addLib(array("animate", "gDisplay", "gAjax", "gValidate"));
 $header->show(true, null);
@@ -43,93 +42,47 @@ if (isset($_SESSION["tentativas"]) && $_SESSION["tentativas"] > 2) {
     $reCaptcha = '<div class="col-lg-12" style="margin-bottom: 10px;"><label class="block clearfix"><div class="g-recaptcha" data-sitekey="' . CAPTCHA_SITE . '"></div></label></div>';
 }
 
+require_once(__DIR__ . '/inc/acesso.php');
 $form = new GForm();
 ?>
-<div class="fundoImagem"></div>
-<div class="filtroCor">
-    <div class="container" style="max-width: 387px;">
-        <div class="row">
-            <div class="col-lg-12" style="margin-bottom: 30px;text-align: center;">
-                <div class="col-lg-12 caixaLogoTransparente">
-                    <a href="<?php echo URL_SYS; ?>" alt="vai para o <?php echo SYS_NOME; ?>" title="vai para o <?php echo SYS_NOME; ?>"><img style="margin:auto" class="animated fadeInDown img-responsive" src="<?php echo LOGO_HORIZONTAL; ?>" /></a>
-                </div>
-            </div>
+<?php acessoAbrir(); ?>
+    <?php if ($erro != '') { ?>
+        <div class="acesso-erro"><?php echo $erro; ?></div>
+    <?php } ?>
+
+    <div id="login-box" class="acesso-card <?php echo (($__p1 == 'esqueci' || $pagina == 'c') ? 'oculto' : 'visible'); ?>">
+        <?php echo $form->open("form_login", "post", "_self", false, false, "UTF-8", "", ' autocomplete="off"'); ?>
+        <h1 class="acesso-titulo">Identifique-se</h1>
+        <p class="acesso-sub">Entre com seu CPF e senha para acessar o simulador.</p>
+        <?php echo $form->addInput("hidden", "acao", false, array("value" => "autenticar")); ?>
+        <div class="acesso-campo">
+            <?php echo $form->addInput("text", "log_var_usuario", "CPF", array("class" => "form-control", "size" => "30", "maxlength" => "50", "validate" => "required", "placeholder" => "CPF", "autocomplete" => "off"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-user"></i></span>'), true); ?>
         </div>
-        <?php if ($erro != '') {
-            ?>
-            <div class="row" style="margin: auto;float: none;">
-                <div class="col-lg-12 alert alert-danger" style="margin-bottom: 30px;text-align: center;">
-                    <?php echo $erro; ?>
-                </div>
-            </div>
-        <?php } ?>
-        <div class="row" style="margin: auto;float: none;">   
+        <div class="acesso-campo">
+            <?php echo $form->addInput("password", "log_var_senha", "Senha", array("class" => "form-control", "size" => "30", "maxlength" => "25", "autocomplete" => "off", "placeholder" => "Senha", "validate" => "required;senha"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-lock"></i></span>'), true); ?>
+        </div>
+        <?php echo $reCaptcha; ?>
+        <button type="button" id="btn_login" class="acesso-btn">Entrar</button>
+        <?php echo $form->close(); ?>
+        <div class="acesso-links"><a href="javascript:;" id="btnEsqueciSenha">Esqueci minha senha</a></div>
+    </div><!-- /.login-box -->
 
-
-            <div id="login-box" class="login-box <?php echo (($__p1 == 'esqueci' || $pagina == 'c') ? '' : 'visible'); ?> col-lg-12 animated bounceIn">
-                <div class="caixa">
-                    <?php echo $form->open("form_login", "post", "_self", false, false, "UTF-8", "", ' autocomplete="off"'); ?>
-                    <div class="row">
-                        <div class="col-lg-12"><div class="titulo"><i class="ace-icon fa fa-key icon-animated-vertical"></i> Identifique-se</div></div>
-                        <?php echo $form->addInput("hidden", "acao", false, array("value" => "autenticar")); ?>
-                        <div class="col-lg-12">
-                            <label class="block clearfix">
-                                <span class="block input-icon input-icon-right">
-                                    <?php echo $form->addInput("text", "log_var_usuario", "CPF", array("class" => "form-control", "size" => "30", "maxlength" => "50", "validate" => "required", "placeholder" => "CPF", "autocomplete" => "off"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-user"></i></span>'), true); ?>
-                                </span>
-                            </label>
-                        </div>
-                        <div class="col-lg-12" style="margin-bottom: 10px;">
-                            <label class="block clearfix">
-                                <span class="block input-icon input-icon-right">
-                                    <?php echo $form->addInput("password", "log_var_senha", "Senha", array("class" => "form-control", "size" => "30", "maxlength" => "25", "autocomplete" => "off", "placeholder" => "Senha", "validate" => "required;senha"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-lock"></i></span>'), true); ?>
-                                </span>
-                            </label>
-                        </div>
-                        <?php echo $reCaptcha; ?>
-                        <div class="col-lg-12">
-                            <button type="button" id="btn_login" class="btn btn-block btn-primary">Entrar</button>
-                        </div>
-                    </div>
-                    <?php echo $form->close(); ?>
-                </div><!-- /.caixa -->
-                <div class="barra">
-                    <a href="javascript:;" id="btnEsqueciSenha" data-target="#forgot-box" class="forgot-password-link">Esqueci minha senha</a>
-                </div>
-            </div><!-- /.login-box -->
-
-
-            <div id="forgot-box" class="forgot-box <?php echo (($__p1 == 'esqueci') ? 'visible' : ''); ?> col-lg-12">
-                <div class="caixa">
-                    <?php echo $form->open("form_recupera"); ?>
-                    <div class="row">
-                        <div class="col-lg-12"><div class="titulo"><i class="ace-icon fa fa-key icon-animated-vertical"></i> Esqueci minha senha</div></div>
-                        <?php echo $form->addInput("hidden", "acao", false, array("value" => "esqueciSenha")); ?>
-                        <div class="col-lg-12" style="margin-bottom: 10px;">
-                            <label>Informe seu e-mail para recuperar a senha</label>
-                            <label class="block clearfix">
-                                <span class="block input-icon input-icon-right">
-                                    <?php echo $form->addInput("text", "log_var_email_recuperacao", "E-mail", array("size" => "25", "maxlength" => "100", "class" => "form-control", "placeholder" => "E-mail", "validate" => "required;email"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-envelope"></i></span>'), true); ?>
-                                </span>
-                            </label>
-                        </div>
-                        <div class="col-lg-12" style="margin-bottom: 10px;">
-                            <button type="button" id="esqueci_senha" class="btn btn-block btn-primary"> Enviar</button>
-                        </div>
-                        <div class="col-lg-12">
-                            <a style="display:block; text-align:center;font-weight: 500" href="<?php echo URL_SYS; ?>confirm/">Não conseguiu recuperar a senha?</a>
-                        </div>
-                    </div>
-                    <?php echo $form->close(); ?>
-                </div><!-- /.caixa -->
-                <div class="barra">
-                    <a href="javascript:;" id="btnEsqueciParaLogin" data-target="#login-box" class="back-to-login-link">Voltar para login</a>
-                </div>
-            </div><!-- /.forgot-box -->
-        </div><!-- /.row -->
-    </div><!-- /.container -->
-</div><!-- /.filtroCor -->
-<div class="bordaTopo"></div>
+    <div id="forgot-box" class="acesso-card <?php echo (($__p1 == 'esqueci') ? 'visible' : 'oculto'); ?>">
+        <?php echo $form->open("form_recupera"); ?>
+        <h1 class="acesso-titulo">Esqueci minha senha</h1>
+        <p class="acesso-sub">Informe seu e-mail para recuperar a senha.</p>
+        <?php echo $form->addInput("hidden", "acao", false, array("value" => "esqueciSenha")); ?>
+        <div class="acesso-campo">
+            <?php echo $form->addInput("text", "log_var_email_recuperacao", "E-mail", array("size" => "25", "maxlength" => "100", "class" => "form-control", "placeholder" => "E-mail", "validate" => "required;email"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-envelope"></i></span>'), true); ?>
+        </div>
+        <button type="button" id="esqueci_senha" class="acesso-btn">Enviar</button>
+        <?php echo $form->close(); ?>
+        <div class="acesso-links">
+            <a href="<?php echo URL_SYS; ?>confirm/">Não conseguiu recuperar a senha?</a><br><br>
+            <a href="javascript:;" id="btnEsqueciParaLogin">Voltar para login</a>
+        </div>
+    </div><!-- /.forgot-box -->
+<?php acessoFechar(); ?>
 <?php
 /* -------------------------------------------------------------------------- */
 $footer = new GFooter();
@@ -138,7 +91,6 @@ $footer->show(true);
 <style>
     body {
         min-height: 100vh;
-        /*overflow: hidden;*/
         width: 100%;
     }
 </style>
@@ -146,6 +98,10 @@ $footer->show(true);
     jQuery(document).ready(function () {
         jQuery(":input:visible:enabled:not([readonly='readonly']):not('.nav-search-input'):first").focus();
         jQuery("#log_var_usuario").mask("999.999.999-99");
+        // o navegador pode preencher o CPF sem máscara: reaplica depois do autopreenchimento
+        jQuery.each([200, 700, 1500], function (i, ms) {
+            setTimeout(function () { if (jQuery("#log_var_usuario").val()) { jQuery("#log_var_usuario").trigger("input"); } }, ms);
+        });
         jQuery("#usu_var_identificador").mask("999.999.999-99");
 
         jQuery("#btn_login").click(function () {
@@ -188,6 +144,12 @@ $footer->show(true);
                     }
 <?php } ?>
             }
+        });
+        jQuery("#log_var_senha").closest(".acesso-campo").css("position", "relative").append('<button type="button" class="acesso-mostrar">Mostrar</button>');
+        jQuery(".acesso-mostrar").on("click", function () {
+            var $i = jQuery("#log_var_senha"), ver = $i.attr("type") === "password";
+            $i.attr("type", ver ? "text" : "password");
+            jQuery(this).text(ver ? "Ocultar" : "Mostrar");
         });
         pressEnter("#log_var_senha", "jQuery('#btn_login').click();");
 
@@ -234,23 +196,18 @@ $footer->show(true);
 
         // ir para tela de "Esqueci a senha"
         $btnEsqueciSenha.on("click", function () {
-            $cxLogin.slideUp(500, function () {
-                $cxSenha.slideDown(500);
-                $cxLogin.removeClass('visible');
-            });
+            $cxLogin.addClass('oculto');
+            $cxSenha.removeClass('oculto');
+            jQuery("#log_var_email_recuperacao").focus();
         });
 
         // ir para tela de "Login"
         $btnEsqueciParaLogin.on("click", function () {
-            $cxSenha.slideUp(500, function () {
-                $cxLogin.slideDown(500);
-            });
+            $cxSenha.addClass('oculto');
+            $cxLogin.removeClass('oculto');
+            jQuery("#log_var_usuario").focus();
         });
 
-        // classe de animação
-        setTimeout(function () {
-            $cxLogin.removeClass("animated").removeClass("fadeInUp");
-        }, 1000);
     });
 
     jQuery(function ($) {

@@ -2,7 +2,7 @@
 
 require_once(ROOT_SYS_CLASS . "simulacao.php");
 
-GF::import(array("caso", "aluno", "estado", "medico", "paciente"));
+GF::import(array("caso", "usuario", "empresa", "estado", "medico", "paciente"));
 
 class SimulacaoDao {
 
@@ -17,7 +17,7 @@ class SimulacaoDao {
         $this->sim_dti_criacao = gerarDate_format("sim_dti_criacao", false);
         $this->sim_dat_venda = gerarDate_format("sim_dat_venda", false, '%d/%m/%Y');
         $this->sim_dat_prescricao = gerarDate_format("sim_dat_prescricao", false, '%d/%m/%Y');
-        $this->sql = "SELECT sim.sim_int_codigo,sim.cas_int_codigo,sim.alu_int_codigo,sim.est_cha_sigla,$this->sim_dti_criacao,$this->sim_dat_venda,$this->sim_dat_prescricao,med_int_codigo, pac_int_codigo FROM simulacao sim ";
+        $this->sql = "SELECT sim.sim_int_codigo,sim.cas_int_codigo,sim.usu_int_codigo,sim.emp_int_codigo,sim.est_cha_sigla,$this->sim_dti_criacao,$this->sim_dat_venda,$this->sim_dat_prescricao,med_int_codigo, pac_int_codigo FROM simulacao sim ";
         $this->sqlCount = "SELECT COUNT(sim_int_codigo) FROM simulacao sim ";
     }
 
@@ -108,13 +108,13 @@ class SimulacaoDao {
         return $array;
     }
 
-    /** @param Aluno $aluno */
-    public function selectByAluno($aluno, $loadObj = true) {
+    /** @param Usuario $usuario */
+    public function selectByUsuario($usuario, $loadObj = true) {
         $array = array();
-        $param = array("i", $aluno->getAlu_int_codigo());
+        $param = array("i", $usuario->getUsu_int_codigo());
         try {
             $mysql = new GDbMysql();
-            $mysql->execute($this->sql . " WHERE sim.alu_int_codigo = ? ", $param);
+            $mysql->execute($this->sql . " WHERE sim.usu_int_codigo = ? ", $param);
             while ($mysql->fetch()) {
                 $array[] = $this->carregarObjeto($mysql, $loadObj);
             }
@@ -148,10 +148,10 @@ class SimulacaoDao {
     public function insert($simulacao) {
 
         $return = array();
-        $param = array("iisssii", $simulacao->getCaso()->getCas_int_codigo(), $simulacao->getAluno()->getAlu_int_codigo(), $simulacao->getEstado()->getEst_cha_sigla(), $simulacao->getSim_dat_venda(), $simulacao->getSim_dat_prescricao(), $simulacao->getMedico()->getMed_int_codigo(), $simulacao->getPaciente()->getPac_int_codigo());
+        $param = array("iiisssii", $simulacao->getCaso()->getCas_int_codigo(), $simulacao->getUsuario()->getUsu_int_codigo(), $simulacao->getEmpresa()->getEmp_int_codigo(), $simulacao->getEstado()->getEst_cha_sigla(), $simulacao->getSim_dat_venda(), $simulacao->getSim_dat_prescricao(), $simulacao->getMedico()->getMed_int_codigo(), $simulacao->getPaciente()->getPac_int_codigo());
         try {
             $mysql = new GDbMysql();
-            $mysql->execute("CALL sp_simulacao_ins(?,?,?,?,?,?,?);", $param);
+            $mysql->execute("CALL sp_simulacao_ins(?,?,?,?,?,?,?,?);", $param);
             $mysql->fetch();
             $return["status"] = ($mysql->res[0]) ? true : false;
             $return["msg"] = $mysql->res[1];
@@ -175,10 +175,10 @@ class SimulacaoDao {
     public function update($simulacao) {
 
         $return = array();
-        $param = array("iiisssii", $simulacao->getSim_int_codigo(), $simulacao->getCaso()->getCas_int_codigo(), $simulacao->getAluno()->getAlu_int_codigo(), $simulacao->getEstado()->getEst_cha_sigla(), $simulacao->getSim_dat_venda(), $simulacao->getSim_dat_prescricao(), $simulacao->getMedico()->getMed_int_codigo(), $simulacao->getPaciente()->getPac_int_codigo());
+        $param = array("iiiisssii", $simulacao->getSim_int_codigo(), $simulacao->getCaso()->getCas_int_codigo(), $simulacao->getUsuario()->getUsu_int_codigo(), $simulacao->getEmpresa()->getEmp_int_codigo(), $simulacao->getEstado()->getEst_cha_sigla(), $simulacao->getSim_dat_venda(), $simulacao->getSim_dat_prescricao(), $simulacao->getMedico()->getMed_int_codigo(), $simulacao->getPaciente()->getPac_int_codigo());
         try {
             $mysql = new GDbMysql();
-            $mysql->execute("CALL sp_simulacao_upd(?,?,?,?,?,?,?,?);", $param);
+            $mysql->execute("CALL sp_simulacao_upd(?,?,?,?,?,?,?,?,?);", $param);
             $mysql->fetch();
             $return["status"] = ($mysql->res[0]) ? true : false;
             $return["msg"] = $mysql->res[1];
@@ -238,13 +238,21 @@ class SimulacaoDao {
         $simulacao->setCaso($caso);
 
 
-        $aluno = new Aluno();
-        $aluno->setAlu_int_codigo($mysql->res["alu_int_codigo"]);
-        if ($loadObj) {
-            $alunoDao = new AlunoDao();
-            $aluno = $alunoDao->selectById($aluno);
+        $usuario = new Usuario();
+        $usuario->setUsu_int_codigo($mysql->res["usu_int_codigo"]);
+        if ($loadObj && !is_null($mysql->res["usu_int_codigo"])) {
+            $usuarioDao = new UsuarioDao();
+            $usuario = $usuarioDao->selectById($usuario);
         }
-        $simulacao->setAluno($aluno);
+        $simulacao->setUsuario($usuario);
+
+        $empresa = new Empresa();
+        $empresa->setEmp_int_codigo($mysql->res["emp_int_codigo"]);
+        if ($loadObj && !is_null($mysql->res["emp_int_codigo"])) {
+            $empresaDao = new EmpresaDao();
+            $empresa = $empresaDao->selectById($empresa);
+        }
+        $simulacao->setEmpresa($empresa);
 
 
         $estado = new Estado();

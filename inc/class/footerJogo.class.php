@@ -17,6 +17,7 @@ class GFooterJogo extends GFooterJogoParent {
             $html .= '</main>';
             // <editor-fold desc="rodape">
             $html .= '<footer>';
+            $html .= '<div style="text-align:center;font-size:12px;color:#7a8a8f;padding:14px 8px">&copy; ' . (((int) date('Y') > (int) SYS_ANO_INICIO) ? (int) SYS_ANO_INICIO . '&ndash;' . date('Y') : (int) SYS_ANO_INICIO) . ' ' . htmlspecialchars(SYS_NOME, ENT_QUOTES, 'UTF-8') . ' &middot; Vers&atilde;o ' . htmlspecialchars(SYS_VERSAO, ENT_QUOTES, 'UTF-8') . (SYS_VERSAO_DATA != '' ? ' &middot; ' . SYS_VERSAO_DATA : '') . '</div>';
             $html .= '</footer>';
             // </editor-fold>
         } else {

@@ -14,7 +14,8 @@ $header->addLib(array("colorbox", "jqprint", "html2canvas"));
 $header->addTheme(Theme::addLib(array("printThis")));
 $header->show($isIframe);
 
-$aluno = getAlunoSessao();
+$empresaSessao = carregarEmpresaSessao();
+$ufPadrao = is_null($empresaSessao) ? '' : $empresaSessao->getEst_cha_sigla();
 unset($_SESSION["medicamentos"]);
 
 // <editor-fold defaultstate="collapsed" desc="Estados">
@@ -25,7 +26,7 @@ $htmlUF = '<option value="-1"></option>';
 $htmlEstado = '<option value="-1"></option>';
 foreach ($arrEstados as $estado) {
     $htmlUF .= '<option value="' . $estado->getEst_cha_sigla() . '">' . $estado->getEst_cha_sigla() . '</option>';
-    $selected = ($aluno->getEstado()->getEst_cha_sigla() == $estado->getEst_cha_sigla() ? ' selected ' : '');
+    $selected = ($ufPadrao == $estado->getEst_cha_sigla() ? ' selected ' : '');
     $htmlEstado .= '<option value="' . $estado->getEst_cha_sigla() . '" ' . $selected . '>' . $estado->getEst_var_descricao() . ' (' . $estado->getEst_cha_sigla() . ')</option>';
 }
 // </editor-fold>

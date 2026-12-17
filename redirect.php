@@ -60,6 +60,14 @@ switch (strtolower($__p1)) {
     case 'simulacao':
         ifIncludeOnce("simulacao/index.php");
         break;
+    case 'painel':
+        if (in_array($__p2, array('casos', 'real', 'historico', 'ajuda', 'operadores', 'resultado', 'comprovante', 'conta', 'empresa', 'simulador'))) {
+            $_id = $__p3;
+            ifIncludeOnce("painel/" . $__p2 . "/index.php");
+        } else {
+            ifIncludeOnce("painel/index.php");
+        }
+        break;
     case 'projeto':
         if ($__p2 != '') {
             $_id = $__p2;
@@ -240,6 +248,10 @@ switch (strtolower($__p1)) {
                 case 'historico':
                     $_id = $__p4;
                     ifIncludeOnce("cadastros/" . $__p2 . "/historico.php");
+                    break;
+                case 'vinculos':
+                    $_id = $__p4;
+                    ifIncludeOnce("cadastros/" . $__p2 . "/vinculos.php");
                     break;
                 case 'import':
                     $_id = $__p4;

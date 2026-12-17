@@ -164,7 +164,7 @@ $__arrConfiguracoes = array(
     "TAG" => "Tags"
 );
 $__arrCadastro = array(
-    "ALUNO" => "Alunos",
+    "EMPRESA" => "Empresas",
     "ESTADO" => "Estados",
     "INTERCAMBIALIDADE" => "Intercambialidades",
     "PACIENTE" => "Pacientes",

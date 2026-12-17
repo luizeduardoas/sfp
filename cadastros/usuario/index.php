@@ -86,6 +86,10 @@ $footer->show();
         window.location.href = "<?php echo URL_SYS . 'cadastros/usuario/'; ?>view/" + codigo + "/";
     }
 
+    function __vinculos(codigo) {
+        jQuery.gDisplay.loadStart('HTML');
+        window.location.href = "<?php echo URL_SYS . 'cadastros/usuario/'; ?>vinculos/" + codigo + "/";
+    }
     function __historico(codigo) {
         jQuery.gDisplay.loadStart('HTML');
         window.location.href = "<?php echo URL_SYS . 'cadastros/usuario/'; ?>historico/" + codigo + "/";

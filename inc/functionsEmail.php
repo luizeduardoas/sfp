@@ -241,4 +241,19 @@ function gerarEmailConvite($convite) {
     return gerarEmail($msg, 'Convite', '');
 }
 
+/**
+ * Montar código HTML com o aviso de que a senha do usuário foi alterada.
+ *
+ * @param Usuario $usuario
+ * @return String
+ */
+function gerarEmailSenhaAlterada($usuario) {
+    global $__arrayStylos;
+    $estilo = 'font-family:' . $__arrayStylos["font"] . 'font-size:' . $__arrayStylos["corpo"]["size"] . ';line-height:' . $__arrayStylos["corpo"]["line-height"] . ';color:' . $__arrayStylos["corpo"]["color"] . ';';
+    $msg = '<p style="' . $estilo . '">Olá <b>' . $usuario->getUsu_var_nome() . '</b>,</p>';
+    $msg .= '<p style="' . $estilo . '">A senha da sua conta no <b>' . SYS_NOME . '</b> foi alterada em ' . date('d/m/Y \à\s H:i') . '.</p>';
+    $msg .= '<p style="' . $estilo . '">Se foi você, não precisa fazer nada. Se você não reconhece essa alteração, recupere o acesso pela opção "Esqueci minha senha" na tela de entrada e avise o responsável pela sua empresa.</p>';
+    return gerarEmail($msg, 'Sua senha foi alterada', '');
+}
+
 ?>

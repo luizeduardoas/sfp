@@ -16,7 +16,7 @@ $header->show(false, $breadcrumb);
 
 $mysql = new GDbMysql();
 $opt_cas_var_titulo = $mysql->executeCombo("SELECT cas_int_codigo, CONCAT(LPAD(cas_int_codigo, 3, '0'), ' - ', SUBSTRING(cas_var_titulo, 1, 100), '...') FROM caso ORDER BY cas_var_titulo;");
-$opt_alu_var_nome = $mysql->executeCombo("SELECT alu_int_codigo, alu_var_nome FROM aluno ORDER BY alu_var_nome;");
+$opt_usu_var_nome = $mysql->executeCombo("SELECT usu_int_codigo, usu_var_nome FROM usuario WHERE usu_int_codigo IN (SELECT usu_int_codigo FROM simulacao WHERE usu_int_codigo IS NOT NULL) ORDER BY usu_var_nome;");
 $opt_est_var_descricao = $mysql->executeCombo("SELECT est_cha_sigla, est_var_descricao FROM estado ORDER BY est_var_descricao;");
 
 
@@ -26,7 +26,7 @@ $html = '';
 // <editor-fold desc="Lista">
 $filtro = '';
 $filtro .= '<div class="filtroInline">' . $form->addSelect("filtro_caso", array("-1" => "Todos") + $opt_cas_var_titulo, buscarCookie("filtro_caso", "-1"), "Caso:", array("class" => "chosen-select"), false, false, false) . '</div>';
-$filtro .= '<div class="filtroInline">' . $form->addSelect("filtro_aluno", array("-1" => "Todos") + $opt_alu_var_nome, buscarCookie("filtro_aluno", "-1"), "Aluno:", array("class" => "chosen-select"), false, false, false) . '</div>';
+$filtro .= '<div class="filtroInline">' . $form->addSelect("filtro_usuario", array("-1" => "Todos") + $opt_usu_var_nome, buscarCookie("filtro_usuario", "-1"), "Usuário:", array("class" => "chosen-select"), false, false, false) . '</div>';
 $filtro .= '<div class="filtroInline">' . $form->addSelect("filtro_estado", array("-1" => "Todos") + $opt_est_var_descricao, buscarCookie("filtro_estado", "-1"), "Estado:", array("class" => "chosen-select"), false, false, false) . '</div>';
 $html .= gerarCabecalho(array(
     'tipo' => 'full',
@@ -39,7 +39,8 @@ $html .= gerarCabecalho(array(
 $colunas = array(
     array("titulo" => "Código", "largura" => "80px", "ordem" => true, "visivel" => false, "classe" => "center"),
     array("titulo" => "Caso", "largura" => false, "ordem" => true, "visivel" => true, "classe" => "left"),
-    array("titulo" => "Aluno", "largura" => false, "ordem" => true, "visivel" => true, "classe" => "left"),
+    array("titulo" => "Usuário", "largura" => false, "ordem" => true, "visivel" => true, "classe" => "left"),
+    array("titulo" => "Empresa", "largura" => false, "ordem" => true, "visivel" => true, "classe" => "left"),
     array("titulo" => "Estado", "largura" => "100px", "ordem" => true, "visivel" => true, "classe" => "left"),
     array("titulo" => "Data e Hora", "largura" => "120px", "ordem" => true, "visivel" => true, "classe" => "left"),
     array("titulo" => "Venda", "largura" => "80px", "ordem" => true, "visivel" => true, "classe" => "left"),
@@ -47,7 +48,7 @@ $colunas = array(
     array("titulo" => "", "largura" => "60px", "ordem" => false, "visivel" => true, "classe" => "center")
 );
 $filtros = array(
-    'filtro_caso', 'filtro_aluno', 'filtro_estado'
+    'filtro_caso', 'filtro_usuario', 'filtro_estado'
 );
 $html .= getTableDataServerSide("dt_dados", URL_SYS . 'gerenciamento/simulacao/load.php', $filtros, $colunas, false, 25, false, true, false);
 $html .= gerarRodape(array('tipo' => 'full'));
@@ -68,7 +69,7 @@ $footer->show();
         });
         jQuery(".formFiltros select").change(function () {
             setParametroCookie('filtro_caso', jQuery('#filtro_caso').val());
-            setParametroCookie('filtro_aluno', jQuery('#filtro_aluno').val());
+            setParametroCookie('filtro_usuario', jQuery('#filtro_usuario').val());
             setParametroCookie('filtro_estado', jQuery('#filtro_estado').val());
             dt_dados.ajax.reload();
         });

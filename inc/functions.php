@@ -28,11 +28,15 @@ function getUsuarioSessao() {
 //}
 
 /**
- * Altera o perfil do usuário da sessão
+ * Altera o perfil (e a empresa, quando o perfil for de empresa) do usuário da sessão
  * 
  * @param int $pef_int_codigo
+ * @param int $emp_int_codigo[optional] 0 ou null quando o perfil não é de empresa
  */
-function setPerfilSessao($pef_int_codigo) {
+function setPerfilSessao($pef_int_codigo, $emp_int_codigo = null) {
+    unset($_SESSION["emp_int_codigo"]);
+    unset($_SESSION["emp_var_nome"]);
+    unset($_SESSION["emp_var_marca"]);
     if (is_null($pef_int_codigo)) {
         unset($_SESSION["pef_int_codigo"]);
     } else {
@@ -51,8 +55,23 @@ function setPerfilSessao($pef_int_codigo) {
             $_SESSION["usuario"] = serialize($usuario);
             $usuarioDao = new UsuarioDao();
             $usuarioDao->carregarPermissoes();
+            if ((!seNuloOuVazio($emp_int_codigo)) && ((int) $emp_int_codigo > 0)) {
+                $mysql = new GDbMysql();
+                $_SESSION["emp_int_codigo"] = (int) $emp_int_codigo;
+                $_SESSION["emp_var_nome"] = $mysql->executeValue("SELECT emp_var_nome FROM empresa WHERE emp_int_codigo = ?;", array("i", (int) $emp_int_codigo));
+                $_SESSION["emp_var_marca"] = $mysql->executeValue("SELECT emp_var_marca FROM empresa WHERE emp_int_codigo = ?;", array("i", (int) $emp_int_codigo));
+            }
         }
     }
+}
+
+/**
+ * Retorna o código da empresa escolhida na sessão, se não existir, retorna null
+ * 
+ * @return int
+ */
+function getEmpresaSessao() {
+    return (isset($_SESSION['emp_int_codigo'])) ? (int) $_SESSION['emp_int_codigo'] : null;
 }
 
 /**
@@ -65,22 +84,20 @@ function getPerfilSessao() {
 }
 
 /**
- * Retorna um Objeto do tipo Aluno que está na sessão
+ * Carrega o objeto Empresa do contexto atual da sessão (perfis Operador e Responsável)
  *
- * @return Aluno
+ * @return Empresa|null null quando o perfil escolhido não é de empresa
  */
-function getAlunoSessao() {
-    GF::import(array("aluno"));
-    $usuarioSessao = getUsuarioSessao();
-    $aluno = new Aluno();
-    $alunoDao = new AlunoDao();
-    $arrAlunos = $alunoDao->selectByUsuario($usuarioSessao);
-    if (count($arrAlunos)) {
-        $aluno = $arrAlunos[0];
-    } else {
-        $aluno = null;
+function carregarEmpresaSessao() {
+    if (!isset($_SESSION["emp_int_codigo"]) || (int) $_SESSION["emp_int_codigo"] <= 0) {
+        return null;
     }
-    return $aluno;
+    GF::import(array("empresa"));
+    $empresa = new Empresa();
+    $empresa->setEmp_int_codigo((int) $_SESSION["emp_int_codigo"]);
+    $empresaDao = new EmpresaDao();
+    $empresa = $empresaDao->selectById($empresa);
+    return is_null($empresa->getEmp_var_nome()) ? null : $empresa;
 }
 
 /**
@@ -448,6 +465,7 @@ function carregarBotoes($tipo = "I", $classPadrao = "", $rel = false, $styleDiv 
         "btn_corrigir_sub" => "purple",
         "btn_prova" => "purple",
         "btn_historico" => "grey",
+        "btn_vinculos" => "warning",
         "btn_area" => "warning",
         "btn_participante" => "grey",
         "btn_rodada" => "pink",
@@ -511,6 +529,7 @@ function carregarBotoes($tipo = "I", $classPadrao = "", $rel = false, $styleDiv 
         "btn_corrigir_sub" => "pencil-square-o",
         "btn_prova" => "file-text-o",
         "btn_historico" => "clock-o",
+        "btn_vinculos" => "link",
         "btn_area" => "object-group",
         "btn_participante" => "users",
         "btn_rodada" => "sitemap",
@@ -1585,6 +1604,10 @@ function carregarBotoesGrid($param) {
             case "enviarsenha":
                 $html .= '<a class="pink tooltip-pink __pointer" onclick="' . $value . '" data-toggle="tooltip" data-placement="top" title="Enviar Nova Senha"><i class="ace-icon fa fa-key bigger-130"></i></a>';
                 $li .= '<li><a onclick="' . $value . '" class="tooltip-pink __pointer" data-toggle="tooltip" title="Enviar Nova Senha"><span class="pink"><i class="ace-icon fa fa-key bigger-120"></i></span></a></li>';
+                break;
+            case "vinculos":
+                $html .= '<a class="purple tooltip-purple __pointer" onclick="' . $value . '" data-toggle="tooltip" data-placement="top" title="Vínculos (perfil e empresa)"><i class="ace-icon fa fa-link bigger-130"></i></a>';
+                $li .= '<li><a onclick="' . $value . '" class="tooltip-purple __pointer" data-toggle="tooltip" title="Vínculos (perfil e empresa)"><span class="purple"><i class="ace-icon fa fa-link bigger-120"></i></span></a></li>';
                 break;
             case "enviaremail":
                 $html .= '<a class="pink tooltip-pink __pointer" onclick="' . $value . '" data-toggle="tooltip" data-placement="top" title="Enviar Email"><i class="ace-icon fa fa-paper-plane bigger-130"></i></a>';
@@ -3300,6 +3323,184 @@ function validaCPF($cpf) {
         }
         $d = ((10 * $d) % 11) % 10;
         if ($cpf[$c] != $d) {
+            return false;
+        }
+    }
+    return true;
+}
+
+/**
+ * Tela inicial de cada tipo de perfil: administrativos vão para a home administrativa
+ * e Operador/Responsável para o painel.
+ * @param int|null $pef_int_codigo perfil (se null, usa o perfil da sessão)
+ * @return string URL
+ */
+function urlInicialPerfil($pef_int_codigo = null) {
+    if (is_null($pef_int_codigo)) {
+        $pef_int_codigo = getPerfilSessao();
+    }
+    if (in_array((int) $pef_int_codigo, array(PERFIL_OPERADOR, PERFIL_RESPONSAVEL))) {
+        return URL_SYS . 'painel/';
+    }
+    return URL_SYS . 'home/';
+}
+
+/**
+ * Destino depois de entrar ou trocar de perfil: a URL pedida só vale se for da mesma área
+ * do perfil escolhido; do contrário vai para a tela inicial desse perfil.
+ * @param string|null $urlPedida
+ * @return string URL
+ */
+function urlDestinoPerfil($urlPedida = null) {
+    $inicial = urlInicialPerfil();
+    if (empty($urlPedida) || $urlPedida == URL_SYS . 'home/') {
+        return $inicial;
+    }
+    $areaPainel = (strpos($inicial, '/painel/') !== false);
+    $pedidaPainel = (bool) preg_match('#/painel(/|\?|$)#', $urlPedida);
+    return ($areaPainel == $pedidaPainel) ? $urlPedida : $inicial;
+}
+
+/**
+ * URL da marca (imagem) de uma empresa. Sem arquivo, devolve a imagem padrão.
+ * @param string|null $arquivo nome do arquivo guardado em empresa.emp_var_marca
+ * @return string
+ */
+function urlMarcaEmpresa($arquivo) {
+    $arquivo = basename((string) $arquivo);
+    if ($arquivo != '' && file_exists(ROOT_UPLOAD . 'empresa/' . $arquivo)) {
+        return URL_UPLOAD . 'empresa/' . $arquivo;
+    }
+    // imagem padrão embutida (não depende de arquivo no servidor)
+    return 'data:image/svg+xml;utf8,' . rawurlencode('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120"><rect width="400" height="120" fill="#eceff1"/><text x="200" y="68" font-family="Arial,sans-serif" font-size="22" fill="#90a4ae" text-anchor="middle">Sem marca</text></svg>');
+}
+
+/**
+ * Exclui o arquivo da marca de uma empresa (nunca apaga a imagem padrão)
+ * @param string|null $arquivo
+ */
+function excluirMarcaEmpresa($arquivo) {
+    $arquivo = basename((string) $arquivo);
+    if ($arquivo != '') {
+        deleteImg(ROOT_UPLOAD . 'empresa/' . $arquivo);
+    }
+}
+
+/**
+ * Salva a marca (imagem) enviada de uma empresa na pasta uploads/empresa/,
+ * reduzindo para no máximo 400x120 (sem ampliar) e mantendo a transparência do PNG.
+ * @param array $file item de $_FILES
+ * @return array status (boolean), msg, arquivo (nome do arquivo salvo)
+ */
+function salvarMarcaEmpresa($file) {
+    $retorno = array("status" => false, "msg" => "", "arquivo" => "");
+    if (!isset($file["tmp_name"]) || $file["error"] !== UPLOAD_ERR_OK) {
+        $retorno["msg"] = "Não foi possível receber a imagem da marca.";
+        return $retorno;
+    }
+    if ($file["size"] >= MAX_SIZE) {
+        $retorno["msg"] = "A imagem excede o tamanho máximo de " . formatarBytes(MAX_SIZE) . ".";
+        return $retorno;
+    }
+    $ext = strtolower(pathinfo($file["name"], PATHINFO_EXTENSION));
+    if (!in_array($ext, array("jpg", "jpeg", "png", "gif"))) {
+        $retorno["msg"] = "Escolha uma imagem nos formatos jpg, png ou gif.";
+        return $retorno;
+    }
+    $info = @getimagesize($file["tmp_name"]);
+    if ($info === false) {
+        $retorno["msg"] = "O arquivo enviado não é uma imagem válida.";
+        return $retorno;
+    }
+    $pasta = ROOT_UPLOAD . 'empresa/';
+    if (!is_dir($pasta) && !@mkdir($pasta, 0775, true)) {
+        $retorno["msg"] = "Sem permissão para criar a pasta de marcas.";
+        return $retorno;
+    }
+    if (!is_writable($pasta)) {
+        $retorno["msg"] = "Sem permissão de escrita na pasta de marcas.";
+        return $retorno;
+    }
+    $nome = uniqid("marca_") . "." . ($ext == "jpeg" ? "jpg" : $ext);
+    $destino = $pasta . $nome;
+    list($w, $h) = $info;
+    $max_w = 400;
+    $max_h = 120;
+    $ok = false;
+    if (function_exists("imagecreatetruecolor") && ($w > $max_w || $h > $max_h)) {
+        $origem = null;
+        switch ($info[2]) {
+            case IMAGETYPE_PNG: $origem = @imagecreatefrompng($file["tmp_name"]);
+                break;
+            case IMAGETYPE_JPEG: $origem = @imagecreatefromjpeg($file["tmp_name"]);
+                break;
+            case IMAGETYPE_GIF: $origem = @imagecreatefromgif($file["tmp_name"]);
+                break;
+        }
+        if ($origem) {
+            $fator = min($max_w / $w, $max_h / $h);
+            $nw = max(1, (int) round($w * $fator));
+            $nh = max(1, (int) round($h * $fator));
+            $img = imagecreatetruecolor($nw, $nh);
+            imagealphablending($img, false);
+            imagesavealpha($img, true);
+            imagefill($img, 0, 0, imagecolorallocatealpha($img, 255, 255, 255, 127));
+            imagecopyresampled($img, $origem, 0, 0, 0, 0, $nw, $nh, $w, $h);
+            if ($info[2] == IMAGETYPE_PNG) {
+                $ok = imagepng($img, $destino);
+            } elseif ($info[2] == IMAGETYPE_GIF) {
+                $ok = imagegif($img, $destino);
+            } else {
+                $ok = imagejpeg($img, $destino, 90);
+            }
+            imagedestroy($img);
+            imagedestroy($origem);
+        }
+    }
+    if (!$ok) {
+        $ok = move_uploaded_file($file["tmp_name"], $destino);
+    }
+    if (!$ok) {
+        $retorno["msg"] = "Não foi possível salvar a imagem da marca.";
+        return $retorno;
+    }
+    $retorno["status"] = true;
+    $retorno["arquivo"] = $nome;
+    return $retorno;
+}
+
+/**
+ * Retorna o CNPJ no formato 00.000.000/0000-00 (ou vazio se não tiver 14 dígitos)
+ * @param string $cnpj
+ * @return string
+ */
+function formataCnpj($cnpj) {
+    $cnpj = preg_replace('/[^0-9]/', '', (string) $cnpj);
+    if (strlen($cnpj) != 14) {
+        return '';
+    }
+    return substr($cnpj, 0, 2) . '.' . substr($cnpj, 2, 3) . '.' . substr($cnpj, 5, 3) . '/' . substr($cnpj, 8, 4) . '-' . substr($cnpj, 12, 2);
+}
+
+/**
+ * Retorna verdadeiro se o CNPJ passado é válido (dígitos verificadores)
+ * @param string $cnpj
+ * @return boolean
+ */
+function validaCNPJ($cnpj) {
+    $cnpj = preg_replace('/[^0-9]/', '', (string) $cnpj);
+    if (strlen($cnpj) != 14 || preg_match('/^(\d)\1{13}$/', $cnpj)) {
+        return false;
+    }
+    foreach (array(12, 13) as $tam) {
+        $soma = 0;
+        $peso = $tam - 7;
+        for ($i = 0; $i < $tam; $i++) {
+            $soma += $cnpj[$i] * $peso;
+            $peso = ($peso == 2) ? 9 : $peso - 1;
+        }
+        $dv = ($soma % 11 < 2) ? 0 : 11 - ($soma % 11);
+        if ($cnpj[$tam] != $dv) {
             return false;
         }
     }

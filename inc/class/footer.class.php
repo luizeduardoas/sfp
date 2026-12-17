@@ -24,8 +24,8 @@ class GFooter extends GFooterParent {
             $html .= '  <div class="footer-inner">';
             $html .= '      <div class="footer-content" ' . (($fundoEscuro) ? 'style="color: #fff;"' : '') . '>';
             $html .= '          <span class="bigger-120">';
-            $html .= '              &copy; Copyright 2022 - todos os direitos reservados';
-            $html .= '              &nbsp; <small>v' . SYS_VERSAO . '</small>';
+            $html .= '              &copy; ' . (((int) date('Y') > (int) SYS_ANO_INICIO) ? (int) SYS_ANO_INICIO . '&ndash;' . date('Y') : (int) SYS_ANO_INICIO) . ' ' . SYS_NOME . ' - todos os direitos reservados';
+            $html .= '              &nbsp; <small>v' . SYS_VERSAO . (SYS_VERSAO_DATA != '' ? ' &middot; ' . SYS_VERSAO_DATA : '') . '</small>';
             $html .= '          </span>';
             $html .= '          &nbsp; &nbsp;';
             $html .= '          <span class="action-buttons">';

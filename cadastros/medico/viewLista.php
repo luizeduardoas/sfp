@@ -35,6 +35,7 @@ if (is_null($medico->getMed_var_nome())) {
     $html .= gerarCamposVisualizacao(array(
         'Código' => $medico->getMed_int_codigo(),
         'CRM' => formataNvl2($medico->getMed_int_codigo(), '-', '<a data-toggle="tooltip" title="Visualizar esse Médico" href="' . URL_SYS . 'cadastros/medico/view/' . $medico->getMed_int_codigo() . getIframe() . '">' . $medico->getMed_var_crm() . '</a>'),
+        'UF do CRM' => formataDadoVazio($medico->getMed_cha_uf()),
         'Nome' => $medico->getMed_var_nome()
     ));
 

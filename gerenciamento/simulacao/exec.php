@@ -3,19 +3,22 @@
 global $genesis;
 if (is_null($genesis))
     require_once(__DIR__ . "/../../inc/global.php");
-GF::import(array("simulacao", "caso", "aluno", "estado"));
+GF::import(array("simulacao", "caso", "usuario", "empresa", "estado"));
 
 $caso = new Caso();
 $caso->setCas_int_codigo($_POST["cas_int_codigo"]);
-$aluno = new Aluno();
-$aluno->setAlu_int_codigo($_POST["alu_int_codigo"]);
+$usuario = new Usuario();
+$usuario->setUsu_int_codigo($_POST["usu_int_codigo"]);
+$empresa = new Empresa();
+$empresa->setEmp_int_codigo((isset($_POST["emp_int_codigo"]) && (int) $_POST["emp_int_codigo"] > 0) ? (int) $_POST["emp_int_codigo"] : null);
 $estado = new Estado();
 $estado->setEst_cha_sigla($_POST["est_cha_sigla"]);
 
 $simulacao = new Simulacao();
 $simulacao->setSim_int_codigo($_POST["sim_int_codigo"]);
 $simulacao->setCaso($caso);
-$simulacao->setAluno($aluno);
+$simulacao->setUsuario($usuario);
+$simulacao->setEmpresa($empresa);
 $simulacao->setEstado($estado);
 $simulacao->setSim_dti_criacao(GF::formatarData($_POST["sim_dti_criacao"]));
 $simulacao->setSim_dat_venda(GF::formatarData($_POST["sim_dat_venda"]));

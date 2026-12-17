@@ -10,11 +10,10 @@ $header->addScriptInicio(URL_SYS_TEMA_GLOBAL . 'plugins/jquery351/jquery-3.5.1.m
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'js/functions.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'js/functions.js'));
 $header->addScript(URL_SYS_TEMA . 'js/jquery.maskedinput.min.js?' . filemtime(ROOT_SYS_TEMA . 'js/jquery.maskedinput.min.js'));
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js'));
-$header->addCSS('https://fonts.googleapis.com/css?family=Roboto:400,500');
+$header->addCSS('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
 $header->addCSS(URL_SYS_TEMA_GLOBAL . 'css/style.min.css?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'css/style.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/login.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/login.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/cores.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/cores.min.css'));
 $header->addCSS(URL_SYS_TEMA . 'css/bootstrap.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/bootstrap.min.css'));
+$header->addCSS(URL_SYS_TEMA_SIMULADOR . 'css/acesso.css?' . filemtime(ROOT_SYS_TEMA_SIMULADOR . 'css/acesso.css'));
 $header->addCSS(URL_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css?' . filemtime(ROOT_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css'));
 $header->addLib(array("animate", "gDisplay", "gAjax", "gValidate"));
 $header->show(true, null);
@@ -26,78 +25,36 @@ $count = '5';
 
 $__p2 = (is_null($__p2) ? $__ops : $__p2);
 ?>
-<div class="fundoImagem"></div>
-<div class="filtroCor">
-    <div class="container">
-        <div class="row" style="max-width: 387px; margin: 50px auto;float: none;">
-            <div class="col-lg-12" style="margin-bottom: 30px;text-align: center;">
-                <div class="col-lg-12 caixaLogoTransparente">
-                    <a href="http://<?php echo URL_ENDERECO; ?>" alt="<?php echo SYS_NOME; ?>" title="<?php echo SYS_NOME; ?>"><img class="logosTopo animated fadeInDown" src="<?php echo LOGO_HORIZONTAL; ?>" /></a>
-                </div>            
-            </div>  
-        </div>
-        <div class="row">
-            <div class="col-lg-12 animated fadeInUp text-center texto-grande">
-                <?php
-                switch (substr($__p2, 0, 3)) {
-                    case '999':
-                        echo '<div class="linha error"><strong>Não foi possível autenticar essa sessão.</strong></div>';
-                        echo '<div class="linha">Tente novamente, em caso de persistência do problema,</div>';
-                        echo '<div class="linha">favor entrar em <a href="mailto:' . CONTATO . '" target="_blanc" class="no-hover"><i class="fa fa-envelope-o"></i> contato</a>.</div>';
-                        break;
-                    case '403':
-                        echo '<div class="linha error"><strong>Você não tem permissão para essa funcionalidade.</strong></div>';
-                        echo '<div class="linha">Em caso de necessidade desse acesso,</div>';
-                        echo '<div class="linha">favor entrar em <a href="mailto:' . CONTATO . '" target="_blanc" class="no-hover"><i class="fa fa-envelope-o"></i> contato</a>.</div>';
-                        echo '<div class="linha linhaMsg">';
-                        echo '<div class="botaoVoltar" onClick="location.href = \'' . URL_SYS . '\'">Ir para página de inicial</div>';
-                        echo '</div>';
-                        break;
-                    case '003':
-                        echo '<div class="linha error"><strong>Seu perfil não tem permissão para essa funcionalidade.</strong></div>';
-                        echo '<div class="linha">Para ter acesso a essa funcionalidade escolha um perfil com acesso.</div>';
-                        echo '<div class="linha linhaMsg">';
-                        if (isset($__param[1])) {
-                            $url = URL_SYS . 'minhaconta/escolherperfil/?url=' . $__param[1];
-                        } else {
-                            $url = URL_SYS . 'minhaconta/escolherperfil/';
-                        }
-                        echo '<div class="botaoVoltar" onClick="location.href = \'' . $url . '\'">Escolher Perfil</div>';
-                        echo '<div class="botaoVoltar" style="margin-left: 10px;" onClick="location.href = \'' . URL_SYS . '\'">Ir para página de inicial</div>';
-                        echo '</div>';
-                        break;
-                    case '500':
-                        echo '<div class="linha error"><strong>Sistema indisponível no momento.</strong></div>';
-                        echo '<div class="linha">Tente novamente, em caso de persistência do problema,</div>';
-                        echo '<div class="linha">favor entrar em <a href="mailto:' . CONTATO . '" class="no-hover"><i class="fa fa-envelope-o"></i> contato</a>.</div>';
-                        break;
-                    case '001':
-                        echo '<div class="linha error"><strong>Sua sessão expirou.</strong></div>';
-                        echo '<div class="linha linhaMsg">Em <span class="contadorRegressivo" id="contador">5</span> segundos, você será direcionado para página de autenticação.</div>';
-                        $script = 'if (!isIframe()) { contadorRegressivo(); } else { jQuery(".linhaMsg").hide(); } ';
-                        if (isset($__param[1])) {
-                            $url = URL_SYS . 'autenticar/?url=' . $__param[1];
-                        } else {
-                            $url = URL_SYS . 'autenticar/';
-                        }
-                        echo '<div class="linha linhaMsg">';
-                        echo '<div class="botaoVoltar" onClick="location.href = \'' . $url . '\'">Ir para página de autenticação</div>';
-                        echo '</div>';
-                        break;
-                    default:
-                        echo '<div class="linha error"><strong>Essa página não foi encontrada.</strong></div>';
-                        echo '<div class="linha">Talvez ela tinha sido desativada ou o seu caminho esteja incorreto.</div>';
-                        echo '<div class="linha linhaMsg">';
-                        echo '<div class="botaoVoltar" onClick="location.href=\'' . URL_SYS . '\'"><i class="fa fa-undo"></i> Voltar ao Início</div>';
-                        echo '</div>';
-                        break;
-                }
-                ?>
-            </div>
-        </div>
-    </div>
-</div>
-<div class="bordaTopo"></div>
+<?php
+require_once(__DIR__ . '/inc/acesso.php');
+$contato = '<a href="mailto:' . CONTATO . '"><i class="fa fa-envelope-o"></i> contato</a>';
+$inicio = array('Ir para a página inicial', URL_SYS, true);
+$cod = substr((string) $__p2, 0, 3);
+switch ($cod) {
+    case '999':
+        $o = array('icone' => 'erro', 'titulo' => 'Não foi possível autenticar a sessão', 'texto' => 'Tente novamente. Se o problema persistir, entre em ' . $contato . '.', 'botoes' => array(array('Tentar novamente', URL_SYS . 'autenticar/', true)));
+        break;
+    case '403':
+        $o = array('icone' => 'bloqueio', 'codigo' => '403', 'titulo' => 'Acesso não permitido', 'texto' => 'Você não tem permissão para esta funcionalidade. Se precisar desse acesso, entre em ' . $contato . '.', 'botoes' => array($inicio));
+        break;
+    case '003':
+        $url = isset($__param[1]) ? URL_SYS . 'minhaconta/escolherperfil/?url=' . $__param[1] : URL_SYS . 'minhaconta/escolherperfil/';
+        $o = array('icone' => 'bloqueio', 'titulo' => 'Seu perfil não tem acesso a esta área', 'texto' => 'Escolha outro perfil para acessar esta funcionalidade.', 'botoes' => array(array('Escolher perfil', $url, true), array('Página inicial', URL_SYS, false)));
+        break;
+    case '500':
+        $o = array('icone' => 'erro', 'codigo' => '500', 'titulo' => 'Sistema indisponível no momento', 'texto' => 'Algo não saiu como esperado do nosso lado. Tente novamente em instantes. Se persistir, entre em ' . $contato . '.', 'botoes' => array(array('Tentar novamente', 'javascript:location.reload()', true), array('Página inicial', URL_SYS, false)));
+        break;
+    case '001':
+        $url = isset($__param[1]) ? URL_SYS . 'autenticar/?url=' . $__param[1] : URL_SYS . 'autenticar/';
+        $o = array('icone' => 'sessao', 'titulo' => 'Sua sessão expirou', 'texto' => 'Em <span class="status-contador" id="contador">5</span> segundos você será levado para a autenticação.', 'botoes' => array(array('Ir para a autenticação', $url, true)));
+        $script = 'if (!isIframe()) { contadorRegressivo(); } else { jQuery(".status-botoes").hide(); } ';
+        break;
+    default:
+        $o = array('icone' => 'busca', 'codigo' => '404', 'titulo' => 'Página não encontrada', 'texto' => 'A página que você procura pode ter sido desativada ou o endereço está incorreto.', 'botoes' => array(array('Voltar ao início', URL_SYS, true), array('Voltar à página anterior', 'javascript:history.back()', false)));
+        break;
+}
+acessoStatus($o);
+?>
 <?php
 /* -------------------------------------------------------------------------- */
 $footer = new GFooter();

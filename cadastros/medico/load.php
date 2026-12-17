@@ -14,10 +14,10 @@ if ($filtro_status != '-1')
 
 $search = $_POST["search"]["value"];
 if (!empty($search)) {
-    $filter->addLike("AND", array("med_var_nome", "med_var_crm"), $search);
+    $filter->addLike("AND", array("med_var_nome", "med_var_crm", "med_cha_uf"), $search);
 }
 
-$arrColunas = array("med_int_codigo", "med_var_nome", "med_var_crm", "med_cha_status");
+$arrColunas = array("med_int_codigo", "med_var_nome", "med_var_crm", "med_cha_uf", "med_cha_status");
 
 $col = "med_var_nome";
 if (isset($_POST["order"][0]["column"])) {
@@ -46,6 +46,7 @@ try {
                 $arr[$i][] = formataDadoVazio($medico->getMed_int_codigo());
                 $arr[$i][] = formataDadoVazio($medico->getMed_var_nome());
                 $arr[$i][] = formataDadoVazio($medico->getMed_var_crm());
+                $arr[$i][] = formataDadoVazio($medico->getMed_cha_uf());
                 $arr[$i][] = '<span class="label label-sm label-' . labelStatus($medico->getMed_cha_status()) . '  label-white middle">' . $medico->getMed_cha_status_format() . '</span>';
 
                 $arrayBotoes = array();

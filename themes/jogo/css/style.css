@@ -534,7 +534,7 @@ html body {
 }
 .topoFixe .marca {
     align-items: center;
-    background-color: #ED3237;
+    background-color: #007027;
     justify-content: center;
     width: 300px;
     -webkit-border-radius: 0px 20px 20px 0px;
@@ -595,7 +595,7 @@ html body {
 
 .topoFixe .usuario {
     align-items: center;
-    background-color: #ED3237;
+    background-color: #007027;
     justify-content: center;
     width: 300px;
     -webkit-border-radius: 20px 0px 0px 20px;
@@ -647,7 +647,7 @@ html body {
         background: #fff;
     }
     .topoRelative .topoSuperior {
-        background-color: #ED3237;
+        background-color: #007027;
         display: flex;
     }
 
@@ -2522,3 +2522,20 @@ html body {
         padding: 20px;
     }   
 }
+.topoFixe .menu .botaoVoltar, .topoRelative .menu .botaoVoltar {
+    align-items: center;
+    background-color: #ffffff;
+    border: 2px solid #007027;
+    border-radius: 12px;
+    color: #007027 !important;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 14px;
+    font-weight: 600;
+    gap: 8px;
+    margin-right: 12px;
+    padding: 10px 18px;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+.botaoVoltar:hover { background-color: #E6F3EA; }
