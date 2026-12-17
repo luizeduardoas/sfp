@@ -4,7 +4,7 @@ if (is_null($genesis))
     require_once(__DIR__ . "/../../inc/global.php");
 
 GSecurity::verificarPermissao("SIMULACAO");
-GF::import(array("simulacao", "caso", "aluno", "estado"));
+GF::import(array("simulacao", "caso", "usuario", "empresa", "estado"));
 
 $breadcrumb = new Breadcrumb();
 $breadcrumb->add("Início", URL_SYS, 0);
@@ -18,7 +18,7 @@ $header->show(false, $breadcrumb);
 
 $mysql = new GDbMysql();
 $opt_cas_var_titulo = $mysql->executeCombo("SELECT cas_int_codigo, cas_var_titulo FROM caso ORDER BY cas_var_titulo;");
-$opt_alu_var_nome = $mysql->executeCombo("SELECT alu_int_codigo, alu_var_nome FROM aluno ORDER BY alu_var_nome;");
+$opt_emp_var_nome = $mysql->executeCombo("SELECT emp_int_codigo, emp_var_nome FROM empresa ORDER BY emp_var_nome;");
 $opt_est_var_descricao = $mysql->executeCombo("SELECT est_cha_sigla, est_var_descricao FROM estado ORDER BY est_var_descricao;");
 
 
@@ -26,8 +26,9 @@ $acao = 'ins';
 $sim_int_codigo = '';
 $cas_int_codigo = '';
 $cas_var_titulo = '';
-$alu_int_codigo = '';
-$alu_var_nome = '';
+$usu_int_codigo = '';
+$usu_var_nome = '';
+$emp_int_codigo = '-1';
 $est_cha_sigla = '-1';
 $sim_dti_criacao = '';
 $sim_dat_venda = '';
@@ -44,8 +45,9 @@ if (!is_null($simulacao->getSim_dti_criacao())) {
     $sim_int_codigo = $simulacao->getSim_int_codigo();
     $cas_int_codigo = $simulacao->getCaso()->getCas_int_codigo();
     $cas_var_titulo = $simulacao->getCaso()->getCas_var_titulo();
-    $alu_int_codigo = $simulacao->getAluno()->getAlu_int_codigo();
-    $alu_var_nome = $simulacao->getAluno()->getAlu_var_nome();
+    $usu_int_codigo = $simulacao->getUsuario()->getUsu_int_codigo();
+    $usu_var_nome = $simulacao->getUsuario()->getUsu_var_nome();
+    $emp_int_codigo = is_null($simulacao->getEmpresa()->getEmp_int_codigo()) ? '-1' : $simulacao->getEmpresa()->getEmp_int_codigo();
     $est_cha_sigla = $simulacao->getEstado()->getEst_cha_sigla();
     $sim_dti_criacao = $simulacao->getSim_dti_criacao();
     $sim_dat_venda = $simulacao->getSim_dat_venda();
@@ -82,8 +84,13 @@ $html .= '<div class="space space-8"></div>';
 $html .= '</div>';
 
 $html .= '<div class="col-xs-12 no-padding-left">';
-$html .= $form->addLov(array("id" => "alu_int_codigo", "titulo" => "Aluno:", "path" => URL_SYS . 'cadastros/aluno/lista.php', "valueCodigo" => $alu_int_codigo, "valueIdentificador" => $alu_int_codigo, "valueValor" => $alu_var_nome, "paramChave" => array(), "paramCodigo" => array("placeholder" => "Código"), "paramCampo" => array("placeholder" => "Nome", "validate" => "required"), "sizeCodigo" => "col-xs-1", "sizeValue" => "col-xs-11", "onkeypress" => "", "paramTitulo" => array("class" => "required"), "visualizador" => array("btnViewSelect" => URL_SYS . 'cadastros/aluno/viewLista/'), "templateView" => array('600px', '300px')));
+$html .= $form->addLov(array("id" => "usu_int_codigo", "titulo" => "Usuário:", "path" => URL_SYS . 'cadastros/usuario/lista.php', "valueCodigo" => $usu_int_codigo, "valueIdentificador" => $usu_int_codigo, "valueValor" => $usu_var_nome, "paramChave" => array(), "paramCodigo" => array("placeholder" => "Código"), "paramCampo" => array("placeholder" => "Nome", "validate" => "required"), "sizeCodigo" => "col-xs-1", "sizeValue" => "col-xs-11", "onkeypress" => "", "paramTitulo" => array("class" => "required"), "visualizador" => array("btnViewSelect" => URL_SYS . 'cadastros/usuario/viewLista/'), "templateView" => array('600px', '300px')));
 $html .= '<div class="clearfix"></div>';
+$html .= '<div class="space space-8"></div>';
+$html .= '</div>';
+
+$html .= '<div class="col-xs-12 no-padding-left">';
+$html .= $form->addSelect("emp_int_codigo", array("-1" => "Sem empresa") + $opt_emp_var_nome, $emp_int_codigo, "Empresa", array("class" => "form-control chosen-select"), false);$html .= '<div class="clearfix"></div>';
 $html .= '<div class="space space-8"></div>';
 $html .= '</div>';
 

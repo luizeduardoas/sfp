@@ -15,6 +15,8 @@ $header->show(false, $breadcrumb);
 $html = '';
 $html .= '<div class="col-xs-12">';
 $html .= '  <h3 class="header smaller lighter green">Importações</h3>';
+$html .= '  <div class="alert alert-info"><i class="ace-icon fa fa-database"></i> Para importar a base de médicos do CNES (arquivos grandes enviados por FTP), use <a href="' . URL_SYS . 'importacoes/cnes/"><b>Importar Médicos (CNES)</b></a>.</div>';
+$html .= '  <div class="alert alert-info"><i class="ace-icon fa fa-stethoscope"></i> Para diagnosticar a consulta de CRM no CFM, use <a href="' . URL_SYS . 'importacoes/cfm/"><b>Testar consulta ao CFM</b></a>.</div>';
 $html .= '  <form autocomplete="off" accept-charset="utf-8" id="mform1" class="mform" method="post" enctype="multipart/form-data" action="importar.php">';
 $html .= '      <div class="col-xs-6">';
 $html .= '          <label for="tipo" class="required">Tipo</label>';

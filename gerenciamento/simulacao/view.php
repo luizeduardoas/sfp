@@ -4,7 +4,7 @@ if (is_null($genesis))
     require_once(__DIR__ . "/../../inc/global.php");
 
 GSecurity::verificarPermissao("SIMULACAO");
-GF::import(array("simulacao", "caso", "aluno", "estado"));
+GF::import(array("simulacao", "caso", "usuario", "empresa", "estado"));
 
 $breadcrumb = new Breadcrumb();
 $breadcrumb->add("Início", URL_SYS, 0);
@@ -41,10 +41,16 @@ if (is_null($simulacao->getSim_dti_criacao())) {
         $arr['Caso'] = '<a data-toggle="tooltip" title="Visualizar Caso" href="' . URL_SYS . 'gerenciamento/caso/view/' . $simulacao->getCaso()->getCas_int_codigo() . '">' . $simulacao->getCaso()->getDescricao(true) . '</a>';
     else
         $arr['Caso'] = $simulacao->getCaso()->getDescricao(true);
-    if (GSecurity::verificarPermissao("ALUNO", false))
-        $arr['Aluno'] = '<a data-toggle="tooltip" title="Visualizar Aluno" href="' . URL_SYS . 'cadastros/aluno/view/' . $simulacao->getAluno()->getAlu_int_codigo() . '">' . $simulacao->getAluno()->getDescricao() . '</a>';
+    if (GSecurity::verificarPermissao("USUARIO", false))
+        $arr['Usuário'] = '<a data-toggle="tooltip" title="Visualizar Usuário" href="' . URL_SYS . 'cadastros/usuario/view/' . $simulacao->getUsuario()->getUsu_int_codigo() . '">' . $simulacao->getUsuario()->getDescricao() . '</a>';
     else
-        $arr['Aluno'] = $simulacao->getAluno()->getDescricao();
+        $arr['Usuário'] = $simulacao->getUsuario()->getDescricao();
+    if (is_null($simulacao->getEmpresa()->getEmp_int_codigo()))
+        $arr['Empresa'] = '-';
+    else if (GSecurity::verificarPermissao("EMPRESA", false))
+        $arr['Empresa'] = '<a data-toggle="tooltip" title="Visualizar Empresa" href="' . URL_SYS . 'cadastros/empresa/view/' . $simulacao->getEmpresa()->getEmp_int_codigo() . '">' . $simulacao->getEmpresa()->getDescricao() . '</a>';
+    else
+        $arr['Empresa'] = $simulacao->getEmpresa()->getDescricao();
     if (GSecurity::verificarPermissao("ESTADO", false))
         $arr['Estado'] = '<a data-toggle="tooltip" title="Visualizar Estado" href="' . URL_SYS . 'cadastros/estado/view/' . $simulacao->getEstado()->getEst_cha_sigla() . '">' . $simulacao->getEstado()->getDescricao() . '</a>';
     else

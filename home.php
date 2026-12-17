@@ -24,8 +24,8 @@ if (GSecurity::verificarPermissao("GRAFICOS", false)) {
     // </editor-fold>
     // <editor-fold desc="Buscar dados de usuários">
     $mysql = new GDbMysql();
-    $total_alunos = $mysql->executeCombo("SELECT 'count', COUNT(usu_int_codigo) FROM usuario WHERE pef_int_codigo = ?;", array("i", PERFIL_ALUNO));
-    $total_usuarios = $mysql->executeCombo("SELECT 'count', COUNT(usu_int_codigo) FROM usuario WHERE pef_int_codigo <> ?;", array("i", PERFIL_ALUNO));
+    $total_operadores = $mysql->executeCombo("SELECT 'count', COUNT(DISTINCT usu_int_codigo) FROM usuario_vinculo WHERE pef_int_codigo = ? AND usv_cha_status = 'A';", array("i", PERFIL_OPERADOR));
+    $total_usuarios = $mysql->executeCombo("SELECT 'count', COUNT(usu_int_codigo) FROM usuario WHERE pef_int_codigo <> ?;", array("i", PERFIL_OPERADOR));
     $total_casos = $mysql->executeCombo("SELECT 'count', COUNT(cas_int_codigo) FROM caso WHERE cas_cha_status = 'A';");
     $total_simulacoes = $mysql->executeCombo("SELECT 'count', COUNT(sim_int_codigo) FROM simulacao;");
     $total_medicamentos = $mysql->executeCombo("SELECT 'count', COUNT(med_int_codigo) FROM medicamento;");
@@ -67,8 +67,8 @@ if (GSecurity::verificarPermissao("GRAFICOS", false)) {
     $html .= '            <i class="ace-icon fa fa-mortar-board"></i>';
     $html .= '        </div>';
     $html .= '        <div class="infobox-data">';
-    $html .= '            <span class="infobox-data-number">' . $total_alunos['count'] . '</span>';
-    $html .= '            <div class="infobox-content">Alunos</div>';
+    $html .= '            <span class="infobox-data-number">' . $total_operadores['count'] . '</span>';
+    $html .= '            <div class="infobox-content">Operadores</div>';
     $html .= '        </div>';
     $html .= '    </div>';
     $html .= '  </a>';

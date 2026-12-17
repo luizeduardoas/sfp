@@ -7,7 +7,9 @@ require_once("../global.php");
 GF::import(array("medico"));
 
 $medico = new Medico();
-$medico->setMed_var_crm($_POST["med_var_crm"]);
+$crmPartes = Medico::separarCrm($_POST["med_var_crm"]);
+$medico->setMed_var_crm($crmPartes[0]);
+$medico->setMed_cha_uf($crmPartes[1]);
 $medicoDao = new MedicoDao();
 $medico = $medicoDao->selectByCrm($medico);
 if ($medico->getMed_cha_status() == 'A') {

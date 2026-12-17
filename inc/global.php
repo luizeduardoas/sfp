@@ -47,9 +47,17 @@ define('SYS_MODULO', 'sfp');
 define('SYS_NOME', 'Simulador Farmácia Popular');
 define('SYS_SLOGAN', 'Simulador Farmácia Popular');
 define('SYS_KEYWORDS', 'Simulador, Farmácia Popular');
+define('SYS_ANO_INICIO', 2022); // ano em que o sistema entrou no ar (rodapé)
+// modelo da tela de login/escolha de perfil: 'prototipo' (tela dividida) ou 'simples' (cartão central)
+define('SYS_LOGIN_MODELO', 'prototipo');
 define('SYS_VERSAO', trim((string) @file_get_contents(__DIR__ . '/../VERSION')) ?: '1.0.0');
+// data da versão: seção "## <versão> — AAAA-MM-DD" do CHANGELOG.md (vazia se a versão ainda não foi lançada)
+$__chg = (string) @file_get_contents(__DIR__ . '/../CHANGELOG.md');
+define('SYS_VERSAO_DATA', preg_match('/^##\s+' . preg_quote(SYS_VERSAO, '/') . '\s+\S+\s+(\d{4})-(\d{2})-(\d{2})/m', $__chg, $__m) ? $__m[3] . '/' . $__m[2] . '/' . $__m[1] : '');
+unset($__chg, $__m);
 define('SYS_TEMA', 'ace');
 define('SYS_TEMA_JOGO', 'jogo');
+define('SYS_TEMA_SIMULADOR', 'simulador'); // tema da área Operador/Responsável (/painel/)
 define('SYS_TEMA_GLOBAL', 'global');
 define('SYS_MINIFY_TEMA', false);
 define('SYS_GENESIS', 'min');
@@ -86,6 +94,7 @@ define('URL_STATIC', URL_SYS);
 define('URL_STATIC_GN', URL_STATIC . 'genesis/' . SYS_GENESIS . '/');
 define('URL_SYS_TEMA', URL_SYS . 'themes/' . SYS_TEMA . '/');
 define('URL_SYS_TEMA_JOGO', URL_SYS . 'themes/' . SYS_TEMA_JOGO . '/');
+define('URL_SYS_TEMA_SIMULADOR', URL_SYS . 'themes/' . SYS_TEMA_SIMULADOR . '/');
 define('URL_SYS_TEMA_GLOBAL', URL_SYS . 'themes/' . SYS_TEMA_GLOBAL . '/');
 define('URL_UPLOAD', URL_SYS . 'uploads/');
 // </editor-fold>
@@ -102,6 +111,7 @@ define('ROOT_SYS_CLASS', ROOT_SYS . 'class/');
 define('ROOT_GENESIS', ROOT_SYS . 'genesis/' . SYS_GENESIS . '/');
 define('ROOT_SYS_TEMA', ROOT_SYS . 'themes/' . SYS_TEMA . '/');
 define('ROOT_SYS_TEMA_JOGO', ROOT_SYS . 'themes/' . SYS_TEMA_JOGO . '/');
+define('ROOT_SYS_TEMA_SIMULADOR', ROOT_SYS . 'themes/' . SYS_TEMA_SIMULADOR . '/');
 define('ROOT_SYS_TEMA_GLOBAL', ROOT_SYS . 'themes/' . SYS_TEMA_GLOBAL . '/');
 if (!defined('ROOT_UPLOAD')) {
     define('ROOT_UPLOAD', ROOT_SYS . 'uploads/'); // a configuração do ambiente pode apontar para uma pasta fora do repositório
@@ -125,7 +135,8 @@ define('EXTENSIONS_DOWNLOAD', 'pdf;doc;docx;txt;ppt;pps;zip;rar;xls;xlsx');
 define('EXTENSIONS_VIDEO', 'mp4;mpeg;avi');
 define('PERFIL_ADMINISTRADOR', 1);
 define('PERFIL_ADMINISTRATIVO', 2);
-define('PERFIL_ALUNO', 3);
+define('PERFIL_OPERADOR', 3);
+define('PERFIL_RESPONSAVEL', 4);
 // </editor-fold>
 
 require_once(ROOT_GENESIS . 'genesis.php');
@@ -139,6 +150,8 @@ require_once(ROOT_SYS_INC . 'class/header.class.php');
 require_once(ROOT_SYS_INC . 'class/footer.class.php');
 require_once(ROOT_SYS_INC . 'class/headerJogo.class.php');
 require_once(ROOT_SYS_INC . 'class/footerJogo.class.php');
+require_once(ROOT_SYS_INC . 'class/headerPainel.class.php');
+require_once(ROOT_SYS_INC . 'class/footerPainel.class.php');
 
 while (ob_get_level()) {
     ob_end_clean();

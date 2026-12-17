@@ -4,7 +4,7 @@
  * Motor de regras da simulação (pré-autorização).
  *
  * Reúne as regras de aprovação/negação dos medicamentos, independentes de tela,
- * Caso, Aluno ou sessão, para serem usadas pelo simulador de casos e pelo
+ * Caso, Usuário ou sessão, para serem usadas pelo simulador de casos e pelo
  * simulador real. Esta primeira versão apenas MOVEU o código que estava em
  * simulacao/exec.php, sem alterar nenhuma regra.
  */
@@ -20,9 +20,11 @@ class MotorSimulacao {
      * @param string $crm número do CRM do médico
      * @param string $crm_uf UF do CRM do médico
      * @param array $arrMedicamentosSessao itens: med_var_ean, mc_int_quantidade, mc_var_posologia, mc_dec_preco
+     * @param Paciente|null $paciente paciente já carregado (simulação real, com idade calculada); null = busca pelo CPF (casos)
+     * @param bool $exigirMedico true (casos): médico fora da base nega o item (30S); false (simulação livre): só nega se o médico existir e estiver inativo
      * @return array itens avaliados (ver chaves em $itens abaixo), com "validacao" (status e código de retorno)
      */
-    public static function avaliar($estado, $sim_dat_prescricao, $cpf, $crm, $crm_uf, $arrMedicamentosSessao) {
+    public static function avaliar($estado, $sim_dat_prescricao, $cpf, $crm, $crm_uf, $arrMedicamentosSessao, $paciente = null, $exigirMedico = true) {
         GF::import(array("preco", "medicamento", "paciente", "medico", "principio"));
 
         // <editor-fold desc="Passo 1: valida cada item (exceto quantidade por princípio) e soma as quantidades candidatas por princípio">
@@ -72,7 +74,9 @@ class MotorSimulacao {
                 "intercambialidade" => $intercambialidade->getInt_int_codigo(),
                 "crm_uf" => $crm_uf,
                 "crm" => $crm,
-                "participa" => $medicamento->getMed_cha_participa()
+                "exigir_medico" => $exigirMedico,
+                "participa" => $medicamento->getMed_cha_participa(),
+                "paciente" => $paciente
             );
 
             $arrValidacao = self::validarItem($arrValidar);
@@ -149,10 +153,13 @@ class MotorSimulacao {
         $arrValidacao["ret_cha_codigo"] = null;
 
         // restrição por Paciente
-        $paciente = new Paciente();
-        $paciente->setPac_var_cpf($arrValidar["cpf"]);
-        $pacienteDao = new PacienteDao();
-        $paciente = $pacienteDao->selectByCpf($paciente);
+        $paciente = $arrValidar["paciente"] ?? null;
+        if (is_null($paciente)) {
+            $paciente = new Paciente();
+            $paciente->setPac_var_cpf($arrValidar["cpf"]);
+            $pacienteDao = new PacienteDao();
+            $paciente = $pacienteDao->selectByCpf($paciente);
+        }
         if ($paciente->getPac_cha_status() != 'A') {
             $arrValidacao["ms_cha_status"] = 'N';
             $arrValidacao["ret_cha_codigo"] = "18S";
@@ -185,10 +192,12 @@ class MotorSimulacao {
 
         // restrição por CRM
         $medico = new Medico();
-        $medico->setMed_var_crm($arrValidar["crm"] . '-' . $arrValidar["crm_uf"]);
+        $medico->setMed_var_crm($arrValidar["crm"]);
+        $medico->setMed_cha_uf($arrValidar["crm_uf"]);
         $medicoDao = new MedicoDao();
         $medico = $medicoDao->selectByCrm($medico);
-        if ($medico->getMed_cha_status() != 'A') {
+        $medicoNaBase = !is_null($medico->getMed_int_codigo());
+        if ($medico->getMed_cha_status() != 'A' && ($medicoNaBase || ($arrValidar["exigir_medico"] ?? true))) {
             $arrValidacao["ms_cha_status"] = 'N';
             $arrValidacao["ret_cha_codigo"] = "30S";
             return $arrValidacao;

@@ -28,3 +28,7 @@ desktop.ini
 /importacoes/importacoes/logs/*
 !/importacoes/importacoes/importadas/.gitkeep
 !/importacoes/importacoes/logs/.gitkeep
+
+# Arquivos grandes de importação (CNES) enviados por FTP
+importacoes/importacoes/importadas/*
+!importacoes/importacoes/importadas/.gitkeep

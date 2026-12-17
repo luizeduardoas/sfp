@@ -112,19 +112,21 @@ if ($_FILES["arquivo"]["size"]) {
                             case "M":
                                 // <editor-fold defaultstate="collapsed" desc="Médico">
                                 try {
-                                    $crm = $arr[0] . '-' . $arr[1];
+                                    $crmNum = ltrim(preg_replace('/\D/', '', (string) $arr[0]), '0');
+                                    $crmUf = strtoupper(substr(preg_replace('/[^A-Za-z]/', '', (string) $arr[1]), 0, 2));
+                                    $crm = $crmNum . '-' . $crmUf;
                                     $nome = $arr[2];
 
                                     if ((!seNuloOuVazio($crm)) && (!seNuloOuVazio($nome))) {
                                         $mysql = new GDbMysql();
                                         $mysql->autoCommit(false);
 
-                                        $mysql->execute("SELECT med_int_codigo FROM medico WHERE med_var_crm = ?", array("s", $crm));
+                                        $mysql->execute("SELECT med_int_codigo FROM medico WHERE med_var_crm = ? AND med_cha_uf = ?", array("ss", $crmNum, $crmUf));
                                         if (!$mysql->fetch()) {
-                                            $param = array("ss", $crm, $nome);
+                                            $param = array("sss", $crmNum, $crmUf, $nome);
                                             $query = "INSERT INTO medico ";
-                                            $query .= "(med_var_crm, med_var_nome, med_cha_status) ";
-                                            $query .= "VALUES (?,?,'A');";
+                                            $query .= "(med_var_crm, med_cha_uf, med_var_nome, med_cha_status) ";
+                                            $query .= "VALUES (?,?,?,'A');";
                                             $mysql->execute($query, $param, false);
                                             $med_int_codigo = $mysql->insertId();
                                             $count++;

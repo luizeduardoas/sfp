@@ -7,6 +7,8 @@ require_once(ROOT_GENESIS . "inc/filter.class.php");
 GF::import(array("paciente"));
 
 $filter = new GFilter();
+// pacientes reais (por empresa) não aparecem no cadastro administrativo
+$filter->addClause("AND pac.emp_int_codigo IS NULL");
 
 $filtro_sexo = $_POST["filtro_sexo"];
 if ($filtro_sexo != '-1')

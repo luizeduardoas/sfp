@@ -9,7 +9,8 @@ GF::import(array("medico"));
 $medico = new Medico();
 $medico->setMed_int_codigo($_POST["med_int_codigo"]);
 $medico->setMed_var_nome($_POST["med_var_nome"]);
-$medico->setMed_var_crm(strtoupper($_POST["med_var_crm"]));
+$medico->setMed_var_crm(Medico::normalizarCrm($_POST["med_var_crm"]));
+$medico->setMed_cha_uf(Medico::normalizarUf($_POST["med_cha_uf"] ?? ''));
 $medico->setMed_cha_status($_POST["med_cha_status"]);
 
 $medicoDao = new MedicoDao();

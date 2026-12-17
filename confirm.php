@@ -11,68 +11,36 @@ $header->addScript(URL_SYS_TEMA_GLOBAL . 'js/functions.js?' . filemtime(ROOT_SYS
 $header->addScript(URL_SYS_TEMA . 'js/jquery.maskedinput.min.js?' . filemtime(ROOT_SYS_TEMA . 'js/jquery.maskedinput.min.js'));
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js'));
 $header->addScript('https://www.google.com/recaptcha/api.js?hl=pt-BR');
-$header->addCSS('https://fonts.googleapis.com/css?family=Roboto:400,500');
+$header->addCSS('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
 $header->addCSS(URL_SYS_TEMA_GLOBAL . 'css/style.min.css?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'css/style.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/login.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/login.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/cores.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/cores.min.css'));
 $header->addCSS(URL_SYS_TEMA . 'css/bootstrap.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/bootstrap.min.css'));
+$header->addCSS(URL_SYS_TEMA_SIMULADOR . 'css/acesso.css?' . filemtime(ROOT_SYS_TEMA_SIMULADOR . 'css/acesso.css'));
 $header->addCSS(URL_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css?' . filemtime(ROOT_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css'));
 $header->addLib(array("animate", "gDisplay", "gAjax", "gValidate"));
 $header->show(true, null);
 /* -------------------------------------------------------------------------- */
 
+require_once(__DIR__ . '/inc/acesso.php');
 $form = new GForm();
 ?>
-<div class="fundoImagem"></div>
-<div class="filtroCor">
-    <div class="container">
-        <div class="row" style="max-width: 387px;margin: auto;float: none;">   
-            <div class="row">
-                <div class="col-lg-12" style="margin-bottom: 30px;text-align: center;">
-                    <div class="col-lg-12 caixaLogoTransparente">
-                        <a href="<?php echo URL_SYS; ?>" alt="vai para o <?php echo SYS_NOME; ?>" title="vai para o <?php echo SYS_NOME; ?>"><img style="margin:auto" class="animated fadeInDown img-responsive" src="<?php echo LOGO_HORIZONTAL; ?>" /></a>
-                    </div>
-                </div>
-            </div>
-            <div id="login-box" class="login-box visible col-lg-12 animated fadeInUp">
-                <div class="caixa">
-                    <?php echo $form->open("form_confirm", "post", "_self", false, false, "UTF-8"); ?>
-                    <div class="row">
-                        <div class="col-lg-12"><div class="titulo"><i class="ace-icon fa fa-key icon-animated-vertical"></i> Confirme seus Dados</div></div>
-                        <?php echo $form->addInput("hidden", "acao", false, array("value" => "confirm")); ?>
-                        <div class="col-lg-12">
-                            <label class="block clearfix">
-                                <span class="block input-icon input-icon-right">
-                                    <?php echo $form->addInput("text", "txt_cpf", "CPF", array("class" => "form-control", "size" => "30", "maxlength" => "14", "validate" => "required;cpf", "placeholder" => "CPF"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-id-card"></i></span>'), true); ?>
-                                </span>
-                            </label>
-                        </div>
-                        <div class="col-lg-12">
-                            <label class="block clearfix">
-                                <span class="block input-icon input-icon-right">
-                                    <?php echo $form->addInput("text", "txt_registro", "Email", array("class" => "form-control __lower", "size" => "30", "maxlength" => "100", "validate" => "required", "placeholder" => "E-mail"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-envelope"></i></span>'), true); ?>
-                                </span>
-                            </label>
-                        </div>
-                        <div class="col-lg-12" style="margin-bottom: 10px;">
-                            <label class="block clearfix">
-                                <div class="g-recaptcha" data-sitekey="<?php echo CAPTCHA_SITE; ?>"></div>
-                            </label>
-                        </div>
-                        <div class="col-lg-12">
-                            <button type="button" id="btn_enviar" class="btn btn-block btn-primary">Confirmar Dados</button>
-                        </div>
-                    </div>
-                    <?php echo $form->close(); ?>
-                </div><!-- /.caixa -->
-                <div class="barra">
-                    <a href="<?php echo URL_SYS; ?>" class="forgot-password-link">Voltar ao Início</a>
-                </div>
-            </div><!-- /.login-box -->
-        </div><!-- /.row -->
-    </div><!-- /.container -->
-</div><!-- /.filtroCor -->
-<div class="bordaTopo"></div>
+<?php acessoAbrir(); ?>
+    <div id="login-box" class="acesso-card">
+        <?php echo $form->open("form_confirm", "post", "_self", false, false, "UTF-8"); ?>
+        <h1 class="acesso-titulo">Confirme seus dados</h1>
+        <p class="acesso-sub">Informe o CPF e o e-mail do seu cadastro para recuperar o acesso.</p>
+        <?php echo $form->addInput("hidden", "acao", false, array("value" => "confirm")); ?>
+        <div class="acesso-campo">
+            <?php echo $form->addInput("text", "txt_cpf", "CPF", array("class" => "form-control", "size" => "30", "maxlength" => "14", "validate" => "required;cpf", "placeholder" => "CPF"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-id-card"></i></span>'), true); ?>
+        </div>
+        <div class="acesso-campo">
+            <?php echo $form->addInput("text", "txt_registro", "Email", array("class" => "form-control __lower", "size" => "30", "maxlength" => "100", "validate" => "required", "placeholder" => "E-mail"), array("style" => "display: none;"), array("A" => '<span class="input-group-addon"><i class="ace-icon fa fa-envelope"></i></span>'), true); ?>
+        </div>
+        <div class="acesso-campo"><div class="g-recaptcha" data-sitekey="<?php echo CAPTCHA_SITE; ?>"></div></div>
+        <button type="button" id="btn_enviar" class="acesso-btn">Confirmar dados</button>
+        <?php echo $form->close(); ?>
+        <div class="acesso-links"><a href="<?php echo URL_SYS; ?>">Voltar ao início</a></div>
+    </div>
+<?php acessoFechar(); ?>
 <?php
 /* -------------------------------------------------------------------------- */
 $footer = new GFooter();

@@ -41,7 +41,7 @@ if (!is_null($caso->getCas_var_titulo())) {
     $pac_var_cpf = $caso->getPaciente()->getPac_var_cpf();
     $pac_var_nome = $caso->getPaciente()->getPac_var_nome();
     $med_int_codigo = $caso->getMedico()->getMed_int_codigo();
-    $med_var_crm = $caso->getMedico()->getMed_var_crm();
+    $med_var_crm = $caso->getMedico()->getCrmCompleto();
     $med_var_nome = $caso->getMedico()->getMed_var_nome();
     $cas_var_titulo = $caso->getCas_var_titulo();
     $cas_cha_status = $caso->getCas_cha_status();

@@ -15,6 +15,7 @@ $header->addMenu("USUARIO", "Visualização de Usuário", "Visualize as informa�
 $header->show(false, $breadcrumb);
 /* -------------------------------------------------------------------------- */
 $form = new GForm();
+$html = '';
 
 global $_id;
 $usuario = new Usuario();
@@ -28,16 +29,26 @@ if (is_null($usuario->getUsu_var_nome())) {
         'tipo' => 'box',
         'titulo' => 'Visualização de Usuário',
         'id' => 'visualizacao',
-        'col' => 12,
+        'col' => 8,
         'fa' => 'eye'
     ));
     $html .= $form->open("form");
     $html .= $form->addInput("hidden", "usu_int_codigo", false, array("value" => $usuario->getUsu_int_codigo()));
     $arr['Nome'] = $usuario->getUsu_var_nome();
     if (GSecurity::verificarPermissao("PERFIL", false))
-        $arr['Perfil'] = '<a data-toggle="tooltip" title="Visualizar perfil" href="' . URL_SYS . 'seguranca/perfil/view/' . $usuario->getPerfil()->getPef_int_codigo() . '">' . $usuario->getPerfil()->getDescricao() . '</a>';
+        $arr['Perfil principal'] = '<a data-toggle="tooltip" title="Visualizar perfil" href="' . URL_SYS . 'seguranca/perfil/view/' . $usuario->getPerfil()->getPef_int_codigo() . '">' . $usuario->getPerfil()->getDescricao() . '</a>';
     else
-        $arr['Perfil'] = '<a data-toggle="tooltip" title="Visualizar perfil" href="' . URL_SYS . 'seguranca/perfil/view/' . $usuario->getPerfil()->getPef_int_codigo() . '">' . $usuario->getPerfil()->getDescricao() . '</a>';
+        $arr['Perfil principal'] = '<a data-toggle="tooltip" title="Visualizar perfil" href="' . URL_SYS . 'seguranca/perfil/view/' . $usuario->getPerfil()->getPef_int_codigo() . '">' . $usuario->getPerfil()->getDescricao() . '</a>';
+    // vínculos (perfil e empresa)
+    GF::import(array("usuarioVinculo"));
+    $vinculoDao = new UsuarioVinculoDao();
+    $htmlVinculos = '';
+    foreach ($vinculoDao->selectByUsuario($usuario->getUsu_int_codigo()) as $vin) {
+        $htmlVinculos .= '<div>' . htmlspecialchars($vin["pef_var_descricao"], ENT_QUOTES, 'UTF-8')
+                . (is_null($vin["emp_int_codigo"]) ? '' : ' - ' . htmlspecialchars($vin["emp_var_nome"], ENT_QUOTES, 'UTF-8'))
+                . ' <span class="label label-sm label-' . labelStatus($vin["usv_cha_status"]) . ' label-white middle">' . (($vin["usv_cha_status"] == 'A') ? 'Ativo' : 'Inativo') . '</span></div>';
+    }
+    $arr['Vínculos'] = ($htmlVinculos == '') ? '-' : $htmlVinculos;
     $arr['CPF'] = $usuario->getUsu_var_identificador();
     $arr['E-mail'] = '<a href="mailto:' . $usuario->getUsu_var_email() . '"><i class="ace-icon fa fa-envelope bigger-110"></i> ' . $usuario->getUsu_var_email() . '</a>';
     $arr['Status'] = '<span class="label label-sm label-' . labelStatus($usuario->getUsu_cha_status()) . ' label-white middle"> ' . $usuario->getUsu_cha_status_format() . '</span>';
@@ -58,6 +69,9 @@ if (is_null($usuario->getUsu_var_nome())) {
     if (GSecurity::verificarPermissao("USUARIO_ENV_SEN", false)) {
         $arrayBotoes["btn_enviarsenha"] = "Enviar Senha";
     }
+    if (GSecurity::verificarPermissao("USUARIO_UPD", false)) {
+        $arrayBotoes["btn_vinculos"] = "Vínculos";
+    }
     if (GSecurity::verificarPermissao("USUARIO_HIS", false)) {
         $arrayBotoes["btn_historico"] = "Histórico";
     }
@@ -72,7 +86,7 @@ if (is_null($usuario->getUsu_var_nome())) {
     $html .= carregarBotoes($arrayBotoes);
 
     $html .= $form->close();
-    $html .= gerarRodape(array('tipo' => 'box', 'col' => 12));
+    $html .= gerarRodape(array('tipo' => 'box', 'col' => 6));
 
     echo $html;
 }
@@ -101,6 +115,10 @@ $footer->show();
         jQuery("#btn_todos").click(function () {
             jQuery.gDisplay.loadStart('HTML');
             window.location.href = "<?php echo URL_SYS . 'cadastros/usuario/'; ?>";
+        });
+        jQuery("#btn_vinculos").click(function () {
+            jQuery.gDisplay.loadStart('HTML');
+            window.location.href = "<?php echo URL_SYS . 'cadastros/usuario/'; ?>vinculos/" + jQuery("#usu_int_codigo").val();
         });
         jQuery("#btn_historico").click(function () {
             jQuery.gDisplay.loadStart('HTML');

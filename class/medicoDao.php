@@ -12,7 +12,7 @@ class MedicoDao {
 
         global $__arrayAtivo;
         $this->med_cha_status = gerarCase("med_cha_status", $__arrayAtivo, false);
-        $this->sql = "SELECT med.med_int_codigo,med.med_var_nome,med.med_var_crm,$this->med_cha_status FROM medico med ";
+        $this->sql = "SELECT med.med_int_codigo,med.med_var_nome,med.med_var_crm,med.med_cha_uf,$this->med_cha_status FROM medico med ";
         $this->sqlCount = "SELECT COUNT(med_int_codigo) FROM medico med ";
     }
 
@@ -87,10 +87,10 @@ class MedicoDao {
 
     /** @param Medico $medico */
     public function selectByCrm($medico, $loadObj = true) {
-        $param = array("s", $medico->getMed_var_crm());
+        $param = array("ss", Medico::normalizarCrm($medico->getMed_var_crm()), Medico::normalizarUf($medico->getMed_cha_uf()));
         try {
             $mysql = new GDbMysql();
-            $mysql->execute($this->sql . " WHERE med.med_var_crm = ?  ", $param);
+            $mysql->execute($this->sql . " WHERE med.med_var_crm = ? AND med.med_cha_uf = ?  ", $param);
             if ($mysql->fetch()) {
                 $medico = $this->carregarObjeto($mysql, $loadObj);
             }
@@ -106,10 +106,10 @@ class MedicoDao {
     public function insert($medico) {
 
         $return = array();
-        $param = array("sss", $medico->getMed_var_nome(), $medico->getMed_var_crm(), $medico->getMed_cha_status());
+        $param = array("ssss", $medico->getMed_var_nome(), Medico::normalizarCrm($medico->getMed_var_crm()), Medico::normalizarUf($medico->getMed_cha_uf()), $medico->getMed_cha_status());
         try {
             $mysql = new GDbMysql();
-            $mysql->execute("CALL sp_medico_ins(?,?,?);", $param);
+            $mysql->execute("CALL sp_medico_ins(?,?,?,?);", $param);
             $mysql->fetch();
             $return["status"] = ($mysql->res[0]) ? true : false;
             $return["msg"] = $mysql->res[1];
@@ -133,10 +133,10 @@ class MedicoDao {
     public function update($medico) {
 
         $return = array();
-        $param = array("isss", $medico->getMed_int_codigo(), $medico->getMed_var_nome(), $medico->getMed_var_crm(), $medico->getMed_cha_status());
+        $param = array("issss", $medico->getMed_int_codigo(), $medico->getMed_var_nome(), Medico::normalizarCrm($medico->getMed_var_crm()), Medico::normalizarUf($medico->getMed_cha_uf()), $medico->getMed_cha_status());
         try {
             $mysql = new GDbMysql();
-            $mysql->execute("CALL sp_medico_upd(?,?,?,?);", $param);
+            $mysql->execute("CALL sp_medico_upd(?,?,?,?,?);", $param);
             $mysql->fetch();
             $return["status"] = ($mysql->res[0]) ? true : false;
             $return["msg"] = $mysql->res[1];
@@ -188,6 +188,7 @@ class MedicoDao {
         $medico->setMed_int_codigo($mysql->res["med_int_codigo"]);
         $medico->setMed_var_nome($mysql->res["med_var_nome"]);
         $medico->setMed_var_crm($mysql->res["med_var_crm"]);
+        $medico->setMed_cha_uf($mysql->res["med_cha_uf"]);
         $medico->setMed_cha_status($mysql->res["med_cha_status"]);
         $medico->setMed_cha_status_format($mysql->res["med_cha_status_format"]);
 

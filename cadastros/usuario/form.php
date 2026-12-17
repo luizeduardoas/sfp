@@ -71,7 +71,7 @@ $html .= $form->addInput('hidden', 'atual', false, array('value' => $usu_var_fot
 $html .= '<fieldset>';
 $html .= '<div style="float:left; width:calc(100% - 200px);">';
 $html .= '<div class="col-sm-6 no-padding-left">';
-$html .= $form->addSelect("pef_int_codigo", $opt_pef_var_descricao, $pef_int_codigo, "Perfil", array("class" => "chosen-select form-control", "validate" => "([~] != -1)|Obrigatório"), array("class" => "required"));
+$html .= $form->addSelect("pef_int_codigo", $opt_pef_var_descricao, $pef_int_codigo, "Perfil principal", array("class" => "chosen-select form-control", "validate" => "([~] != -1)|Obrigatório"), array("class" => "required"));
 $html .= '<div class="space space-8"></div>';
 $html .= $form->addInput("text", "usu_var_nome", "Nome", array("value" => $usu_var_nome, "class" => "form-control", "size" => "25", "maxlength" => "50", "validate" => "required"), array("class" => "required"));
 $html .= '<div class="space space-8"></div>';

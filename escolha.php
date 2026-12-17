@@ -3,7 +3,7 @@ global $genesis;
 if (is_null($genesis))
     require_once("inc/global.php");
 
-GF::import(array("perfil"));
+GF::import(array("perfil", "usuario"));
 
 $header = new GHeader("Escolher Perfil", false);
 $header->addMetas('<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=4">');
@@ -12,11 +12,10 @@ $header->addScriptInicio(URL_SYS_TEMA_GLOBAL . 'plugins/jquery351/jquery-3.5.1.m
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'js/functions.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'js/functions.js'));
 $header->addScript(URL_SYS_TEMA . 'js/jquery.maskedinput.min.js?' . filemtime(ROOT_SYS_TEMA . 'js/jquery.maskedinput.min.js'));
 $header->addScript(URL_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'plugins/maskedinput/jquery.mask.js'));
-$header->addCSS('https://fonts.googleapis.com/css?family=Roboto:400,500');
+$header->addCSS('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
 $header->addCSS(URL_SYS_TEMA_GLOBAL . 'css/style.min.css?' . filemtime(ROOT_SYS_TEMA_GLOBAL . 'css/style.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/login.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/login.min.css'));
-$header->addCSS(URL_SYS_TEMA . 'css/cores.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/cores.min.css'));
 $header->addCSS(URL_SYS_TEMA . 'css/bootstrap.min.css?' . filemtime(ROOT_SYS_TEMA . 'css/bootstrap.min.css'));
+$header->addCSS(URL_SYS_TEMA_SIMULADOR . 'css/acesso.css?' . filemtime(ROOT_SYS_TEMA_SIMULADOR . 'css/acesso.css'));
 $header->addCSS(URL_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css?' . filemtime(ROOT_SYS_TEMA . 'font-awesome/4.7.0/css/font-awesome.min.css'));
 $header->addLib(array("animate", "gDisplay", "gAjax", "gValidate"));
 $header->show(true, null);
@@ -33,64 +32,69 @@ $url = isset($__param[1]) ? $__param[1] : URL_SYS . 'home/';
 
 $usuario = getUsuarioSessao();
 if (!is_null($usuario) && !is_null(getPerfilSessao())) {
-    echo '<script>window.location = "' . $url . '";</script>';
+    echo '<script>window.location = "' . urlDestinoPerfil($url) . '";</script>';
+    exit;
 }
 
-$mysql = new GDbMysql();
-$opt_pef_var_descricao = $mysql->executeCombo("SELECT pef_int_codigo, pef_var_descricao FROM perfil pef WHERE pef_cha_status = 'A' AND EXISTS (SELECT 1 FROM perfil_troca pt RIGHT OUTER JOIN usuario usu ON (pt.pef_int_codigo = usu.pef_int_codigo) WHERE (pt.pef_int_codigo_troca = pef.pef_int_codigo OR usu.pef_int_codigo = pef.pef_int_codigo) AND usu.usu_int_codigo = ?) ORDER BY pef_var_descricao;", array("i", $usuario->getUsu_int_codigo()));
+if (is_null($usuario)) {
+    echo '<script>window.location = "' . URL_SYS . 'autenticar/";</script>';
+    exit;
+}
 
+// opções = vínculos ativos (perfil + empresa) e perfis de troca; chave "perfil|empresa"
+$usuarioDao = new UsuarioDao();
+$opt_pef_var_descricao = $usuarioDao->buscarContextos($usuario->getUsu_int_codigo());
+
+// uma única opção: entra direto, sem pedir escolha
+if (count($opt_pef_var_descricao) == 1) {
+    $partes = explode("|", (string) array_key_first($opt_pef_var_descricao));
+    setPerfilSessao((int) $partes[0], (int) $partes[1]);
+    echo '<script>window.location = "' . urlDestinoPerfil($url) . '";</script>';
+    exit;
+}
+
+$escolhido = (string) buscarCookie("filtro_perfil", "");
+if (!array_key_exists($escolhido, $opt_pef_var_descricao)) {
+    $escolhido = (string) array_key_first($opt_pef_var_descricao);
+}
+require_once(__DIR__ . '/inc/acesso.php');
 $form = new GForm();
 ?>
-<div class="fundoImagem"></div>
-<div class="filtroCor">
-    <div class="container" style="max-width: 387px;">
-        <div class="row">
-            <div class="col-lg-12" style="margin-bottom: 30px;text-align: center;">
-                <div class="col-lg-12 caixaLogoTransparente">
-                    <a href="<?php echo URL_SYS; ?>" alt="vai para o <?php echo SYS_NOME; ?>" title="vai para o <?php echo SYS_NOME; ?>"><img style="margin:auto" class="animated fadeInDown img-responsive" src="<?php echo LOGO_HORIZONTAL; ?>" /></a>
-                </div>
-            </div>
-        </div>
-        <div class="row" style="margin: auto;float: none;">
-            <?php
-            if (count($opt_pef_var_descricao)) {
-                ?>
-                <div id="login-box" class="login-box visible col-lg-12 animated bounceIn">
-                    <div class="caixa">
-                        <?php echo $form->open("form_escolha", "post", "_self", false, false, "UTF-8", "", ' autocomplete="off"'); ?>
-                        <div class="row">
-                            <div class="col-lg-12"><div class="titulo"><i class="ace-icon fa fa-user-secret icon-animated-vertical"></i> Escolha o Perfil</div></div>
-                            <?php echo $form->addInput("hidden", "acao", false, array("value" => "escolha")); ?>
-
-                            <div class="col-lg-12">
-                                <label class="block clearfix">
-                                    <span class="block input-icon input-icon-right">
-                                        <?php echo $form->addSelect("pef_int_codigo", $opt_pef_var_descricao, buscarCookie("filtro_perfil", $pef_int_codigo), "Perfil", array("class" => "form-control chosen-select", "validate" => "([~] != -1)|Obrigatório"), array("class" => "required"), false, false); ?>
-                                    </span>
-                                </label>
-                            </div>
-
-                            <div class="col-lg-12">
-                                <button type="button" id="btn_escolha" class="btn btn-block btn-primary">Escolher</button>
-                            </div>
-                        </div>
-                        <?php echo $form->close(); ?>
-                    </div><!-- /.caixa -->
-                </div><!-- /.login-box -->
+<?php acessoAbrir(); ?>
+    <?php if (count($opt_pef_var_descricao)) { ?>
+        <div class="acesso-card">
+            <?php echo $form->open("form_escolha", "post", "_self", false, false, "UTF-8", "", ' autocomplete="off"'); ?>
+            <h1 class="acesso-titulo">Como deseja entrar?</h1>
+            <p class="acesso-sub">Olá, <?php echo htmlspecialchars(explode(' ', trim($usuario->getUsu_var_nome()))[0], ENT_QUOTES, 'UTF-8'); ?>! Escolha o perfil e a empresa para continuar.</p>
+            <?php echo $form->addInput("hidden", "acao", false, array("value" => "escolha")); ?>
+            <?php echo $form->addInput("hidden", "pef_int_codigo", false, array("value" => $escolhido)); ?>
+            <div class="opcoes" role="listbox">
                 <?php
-            } else {
-                ?>
-                <div class="col-lg-12 animated fadeInUp text-center texto-grande">
-                    <div class="linha error"><strong>Nenhum perfil disponível.</strong></div>
-                    <div class="linha">
-                        <div class="botaoVoltar" onClick="location.href = '<?php echo URL_SYS; ?>'">Voltar para a página inicial</div>
-                    </div>
-                </div>
-            <?php } ?>
-        </div><!-- /.row -->
-    </div><!-- /.container -->
-</div><!-- /.filtroCor -->
-<div class="bordaTopo"></div>
+                foreach ($opt_pef_var_descricao as $chave => $rotulo) {
+                    $partes = explode(' - ', (string) $rotulo, 2);
+                    $perfilTxt = $partes[0];
+                    $empresaTxt = $partes[1] ?? '';
+                    $sel = ((string) $chave === (string) $escolhido) ? ' sel' : '';
+                    ?>
+                    <button type="button" class="opcao<?php echo $sel; ?>" role="option" data-valor="<?php echo htmlspecialchars((string) $chave, ENT_QUOTES, 'UTF-8'); ?>">
+                        <span class="ic"><i class="fa <?php echo ($empresaTxt != '') ? 'fa-building-o' : 'fa-user-secret'; ?>"></i></span>
+                        <span class="tx"><b><?php echo htmlspecialchars($perfilTxt, ENT_QUOTES, 'UTF-8'); ?></b><?php if ($empresaTxt != '') { ?><span><?php echo htmlspecialchars($empresaTxt, ENT_QUOTES, 'UTF-8'); ?></span><?php } ?></span>
+                        <span class="ck"><i class="fa fa-check-circle"></i></span>
+                    </button>
+                <?php } ?>
+            </div>
+            <button type="button" id="btn_escolha" class="acesso-btn">Continuar</button>
+            <?php echo $form->close(); ?>
+            <div class="acesso-links"><a href="<?php echo URL_SYS; ?>sair/">Sair</a></div>
+        </div>
+    <?php } else { ?>
+        <div class="acesso-card" style="text-align:center">
+            <h1 class="acesso-titulo">Nenhum perfil disponível</h1>
+            <p class="acesso-sub">Seu usuário não possui vínculo ativo. Procure o administrador.</p>
+            <a class="acesso-btn" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="<?php echo URL_SYS; ?>">Voltar para a página inicial</a>
+        </div>
+    <?php } ?>
+<?php acessoFechar(); ?>
 <?php
 /* -------------------------------------------------------------------------- */
 $footer = new GFooter();
@@ -105,18 +109,20 @@ $footer->show(true);
 </style>
 <script>
     jQuery(document).ready(function () {
-        jQuery(":input:visible:enabled:not([readonly='readonly']):not('.nav-search-input'):first").focus();
-
-        jQuery("#btn_escolha").click(function () {
-            if (jQuery("#form_escolha").gValidate()) {
-                setParametroCookie('filtro_perfil', jQuery('#pef_int_codigo').val());
-                jQuery.gAjax.exec("<?php echo URL_SYS; ?>inc/exe/usuario.php", jQuery("#form_escolha").serializeArray(), "jQuery.gDisplay.loadStart('HTML'); jQuery('#form_escolha').submit();", "", false);
-            }
+        
+        jQuery(".opcao").click(function () {
+            jQuery(".opcao").removeClass("sel");
+            jQuery(this).addClass("sel");
+            jQuery("#pef_int_codigo").val(jQuery(this).data("valor"));
         });
 
-        // classe de animação
-        setTimeout(function () {
-            $cxLogin.removeClass("animated").removeClass("fadeInUp");
-        }, 1000);
+        jQuery("#btn_escolha").click(function () {
+            if (jQuery("#pef_int_codigo").val() === "") {
+                jQuery.gDisplay.showError("Escolha uma opção para continuar.", "");
+                return;
+            }
+            setParametroCookie('filtro_perfil', jQuery('#pef_int_codigo').val());
+            jQuery.gAjax.exec("<?php echo URL_SYS; ?>inc/exe/usuario.php", jQuery("#form_escolha").serializeArray(), "jQuery.gDisplay.loadStart('HTML'); jQuery('#form_escolha').submit();", "", false);
+        });
     });
 </script>

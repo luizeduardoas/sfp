@@ -140,16 +140,16 @@ class GHeader extends GHeaderParent {
                 $show .= '                        <img class="nav-user-photo" src="' . $__usuario->getUsu_var_foto() . '" />';
                 $show .= '                        <span class="user-info">';
 //                $show .= '                          <small>Bem-vindo(a),</small>';
-                $show .= '                          <small>' . $__usuario->getPerfil()->getPef_var_descricao() . '</small>';
+                $show .= '                          <small>' . $__usuario->getPerfil()->getPef_var_descricao() . (empty($_SESSION["emp_var_nome"]) ? '' : ' - ' . htmlspecialchars($_SESSION["emp_var_nome"], ENT_QUOTES, 'UTF-8')) . '</small>';
                 $show .= $__usuario->getUsu_var_nome();
                 $show .= $tag;
                 $show .= '                        </span>';
                 $show .= '                        <i class="ace-icon fa fa-caret-down"></i>';
                 $show .= '                    </a>';
                 $show .= '                    <ul class="user-menu dropdown-menu-right dropdown-menu dropdown-blue dropdown-caret dropdown-close">';
-                if (GSecurity::verificarPermissao("ESCOLHERPERFIL", FALSE)) {
+                if (((int) ($_SESSION["qtd_contextos"] ?? 0) > 1) || GSecurity::verificarPermissao("ESCOLHERPERFIL", FALSE)) {
                     $urlEscolha = (strlen($_SERVER["REQUEST_URI"]) > 1) ? '?url=' . $_SERVER["REQUEST_URI"] : '';
-                    $show .= '<li><a href="' . URL_SYS . 'minhaconta/escolherperfil/' . $urlEscolha . '"><i class="ace-icon fa fa-user-secret"></i>Escolher Perfil</a></li>';
+                    $show .= '<li><a href="' . URL_SYS . 'minhaconta/escolherperfil/' . $urlEscolha . '"><i class="ace-icon fa fa-user-secret"></i>Trocar Perfil/Empresa</a></li>';
                 }
                 if (GSecurity::verificarPermissao("ALTERARSENHA", FALSE))
                     $show .= '<li><a href="' . URL_SYS . 'minhaconta/alterarsenha/"><i class="ace-icon fa fa-key"></i>Alterar Senha</a></li>';

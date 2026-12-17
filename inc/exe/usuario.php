@@ -88,8 +88,16 @@ switch ($_POST["acao"] ?? "") {
         break;
    
     case "escolha":
-        setPerfilSessao($_POST["pef_int_codigo"]);
-        echo '{"status": true, "msg":"Perfil escolhido com sucesso."}';
+        $partes = explode("|", (string) ($_POST["pef_int_codigo"] ?? ""));
+        $escolha_pef = (int) $partes[0];
+        $escolha_emp = (int) ($partes[1] ?? 0);
+        $usuarioSessao = getUsuarioSessao();
+        if ((!is_null($usuarioSessao)) && ($escolha_pef > 0) && ($usuarioDao->contextoPermitido($usuarioSessao->getUsu_int_codigo(), $escolha_pef, $escolha_emp))) {
+            setPerfilSessao($escolha_pef, $escolha_emp);
+            echo '{"status": true, "msg":"Perfil escolhido com sucesso."}';
+        } else {
+            echo '{"status": false, "msg":"Perfil ou empresa não permitidos para este usuário."}';
+        }
         break;
     default:
         echo '{"status": false, "msg":"Ação inválida"}';

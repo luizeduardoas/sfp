@@ -249,11 +249,17 @@ class UsuarioDao {
                 if ($usuario->getUsu_var_foto() != $usuario_old->getUsu_var_foto()) {
                     deleteUpload('usuario', formataArquivoURL('usuario', $usuario_old->getUsu_var_foto(false)));
                 }
+                $ctx_pef = getPerfilSessao();
+                $ctx_emp = getEmpresaSessao();
                 $usuario = $this->selectById($usuario);
                 unset($_SESSION["usuario"]);
                 unset($_SESSION["pef_int_codigo"]);
                 $_SESSION["usuario"] = serialize($usuario);
-                $this->carregarPermissoes();
+                if (!is_null($ctx_pef)) {
+                    setPerfilSessao($ctx_pef, $ctx_emp);
+                } else {
+                    $this->carregarPermissoes();
+                }
                 salvarEvento('S', $return["msg"], json_encode($param, JSON_UNESCAPED_UNICODE));
             } else {
                 salvarEvento('A', $return["msg"], json_encode($param, JSON_UNESCAPED_UNICODE));
@@ -285,7 +291,7 @@ class UsuarioDao {
                 unset($_SESSION["usuario"]);
                 unset($_SESSION["pef_int_codigo"]);
                 $_SESSION["usuario"] = serialize($usuario);
-                $this->carregarPermissoes();
+                $this->iniciarContexto();
                 salvarEvento('S', 'Autenticação realizada com Sucesso', 'Usuário: ' . $usuario->getUsu_var_identificador() . ' - Mensagem: ' . $return["msg"]);
             } else {
                 unset($_SESSION["usuario"]);
@@ -322,7 +328,7 @@ class UsuarioDao {
                 unset($_SESSION["usuario"]);
                 unset($_SESSION["pef_int_codigo"]);
                 $_SESSION["usuario"] = serialize($usuario);
-                $this->carregarPermissoes();
+                $this->iniciarContexto();
             } else {
                 $return["status"] = false;
                 $return["msg"] = "Usuário não encontrado";
@@ -340,6 +346,74 @@ class UsuarioDao {
             salvarEvento('E', $e->getError(), json_encode($param, JSON_UNESCAPED_UNICODE));
         }
         return $return;
+    }
+
+    /**
+     * Retorna os contextos (perfil + empresa) que o usuário pode escolher.
+     * Chave = "perfil|empresa" (empresa 0 quando o perfil não é de empresa); valor = descrição.
+     * Vem dos vínculos ativos (usuario_vinculo) e, se $incluirTroca, dos perfis de troca (perfil_troca).
+     * Enquanto o usuário não tiver nenhum vínculo, vale o perfil cadastrado no próprio usuário.
+     *
+     * @param int $usu_int_codigo
+     * @param bool $incluirTroca
+     * @return array
+     */
+    public function buscarContextos($usu_int_codigo, $incluirTroca = true) {
+        $mysql = new GDbMysql();
+        $sql = "SELECT CONCAT(v.pef_int_codigo, '|', IFNULL(v.emp_int_codigo, 0)) AS codigo, CONCAT(pef.pef_var_descricao, IF(emp.emp_int_codigo IS NULL, '', CONCAT(' - ', emp.emp_var_nome))) AS descricao "
+                . "FROM usuario_vinculo v "
+                . "INNER JOIN perfil pef ON (pef.pef_int_codigo = v.pef_int_codigo AND pef.pef_cha_status = 'A') "
+                . "LEFT JOIN empresa emp ON (emp.emp_int_codigo = v.emp_int_codigo) "
+                . "WHERE v.usu_int_codigo = ? AND v.usv_cha_status = 'A' AND (v.emp_int_codigo IS NULL OR emp.emp_cha_status = 'A')";
+        $param = array("i", $usu_int_codigo);
+        $temVinculo = $mysql->executeValue("SELECT COUNT(*) FROM usuario_vinculo WHERE usu_int_codigo = ? AND usv_cha_status = 'A';", array("i", $usu_int_codigo)) > 0;
+        if (!$temVinculo) {
+            // usuário ainda sem vínculo: vale o perfil do próprio cadastro
+            $sql = "SELECT CONCAT(pef.pef_int_codigo, '|0') AS codigo, pef.pef_var_descricao AS descricao FROM usuario usu INNER JOIN perfil pef ON (pef.pef_int_codigo = usu.pef_int_codigo AND pef.pef_cha_status = 'A') WHERE usu.usu_int_codigo = ?";
+        }
+        if ($incluirTroca) {
+            $sql .= " UNION SELECT CONCAT(pef.pef_int_codigo, '|0'), pef.pef_var_descricao FROM perfil_troca pt INNER JOIN perfil pef ON (pef.pef_int_codigo = pt.pef_int_codigo_troca AND pef.pef_cha_status = 'A') "
+                    . "WHERE pt.pef_int_codigo IN (" . ($temVinculo ? "SELECT pef_int_codigo FROM usuario_vinculo WHERE usu_int_codigo = ? AND usv_cha_status = 'A' AND emp_int_codigo IS NULL" : "SELECT pef_int_codigo FROM usuario WHERE usu_int_codigo = ?") . ")";
+            $param[0] .= "i";
+            $param[] = $usu_int_codigo;
+        }
+        $sql .= " ORDER BY 2";
+        return $mysql->executeCombo($sql, $param);
+    }
+
+    /**
+     * Verifica se o usuário pode usar o perfil (e a empresa) informados
+     *
+     * @param int $usu_int_codigo
+     * @param int $pef_int_codigo
+     * @param int $emp_int_codigo 0 quando o perfil não é de empresa
+     * @return bool
+     */
+    public function contextoPermitido($usu_int_codigo, $pef_int_codigo, $emp_int_codigo) {
+        return array_key_exists((int) $pef_int_codigo . '|' . (int) $emp_int_codigo, $this->buscarContextos($usu_int_codigo));
+    }
+
+    /**
+     * Define o contexto (perfil + empresa) logo após o login: se o usuário tem exatamente
+     * um vínculo ativo, entra direto; se tem vários, fica sem perfil e é levado à tela de escolha.
+     * Sem nenhum vínculo, usa o perfil do cadastro do usuário (comportamento anterior).
+     */
+    public function iniciarContexto() {
+        unset($_SESSION["arr_permissao"]);
+        unset($_SESSION["pef_int_codigo"]);
+        unset($_SESSION["emp_int_codigo"]);
+        unset($_SESSION["emp_var_nome"]);
+        unset($_SESSION["emp_var_marca"]);
+        $_SESSION["qtd_contextos"] = 0;
+        $usuario = getUsuarioSessao();
+        if (!is_null($usuario)) {
+            $vinculos = $this->buscarContextos($usuario->getUsu_int_codigo(), false);
+            $_SESSION["qtd_contextos"] = count($this->buscarContextos($usuario->getUsu_int_codigo()));
+            if (count($vinculos) == 1) {
+                $partes = explode("|", (string) array_key_first($vinculos));
+                setPerfilSessao((int) $partes[0], (int) $partes[1]);
+            }
+        }
     }
 
     public function carregarPermissoes() {
@@ -377,6 +451,7 @@ class UsuarioDao {
             $return["msg"] = $mysql->res[1];
             if ($return["status"]) {
                 salvarEvento('S', $return["msg"], json_encode($param, JSON_UNESCAPED_UNICODE));
+                $this->avisarSenhaAlterada($usuarioSessao);
             } else {
                 salvarEvento('A', $return["msg"], json_encode($param, JSON_UNESCAPED_UNICODE));
             }
@@ -388,6 +463,19 @@ class UsuarioDao {
             salvarEvento('E', 'Erro ao tentar alterar a senha', 'Usuário: ' . $usuarioSessao->getUsu_var_identificador() . ' - Mensagem: ' . $return["msg"]);
         }
         return $return;
+    }
+
+    /** Avisa por e-mail que a senha foi alterada (a falha no envio nunca atrapalha a alteração). */
+    private function avisarSenhaAlterada($usuario) {
+        try {
+            $email = new GEmail();
+            $email->setMensagem(gerarEmailSenhaAlterada($usuario));
+            $email->setAssunto("Sua senha foi alterada");
+            $email->setDestinatario($usuario->getUsu_var_nome() . "<" . $usuario->getUsu_var_email() . ">");
+            $email->enviar();
+        } catch (Throwable $e) {
+            salvarEvento('E', 'Envio do aviso de senha alterada', 'Usuário: ' . $usuario->getUsu_var_identificador() . ' - ' . $e->getMessage());
+        }
     }
 
     /** @param Usuario $usuario */

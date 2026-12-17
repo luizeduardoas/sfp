@@ -62,6 +62,9 @@ try {
                 if (GSecurity::verificarPermissao("USUARIO_UPD", false)) {
                     $arrayBotoes["update"] = "__alterar('" . $usuario->getUsu_int_codigo() . "')";
                 }
+                if (GSecurity::verificarPermissao("USUARIO_UPD", false)) {
+                    $arrayBotoes["vinculos"] = "__vinculos('" . $usuario->getUsu_int_codigo() . "')";
+                }
                 if (GSecurity::verificarPermissao("USUARIO_HIS", false)) {
                     $arrayBotoes["historico"] = "__historico('" . $usuario->getUsu_int_codigo() . "')";
                 }

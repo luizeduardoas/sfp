@@ -5,8 +5,10 @@ class Simulacao {
     private $sim_int_codigo;
     /* @var $caso Caso */
     private $caso;
-    /* @var $aluno Aluno */
-    private $aluno;
+    /* @var $usuario Usuario */
+    private $usuario;
+    /* @var $empresa Empresa */
+    private $empresa;
     /* @var $estado Estado */
     private $estado;
     private $sim_dti_criacao;
@@ -38,14 +40,24 @@ class Simulacao {
         $this->caso = $caso;
     }
 
-    /** @return Aluno */
-    public function getAluno() {
-        return $this->aluno;
+    /** @return Usuario */
+    public function getUsuario() {
+        return $this->usuario;
     }
 
-    /** @param Aluno $aluno */
-    public function setAluno($aluno) {
-        $this->aluno = $aluno;
+    /** @param Usuario $usuario */
+    public function setUsuario($usuario) {
+        $this->usuario = $usuario;
+    }
+
+    /** @return Empresa */
+    public function getEmpresa() {
+        return $this->empresa;
+    }
+
+    /** @param Empresa $empresa */
+    public function setEmpresa($empresa) {
+        $this->empresa = $empresa;
     }
 
     /** @return Estado */
@@ -131,8 +143,10 @@ class Simulacao {
         $array["sim_int_codigo"] = $this->sim_int_codigo;
         $array["cas_int_codigo"] = $this->caso->getCas_int_codigo();
         $array["Caso"] = $this->caso->getDescricao();
-        $array["alu_int_codigo"] = $this->aluno->getAlu_int_codigo();
-        $array["Aluno"] = $this->aluno->getDescricao();
+        $array["usu_int_codigo"] = $this->usuario->getUsu_int_codigo();
+        $array["Usuário"] = $this->usuario->getDescricao();
+        $array["emp_int_codigo"] = $this->empresa->getEmp_int_codigo();
+        $array["Empresa"] = $this->empresa->getDescricao();
         $array["est_cha_sigla"] = $this->estado->getEst_cha_sigla();
         $array["Estado"] = $this->estado->getDescricao();
         $array["sim_dti_criacao"] = $this->sim_dti_criacao;
@@ -153,7 +167,8 @@ class Simulacao {
         $array = array();
         $array["Código"] = $this->sim_int_codigo;
         $array["Caso"] = $this->caso->getDescricao();
-        $array["Aluno"] = $this->aluno->getDescricao();
+        $array["Usuário"] = $this->usuario->getDescricao();
+        $array["Empresa"] = $this->empresa->getDescricao();
         $array["Estado"] = $this->estado->getDescricao();
         $array["Data e Hora"] = $this->sim_dti_criacao;
         $array["Data e Hora"] = $this->sim_dti_criacao_format;

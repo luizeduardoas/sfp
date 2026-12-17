@@ -24,15 +24,15 @@ function solicitarPreAutorizacao($post) {
         return $return;
     }
     // </editor-fold>
-    // <editor-fold defaultstate="collapsed" desc="Validar Aluno">
-    $aluno = new Aluno();
-    $aluno = getAlunoSessao();
-    if (is_null($aluno)) {
+    // <editor-fold defaultstate="collapsed" desc="Validar Usuário">
+    $usuarioSessao = getUsuarioSessao();
+    if (is_null($usuarioSessao)) {
         $return["status"] = false;
-        $return["msg"] = "Aluno não foi localizado para solicitar Pré-Autorização.";
+        $return["msg"] = "Usuário não foi identificado para solicitar Pré-Autorização.";
         $return["sim_int_codigo"] = null;
         return $return;
     }
+    $empresaSessao = carregarEmpresaSessao();
     // </editor-fold>
     // <editor-fold defaultstate="collapsed" desc="Validar Estado">
     $estado = new Estado();
@@ -75,7 +75,8 @@ function solicitarPreAutorizacao($post) {
     $pac_int_codigo = $paciente->getPac_int_codigo();
     // <editor-fold defaultstate="collapsed" desc="Validar Médico">
     $medico = new Medico();
-    $medico->setMed_var_crm($post["med_var_crm"] . '-' . $post["med_cha_uf"]);
+    $medico->setMed_var_crm($post["med_var_crm"]);
+    $medico->setMed_cha_uf($post["med_cha_uf"]);
     $medicoDao = new MedicoDao();
     $medico = $medicoDao->selectByCrm($medico);
 //    if ($medico->getMed_cha_status() != 'A') {
@@ -110,13 +111,14 @@ function solicitarPreAutorizacao($post) {
         return $return;
     }
     // </editor-fold>
-    $alu_int_codigo = $aluno->getAlu_int_codigo();
+    $usu_int_codigo = $usuarioSessao->getUsu_int_codigo();
+    $emp_int_codigo = is_null($empresaSessao) ? null : $empresaSessao->getEmp_int_codigo();
 
     $mysql = new GDbMysql();
     $mysql->autoCommit(false);
     try {
-        $param = array("iisssii", $cas_int_codigo, $alu_int_codigo, $est_cha_sigla, $sim_dat_venda, $sim_dat_prescricao, $med_int_codigo, $pac_int_codigo);
-        $mysql->execute("INSERT INTO simulacao ( cas_int_codigo, alu_int_codigo, est_cha_sigla, sim_dti_criacao, sim_dat_venda, sim_dat_prescricao, med_int_codigo, pac_int_codigo ) VALUES (?,?,?,NOW(),?,?,?,?);", $param, false);
+        $param = array("iiisssii", $cas_int_codigo, $usu_int_codigo, $emp_int_codigo, $est_cha_sigla, $sim_dat_venda, $sim_dat_prescricao, $med_int_codigo, $pac_int_codigo);
+        $mysql->execute("INSERT INTO simulacao ( cas_int_codigo, usu_int_codigo, emp_int_codigo, est_cha_sigla, sim_dti_criacao, sim_dat_venda, sim_dat_prescricao, med_int_codigo, pac_int_codigo ) VALUES (?,?,?,?,NOW(),?,?,?,?);", $param, false);
         $sim_int_codigo = $mysql->insertId();
 
         // Passos 1 a 3 (valida cada item e aplica a quantidade mínima/máxima por princípio): ver class/motorSimulacao.php
