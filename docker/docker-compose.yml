@@ -11,7 +11,7 @@ services:
       MYSQL_DATABASE: sfp
       MYSQL_USER: sfp
       MYSQL_PASSWORD: ${DB_APP_PASSWORD}
-      TZ: America/Fortaleza
+      TZ: America/Sao_Paulo
     command:
       - --character-set-server=utf8mb4
       - --collation-server=utf8mb4_0900_ai_ci
@@ -49,7 +49,7 @@ services:
       CAPTCHA_SITE: ${CAPTCHA_SITE}
       CAPTCHA_SECRETA: ${CAPTCHA_SECRETA}
       USERSTACK_KEY: ${USERSTACK_KEY}
-      TZ: America/Fortaleza
+      TZ: America/Sao_Paulo
     ports:
       - "${SITE_PORT:-8085}:80"
     extra_hosts:
@@ -65,7 +65,7 @@ services:
     environment:
       MP_SMTP_AUTH_ACCEPT_ANY: 1
       MP_SMTP_AUTH_ALLOW_INSECURE: 1
-      TZ: America/Fortaleza
+      TZ: America/Sao_Paulo
     ports:
       - "${MAIL_PORT:-8028}:8025"
 
