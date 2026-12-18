@@ -1,0 +1,74 @@
+# Ambiente de DESENVOLVIMENTO do SFP (lueli-server). Nao e publicado na producao.
+# Uso (na pasta docker/):  sudo docker compose up -d --build
+name: sfp-dev
+
+services:
+  db:
+    image: mysql:8.0.46           # mesma versao da producao
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: sfp
+      MYSQL_USER: sfp
+      MYSQL_PASSWORD: ${DB_APP_PASSWORD}
+      TZ: America/Fortaleza
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --default-time-zone=-03:00
+      - --log-bin-trust-function-creators=1
+      - --skip-log-bin
+    ports:
+      - "${DB_PORT:-3310}:3306"
+    volumes:
+      - sfp_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+
+  web:
+    build:
+      context: .
+      args:
+        APP_UID: ${APP_UID:-1000}
+        APP_GID: ${APP_GID:-1000}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    environment:
+      SFP_ENV: local
+      SFP_CONFIG_DIR: /var/www/sfp-config
+      APP_URL: ${APP_URL:-http://lueli-server:8085}
+      SITE_PORT: ${SITE_PORT:-8085}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD}
+      CAPTCHA_SITE: ${CAPTCHA_SITE}
+      CAPTCHA_SECRETA: ${CAPTCHA_SECRETA}
+      USERSTACK_KEY: ${USERSTACK_KEY}
+      TZ: America/Fortaleza
+    ports:
+      - "${SITE_PORT:-8085}:80"
+    extra_hosts:
+      - "${APP_HOST:-lueli-server}:127.0.0.1"
+    volumes:
+      - ..:/var/www/html
+      - ./local.docker.php:/var/www/sfp-config/local.php:ro
+      - sfp_dados:/var/www/dados
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    environment:
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+      TZ: America/Fortaleza
+    ports:
+      - "${MAIL_PORT:-8028}:8025"
+
+volumes:
+  sfp_db_data:
+  sfp_dados:

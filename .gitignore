@@ -32,3 +32,6 @@ desktop.ini
 # Arquivos grandes de importação (CNES) enviados por FTP
 importacoes/importacoes/importadas/*
 !importacoes/importacoes/importadas/.gitkeep
+
+# Ambiente Docker de desenvolvimento: senhas ficam fora do Git
+docker/.env
