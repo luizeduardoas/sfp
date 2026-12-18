@@ -3,6 +3,9 @@
 Uma seção por atividade, da mais recente para a mais antiga. A versão segue semver
 (`MAJOR.MINOR.PATCH`) e fica no arquivo `VERSION` (lido por `SYS_VERSAO` em `inc/global.php`).
 
+## 2.0.1 — 2026-12-17 — 2026-12-03-novo-simulador-real
+- 
+
 ## 2.0.0 — 2026-12-17 — 2026-12-03-novo-simulador-real
 - Novo simulador real e telas novas
 
